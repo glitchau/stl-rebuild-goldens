@@ -1,0 +1,25 @@
+{
+ "name": "Round top plate",
+ "volume_mm3": 31351.508823772758,
+ "area_mm2": 9647.07231424899,
+ "bbox": {
+  "max": [
+   80.0,
+   50.00000000000001,
+   8.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "other": 4,
+  "plane": 6
+ },
+ "faces": 18,
+ "edges": 40,
+ "closed": true
+}

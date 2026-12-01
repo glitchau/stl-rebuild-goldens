@@ -1,0 +1,23 @@
+{
+ "name": "Stepped block",
+ "volume_mm3": 36000.0,
+ "area_mm2": 7800.0,
+ "bbox": {
+  "max": [
+   60.0,
+   30.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 10
+ },
+ "faces": 10,
+ "edges": 24,
+ "closed": true
+}

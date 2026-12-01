@@ -1,0 +1,24 @@
+{
+ "name": "Open box",
+ "volume_mm3": 15009.48655706873,
+ "area_mm2": 15388.884780754901,
+ "bbox": {
+  "max": [
+   60.0,
+   40.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "plane": 11
+ },
+ "faces": 19,
+ "edges": 48,
+ "closed": true
+}

@@ -1,0 +1,24 @@
+{
+ "name": "Keyed pulley",
+ "volume_mm3": 15134.635559258455,
+ "area_mm2": 4805.927634893507,
+ "bbox": {
+  "max": [
+   20.0,
+   18.000000000000007,
+   20.0
+  ],
+  "min": [
+   -20.0,
+   0.0,
+   -20.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 3,
+  "plane": 6
+ },
+ "faces": 9,
+ "edges": 18,
+ "closed": true
+}

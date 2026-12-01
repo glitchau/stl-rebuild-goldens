@@ -1,0 +1,23 @@
+{
+ "name": "Heat sink",
+ "volume_mm3": 20800.0,
+ "area_mm2": 18160.0,
+ "bbox": {
+  "max": [
+   50.0,
+   40.0,
+   24.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 38
+ },
+ "faces": 38,
+ "edges": 108,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Hex bolt blank",
+ "volume_mm3": 4093.503132475593,
+ "area_mm2": 1835.5642642028538,
+ "bbox": {
+  "max": [
+   9.814955,
+   8.5,
+   37.0
+  ],
+  "min": [
+   -9.814955000000001,
+   -8.5,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 1,
+  "cylinder": 1,
+  "plane": 9
+ },
+ "faces": 11,
+ "edges": 23,
+ "closed": true
+}

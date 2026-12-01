@@ -1,0 +1,25 @@
+{
+ "name": "Filleted pocket",
+ "volume_mm3": 55435.11997762135,
+ "area_mm2": 13166.708995312316,
+ "bbox": {
+  "max": [
+   70.0,
+   50.0,
+   20.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "other": 4,
+  "plane": 11
+ },
+ "faces": 23,
+ "edges": 52,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Filleted cube",
+ "volume_mm3": 26340.849375055415,
+ "area_mm2": 4926.265361880023,
+ "bbox": {
+  "max": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 12,
+  "plane": 6,
+  "sphere": 8
+ },
+ "faces": 26,
+ "edges": 48,
+ "closed": true
+}

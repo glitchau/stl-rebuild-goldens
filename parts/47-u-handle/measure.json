@@ -1,0 +1,24 @@
+{
+ "name": "U handle",
+ "volume_mm3": 9107.555351549801,
+ "area_mm2": 4830.559716973528,
+ "bbox": {
+  "max": [
+   80.0,
+   12.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 4,
+  "plane": 14
+ },
+ "faces": 18,
+ "edges": 48,
+ "closed": true
+}

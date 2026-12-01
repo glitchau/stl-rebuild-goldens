@@ -1,0 +1,25 @@
+{
+ "name": "Domed knob",
+ "volume_mm3": 11961.6396530787,
+ "area_mm2": 3178.8196963634723,
+ "bbox": {
+  "max": [
+   15.0,
+   24.771243294126222,
+   15.0
+  ],
+  "min": [
+   -15.0,
+   0.0,
+   -15.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 3,
+  "plane": 3,
+  "sphere": 1
+ },
+ "faces": 7,
+ "edges": 10,
+ "closed": true
+}

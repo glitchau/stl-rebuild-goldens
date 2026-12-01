@@ -1,0 +1,23 @@
+{
+ "name": "Sloped block",
+ "volume_mm3": 66480.0,
+ "area_mm2": 10594.23376490863,
+ "bbox": {
+  "max": [
+   60.0,
+   40.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 12
+ },
+ "faces": 12,
+ "edges": 27,
+ "closed": true
+}

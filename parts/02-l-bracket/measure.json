@@ -1,0 +1,24 @@
+{
+ "name": "L bracket",
+ "volume_mm3": 17567.93150696248,
+ "area_mm2": 8587.420322103982,
+ "bbox": {
+  "max": [
+   40.0,
+   50.0,
+   45.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 5,
+  "plane": 8
+ },
+ "faces": 13,
+ "edges": 33,
+ "closed": true
+}

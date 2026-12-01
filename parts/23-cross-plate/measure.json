@@ -1,0 +1,24 @@
+{
+ "name": "Cross plate",
+ "volume_mm3": 19034.17708878614,
+ "area_mm2": 8665.610597594361,
+ "bbox": {
+  "max": [
+   40.0,
+   40.0,
+   6.000000000000001
+  ],
+  "min": [
+   -40.0,
+   -40.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "plane": 14
+ },
+ "faces": 22,
+ "edges": 60,
+ "closed": true
+}

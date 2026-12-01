@@ -1,0 +1,23 @@
+{
+ "name": "Gusset angle",
+ "volume_mm3": 24750.0,
+ "area_mm2": 11162.132034355964,
+ "bbox": {
+  "max": [
+   60.0,
+   40.0,
+   40.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 11
+ },
+ "faces": 11,
+ "edges": 27,
+ "closed": true
+}

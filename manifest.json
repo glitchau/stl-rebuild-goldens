@@ -1,0 +1,1458 @@
+{
+ "schema": "stl-rebuild-goldens/1",
+ "solidcraft": "0.52.0",
+ "units": "mm",
+ "parts": [
+  {
+   "number": 1,
+   "name": "mount-plate",
+   "folder": "parts/01-mount-plate",
+   "what": "plate with rounded corners, 2x2 bolt-hole pattern and a centre bore",
+   "original_sha256": "9b4265163d70bb196a16fd60576df7fa0a8e37d22f640f4df8576a0979310253",
+   "volume_mm3": 29363.58868004265,
+   "bbox": {
+    "max": [
+     90.0,
+     60.0,
+     6.000000000000001
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -8.88178419700125e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 9,
+    "plane": 6
+   }
+  },
+  {
+   "number": 2,
+   "name": "l-bracket",
+   "folder": "parts/02-l-bracket",
+   "what": "L bracket with an inside bend fillet and two holes in each leg",
+   "original_sha256": "48d4c320002b8b846f511b8484cde3f7d0ceae1159a8d0826be9f2ad6ece8403",
+   "volume_mm3": 17567.93150696248,
+   "bbox": {
+    "max": [
+     40.0,
+     50.0,
+     45.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 5,
+    "plane": 8
+   }
+  },
+  {
+   "number": 3,
+   "name": "flanged-bushing",
+   "folder": "parts/03-flanged-bushing",
+   "what": "turned bushing with a flange, chamfered bore and four flange holes",
+   "original_sha256": "84d8da4165892a9227354051347cc7af8dc552638feb34aece3beb15d075c08a",
+   "volume_mm3": 12460.865461076122,
+   "bbox": {
+    "max": [
+     22.0,
+     25.000000000000032,
+     22.0
+    ],
+    "min": [
+     -22.0,
+     -8.201702666393175e-17,
+     -22.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 7,
+    "plane": 3
+   }
+  },
+  {
+   "number": 4,
+   "name": "v-pulley",
+   "folder": "parts/04-v-pulley",
+   "what": "turned V pulley with a 40 degree groove, a hub on one side and a bore",
+   "original_sha256": "6b1ffa955b6cfb82875221a59e8a582d98d849778cb221d01afca4ef3f4af0df",
+   "volume_mm3": 21219.288581672972,
+   "bbox": {
+    "max": [
+     25.0,
+     22.000000000000004,
+     25.0
+    ],
+    "min": [
+     -25.0,
+     0.0,
+     -25.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 5,
+    "plane": 3
+   }
+  },
+  {
+   "number": 5,
+   "name": "stepped-shaft",
+   "folder": "parts/05-stepped-shaft",
+   "what": "turned shaft with three diameters, chamfered ends and a shoulder fillet",
+   "original_sha256": "09fb85f40f493e8fa24354c9586265fd31ea39efec3bc1cc03a9e3f713632b70",
+   "volume_mm3": 20271.804852004057,
+   "bbox": {
+    "max": [
+     10.0,
+     95.0,
+     10.000000000000002
+    ],
+    "min": [
+     -10.0,
+     -2.8199664825478973e-14,
+     -10.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 3,
+    "other": 1,
+    "plane": 4
+   }
+  },
+  {
+   "number": 6,
+   "name": "pillow-block",
+   "folder": "parts/06-pillow-block",
+   "what": "base with two bolt holes and a round-topped tower with a horizontal bore",
+   "original_sha256": "7555936f305946cf8b9587cc01975d82b335c59afddcd4216dd886ca8e292217",
+   "volume_mm3": 51541.38205544469,
+   "bbox": {
+    "max": [
+     40.0,
+     30.000000000000004,
+     46.0
+    ],
+    "min": [
+     -40.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 9
+   }
+  },
+  {
+   "number": 7,
+   "name": "clamp-block",
+   "folder": "parts/07-clamp-block",
+   "what": "block with a shaft bore, a slot that splits it and a counterbored clamp screw across the slot",
+   "original_sha256": "2c3a5a0bb793a025b5ee581f805dd5450ad6666bb8eb8e66f005ebd3385e470e",
+   "volume_mm3": 54303.100510435324,
+   "bbox": {
+    "max": [
+     50.00000000000001,
+     30.000000000000004,
+     40.0
+    ],
+    "min": [
+     -3.552713678800501e-15,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 14
+   }
+  },
+  {
+   "number": 8,
+   "name": "hex-standoff",
+   "folder": "parts/08-hex-standoff",
+   "what": "hexagonal standoff, 10 mm across flats, with a through hole and chamfered ends",
+   "original_sha256": "888a7230fa80e749ce7bae153318fd4bd8446fcfb9281bd21ec6aafea193cd29",
+   "volume_mm3": 1453.4708399200467,
+   "bbox": {
+    "max": [
+     5.773503,
+     5.0,
+     20.000000000000004
+    ],
+    "min": [
+     -5.773503,
+     -5.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 10
+   }
+  },
+  {
+   "number": 9,
+   "name": "slotted-link",
+   "folder": "parts/09-slotted-link",
+   "what": "rounded-end link bar with a hole at each end and an adjustment slot",
+   "original_sha256": "d35b0b1645f567263109f06f45adc7381045eccf8627eae13ae93b2b5bdd468d",
+   "volume_mm3": 9632.123799370785,
+   "bbox": {
+    "max": [
+     90.0,
+     10.0,
+     6.000000000000001
+    ],
+    "min": [
+     -10.0,
+     -10.0,
+     -8.881784197001254e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 6
+   }
+  },
+  {
+   "number": 10,
+   "name": "enclosure-lid",
+   "folder": "parts/10-enclosure-lid",
+   "what": "shelled lid, 2 mm walls, filleted top edges, two screw bosses inside",
+   "original_sha256": "74a48cab40b49d7683c11abcbc2a6658251f37fd35423485bafa2da551fad5d5",
+   "volume_mm3": 15316.218906971617,
+   "bbox": {
+    "max": [
+     80.0,
+     50.0,
+     15.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -3.552713678800501e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 15
+   }
+  },
+  {
+   "number": 11,
+   "name": "u-channel",
+   "folder": "parts/11-u-channel",
+   "what": "U channel with rounded wall tops, a long slot through both walls and four base holes",
+   "original_sha256": "357a5258e1d66d17568806d97e82bac69c062b1c57db539eca05d14838ee8e4c",
+   "volume_mm3": 68460.97341558104,
+   "bbox": {
+    "max": [
+     40.00000000000001,
+     120.0,
+     40.0
+    ],
+    "min": [
+     -40.00000000000001,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 14
+   }
+  },
+  {
+   "number": 12,
+   "name": "ribbed-tray",
+   "folder": "parts/12-ribbed-tray",
+   "what": "base plate with three cross ribs, each with a V notch cut from the top",
+   "original_sha256": "058ce6312df5cec0185278b6caa273aa2d573aadbcd4f192f4cfcc953349ec7d",
+   "volume_mm3": 51960.0,
+   "bbox": {
+    "max": [
+     100.0,
+     60.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 27
+   }
+  },
+  {
+   "number": 13,
+   "name": "rail-frame",
+   "folder": "parts/13-rail-frame",
+   "what": "base plate and two walls with windows, joined by three round rails across their tops",
+   "original_sha256": "56801a1b4fc683b2157e733b4f4a145c52f1921e064b0bdfbd883f05a0346f05",
+   "volume_mm3": 56990.08809222778,
+   "bbox": {
+    "max": [
+     60.00000000000001,
+     100.0,
+     43.00000000000001
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 32
+   }
+  },
+  {
+   "number": 14,
+   "name": "arch-rack",
+   "folder": "parts/14-arch-rack",
+   "what": "U channel with three arches of round bars (posts and a top rail) standing on its walls",
+   "original_sha256": "9d1f5c95ba121b7cd50c47eb0ed51763de7cbbe820e4879a3e65b78d70080628",
+   "volume_mm3": 64046.742253626326,
+   "bbox": {
+    "max": [
+     40.00000000000001,
+     100.0,
+     63.00000000000001
+    ],
+    "min": [
+     -40.00000000000002,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 9,
+    "plane": 28
+   }
+  },
+  {
+   "number": 15,
+   "name": "star-plate",
+   "folder": "parts/15-star-plate",
+   "what": "six-pointed star plate with a centre hole",
+   "original_sha256": "e00c3279faae4c9e57e0a31f57a0747678756028823145aaa84b5a510ab8d78f",
+   "volume_mm3": 15368.76111588086,
+   "bbox": {
+    "max": [
+     40.0,
+     34.641016,
+     6.000000000000001
+    ],
+    "min": [
+     -40.0,
+     -34.641016,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 14
+   }
+  },
+  {
+   "number": 16,
+   "name": "keyhole-plate",
+   "folder": "parts/16-keyhole-plate",
+   "what": "plate with a keyhole opening (a round hole running into a slot) and rounded corners",
+   "original_sha256": "ceffd769e24848dcb4ff24a4249da46f43477367cbb2436977f90f559c960866",
+   "volume_mm3": 11209.117382207494,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     5.000000000000001
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 8
+   }
+  },
+  {
+   "number": 17,
+   "name": "countersunk-strip",
+   "folder": "parts/17-countersunk-strip",
+   "what": "strip with three countersunk holes in a row",
+   "original_sha256": "82d2c96b29fce0deb21a36f0f8810b91b6166b3ea114b0720727cceb389c76a2",
+   "volume_mm3": 10370.583554162446,
+   "bbox": {
+    "max": [
+     90.0,
+     20.0,
+     6.000000000000039
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 3,
+    "cylinder": 3,
+    "plane": 6
+   }
+  },
+  {
+   "number": 18,
+   "name": "pocket-island",
+   "folder": "parts/18-pocket-island",
+   "what": "block with a rectangular pocket and a round island boss standing in it",
+   "original_sha256": "40c02ca739e0d984df3d49d309658358dba1528833ddacd100c4fc92ea3e9a94",
+   "volume_mm3": 53847.256480310796,
+   "bbox": {
+    "max": [
+     70.0,
+     50.0,
+     20.000000000000004
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 12
+   }
+  },
+  {
+   "number": 19,
+   "name": "stepped-block",
+   "folder": "parts/19-stepped-block",
+   "what": "block with three steps down its length",
+   "original_sha256": "732181bc39bc5cc0f56c8a6aafbcded3a02e5f325a581de6e9d91260e7891cf2",
+   "volume_mm3": 36000.0,
+   "bbox": {
+    "max": [
+     60.0,
+     30.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 10
+   }
+  },
+  {
+   "number": 20,
+   "name": "t-slot-block",
+   "folder": "parts/20-t-slot-block",
+   "what": "block with a T slot running its length and two blind holes from the top",
+   "original_sha256": "782a88d4cfb0b62625da191da21e37f754f88cefa546ab028ef661e390703351",
+   "volume_mm3": 79961.41598682462,
+   "bbox": {
+    "max": [
+     80.0,
+     40.0,
+     30.000000000000004
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 16
+   }
+  },
+  {
+   "number": 21,
+   "name": "dovetail-slide",
+   "folder": "parts/21-dovetail-slide",
+   "what": "dovetail-section bar with two through holes",
+   "original_sha256": "5c91f02b51bba4a7b149068f4c384590a9f6c5feec5fe2cf7ca7d187116369c6",
+   "volume_mm3": 32168.76110196153,
+   "bbox": {
+    "max": [
+     80.0,
+     40.0,
+     12.000000000000028
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -3.552713678800501e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 6
+   }
+  },
+  {
+   "number": 22,
+   "name": "gusset-angle",
+   "folder": "parts/22-gusset-angle",
+   "what": "L angle stiffened by a triangular gusset in the middle",
+   "original_sha256": "07ecd014590b0c2b33135d958812363d9db217c653445345cfcef032c896b457",
+   "volume_mm3": 24750.0,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     40.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 11
+   }
+  },
+  {
+   "number": 23,
+   "name": "cross-plate",
+   "folder": "parts/23-cross-plate",
+   "what": "plus-shaped plate with rounded inside corners and a hole in each arm",
+   "original_sha256": "d9e367731f6efbaa217047232dfc4337d6d6b81fb4eea27bfb09e267bd79cbb6",
+   "volume_mm3": 19034.17708878614,
+   "bbox": {
+    "max": [
+     40.0,
+     40.0,
+     6.000000000000001
+    ],
+    "min": [
+     -40.0,
+     -40.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "plane": 14
+   }
+  },
+  {
+   "number": 24,
+   "name": "washer",
+   "folder": "parts/24-washer",
+   "what": "flat washer with a chamfered outer top edge",
+   "original_sha256": "6553b9c3c5c14cb7263b50868fa596b10fd68c06f437d4b4a16f403586c0c27b",
+   "volume_mm3": 1710.7280995735418,
+   "bbox": {
+    "max": [
+     15.0,
+     3.0000000000003215,
+     15.0
+    ],
+    "min": [
+     -15.0,
+     0.0,
+     -15.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 2,
+    "plane": 2
+   }
+  },
+  {
+   "number": 25,
+   "name": "flatted-spacer",
+   "folder": "parts/25-flatted-spacer",
+   "what": "round spacer with two flats across it and a bore",
+   "original_sha256": "08575adfc8bd8134c44598c17a0c63ca907189e624d69514e2dcff7439d2c1f7",
+   "volume_mm3": 6935.80683428657,
+   "bbox": {
+    "max": [
+     7.999999999999998,
+     9.999999999999998,
+     30.000000000000007
+    ],
+    "min": [
+     -8.000000000000002,
+     -9.999999999999998,
+     -7.105427357601002e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 4
+   }
+  },
+  {
+   "number": 26,
+   "name": "domed-knob",
+   "folder": "parts/26-domed-knob",
+   "what": "turned knob with a domed top, a grip step and a blind bore underneath",
+   "original_sha256": "a976dc8a54c87df6de43c5a7ad35f5baa40c12ae02c3c08ca3c65e7d16413052",
+   "volume_mm3": 11961.6396530787,
+   "bbox": {
+    "max": [
+     15.0,
+     24.771243294126222,
+     15.0
+    ],
+    "min": [
+     -15.0,
+     0.0,
+     -15.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 3,
+    "sphere": 1
+   }
+  },
+  {
+   "number": 27,
+   "name": "keyed-pulley",
+   "folder": "parts/27-keyed-pulley",
+   "what": "turned flat-belt pulley with a hub, a bore and a keyway along the bore",
+   "original_sha256": "9a133dcea0e3ee3ed013113bd107e85efb5ea2eef19a675ce0f3b2bb024361ce",
+   "volume_mm3": 15134.635559258455,
+   "bbox": {
+    "max": [
+     20.0,
+     18.000000000000007,
+     20.0
+    ],
+    "min": [
+     -20.0,
+     0.0,
+     -20.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 6
+   }
+  },
+  {
+   "number": 28,
+   "name": "keyed-shaft",
+   "folder": "parts/28-keyed-shaft",
+   "what": "round shaft with a keyway milled along its top and chamfered ends",
+   "original_sha256": "5dd0294e3591975bb317793d749672c16c083dbe75c2f5a7c4f9448a89d5ca9d",
+   "volume_mm3": 11585.37253512933,
+   "bbox": {
+    "max": [
+     60.00000000000005,
+     7.999999999999997,
+     8.000000000000004
+    ],
+    "min": [
+     -4.2841949414483814e-14,
+     -8.000000000000004,
+     -7.999999999999999
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 29,
+   "name": "hex-bolt-blank",
+   "folder": "parts/29-hex-bolt-blank",
+   "what": "hex head on a round shank, the shank end chamfered",
+   "original_sha256": "fc0eda6a680b852750416b00ca7d301063c0ebf5f5f019efb4bb9f04e3db1a4c",
+   "volume_mm3": 4093.503132475593,
+   "bbox": {
+    "max": [
+     9.814955,
+     8.5,
+     37.0
+    ],
+    "min": [
+     -9.814955000000001,
+     -8.5,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 1,
+    "plane": 9
+   }
+  },
+  {
+   "number": 30,
+   "name": "flanged-pipe",
+   "folder": "parts/30-flanged-pipe",
+   "what": "tube with a flange at each end, each with four bolt holes",
+   "original_sha256": "454276d0156520cf55f4769c44cae43d892d17d8082734866a7963017f218877",
+   "volume_mm3": 39357.87276417298,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     60.000000000000014
+    ],
+    "min": [
+     -30.0,
+     -30.0,
+     -4.895803312642115e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 4
+   }
+  },
+  {
+   "number": 31,
+   "name": "funnel",
+   "folder": "parts/31-funnel",
+   "what": "thin-walled turned funnel: a cone of 2 mm wall running into a spout",
+   "original_sha256": "1f38db686bba6d84d114c1b863bffa19083986632726300a70c420d3a72a1128",
+   "volume_mm3": 7665.486074759105,
+   "bbox": {
+    "max": [
+     30.0,
+     50.0,
+     30.0
+    ],
+    "min": [
+     -30.0,
+     0.0,
+     -30.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 2,
+    "plane": 2
+   }
+  },
+  {
+   "number": 32,
+   "name": "round-end-pin",
+   "folder": "parts/32-round-end-pin",
+   "what": "turned pin with hemispherical ends and a retaining groove",
+   "original_sha256": "4fd2e230f81927d34d6f3622dae83b26c9bbf8dc2a3d5ac694dfc67b39bc00bf",
+   "volume_mm3": 3608.6427614234767,
+   "bbox": {
+    "max": [
+     5.0,
+     50.0,
+     5.0
+    ],
+    "min": [
+     -5.0,
+     0.0,
+     -5.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 2,
+    "sphere": 2
+   }
+  },
+  {
+   "number": 33,
+   "name": "open-box",
+   "folder": "parts/33-open-box",
+   "what": "open-topped box with rounded vertical corners and 2 mm walls",
+   "original_sha256": "e16e1532534d64f6e973f795736f19860ff44b5f3a62fd0094555972646bf48a",
+   "volume_mm3": 15009.48655706873,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "plane": 11
+   }
+  },
+  {
+   "number": 34,
+   "name": "drafted-boss",
+   "folder": "parts/34-drafted-boss",
+   "what": "plate with a 5 degree drafted round boss and a hole through it",
+   "original_sha256": "53ec589b97ced4b63a56b3f0a055f18a9fb3d0f73b2536a368cc6feed8268f16",
+   "volume_mm3": 21115.710820303877,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     20.00000000000004
+    ],
+    "min": [
+     -30.0,
+     -30.0,
+     -1.5239735149190123e-14
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 35,
+   "name": "chamfered-cube",
+   "folder": "parts/35-chamfered-cube",
+   "what": "cube with all twelve edges chamfered",
+   "original_sha256": "17a3591e4634ab2bc6a43a8e41cbc1cdf9015c3b05c63f19d6a7755eeac6d9b1",
+   "volume_mm3": 26328.0,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 18
+   }
+  },
+  {
+   "number": 36,
+   "name": "filleted-cube",
+   "folder": "parts/36-filleted-cube",
+   "what": "cube with all twelve edges rounded",
+   "original_sha256": "b6775365e823eac28040e31922c3c744534a478719783f6256542035d2483ffd",
+   "volume_mm3": 26340.849375055415,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 6,
+    "sphere": 8
+   }
+  },
+  {
+   "number": 37,
+   "name": "hinge-leaf",
+   "folder": "parts/37-hinge-leaf",
+   "what": "hinge leaf: a plate with a gapped knuckle along one edge and a pin hole through it",
+   "original_sha256": "97985406258a637cd0cd5bc09b4632c0f9e8dad1b01d3dac14ef670b33d80dde",
+   "volume_mm3": 5733.538483469631,
+   "bbox": {
+    "max": [
+     50.000000000000014,
+     30.0,
+     8.000000000000002
+    ],
+    "min": [
+     0.0,
+     -4.000000000000003,
+     -2.4112978584055302e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 8
+   }
+  },
+  {
+   "number": 38,
+   "name": "bearing-housing",
+   "folder": "parts/38-bearing-housing",
+   "what": "base plate with a round boss lying across it, bored through, and two base holes",
+   "original_sha256": "0850bbbc71f333c16d1374d4f9834cc06a27adce7c7a455da087ff80b7e646cb",
+   "volume_mm3": 54440.26493985907,
+   "bbox": {
+    "max": [
+     40.0,
+     30.000000000000004,
+     50.0
+    ],
+    "min": [
+     -40.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 9
+   }
+  },
+  {
+   "number": 39,
+   "name": "lattice-plate",
+   "folder": "parts/39-lattice-plate",
+   "what": "plate with a 3 x 3 grid of square windows",
+   "original_sha256": "5d0485bb71fcf9ce6fc75e8faff976f2feae8a0799638e0d8642f8127eb39312",
+   "volume_mm3": 16384.0,
+   "bbox": {
+    "max": [
+     80.0,
+     80.0,
+     4.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 42
+   }
+  },
+  {
+   "number": 40,
+   "name": "slotted-disc",
+   "folder": "parts/40-slotted-disc",
+   "what": "disc with six radial slots round a centre hole",
+   "original_sha256": "bd8beaa118fd7708e0f6ba626bc9a6aad48fa87fc902d779154815093d51ae2f",
+   "volume_mm3": 20839.02453460292,
+   "bbox": {
+    "max": [
+     39.99999999999999,
+     40.0,
+     5.000000000000001
+    ],
+    "min": [
+     -39.99999999999999,
+     -39.99999999999999,
+     -4.4969428610404454e-17
+    ]
+   },
+   "faces": {
+    "cylinder": 14,
+    "plane": 14
+   }
+  },
+  {
+   "number": 41,
+   "name": "cable-clip",
+   "folder": "parts/41-cable-clip",
+   "what": "cable clip: a split ring standing on a flat tab with a screw hole",
+   "original_sha256": "65cb30deac2b141268f3c8e39ea733cb3b099c3b4b502a223bef0e9875d369e5",
+   "volume_mm3": 1198.432117504008,
+   "bbox": {
+    "max": [
+     15.0,
+     10.000000000000002,
+     14.70820393249937
+    ],
+    "min": [
+     -15.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 9
+   }
+  },
+  {
+   "number": 42,
+   "name": "corner-bracket",
+   "folder": "parts/42-corner-bracket",
+   "what": "three square plates meeting at a corner, a hole in each",
+   "original_sha256": "970dd99d98a259ce23c8b5bfea50ef91d36a732f95f5e585e994b166f68c8308",
+   "volume_mm3": 17004.7079934123,
+   "bbox": {
+    "max": [
+     40.0,
+     40.0,
+     40.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 9
+   }
+  },
+  {
+   "number": 43,
+   "name": "cross-drilled",
+   "folder": "parts/43-cross-drilled",
+   "what": "round bar with two holes drilled across it at right angles, at different heights",
+   "original_sha256": "31f3c2494ecfc8f5189f9ed78006a16039b35adb2402b2e236311c9097dd800b",
+   "volume_mm3": 25285.45695441954,
+   "bbox": {
+    "max": [
+     15.0,
+     15.0,
+     40.0
+    ],
+    "min": [
+     -15.0,
+     -15.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "plane": 2
+   }
+  },
+  {
+   "number": 44,
+   "name": "wedge",
+   "folder": "parts/44-wedge",
+   "what": "wedge block with a sloped top and a hole through its base",
+   "original_sha256": "ba792484f98a6bc784d5301f4ca27f288a1a29d97ac24335938d1b83be3ce22c",
+   "volume_mm3": 35597.87614034051,
+   "bbox": {
+    "max": [
+     60.0,
+     30.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -1.7763568394002505e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 45,
+   "name": "rect-tube",
+   "folder": "parts/45-rect-tube",
+   "what": "rectangular tube with rounded corners inside and out",
+   "original_sha256": "b4f27058c93c3b8ab35cff85499ea1238b6328e4971dafb4a4f185ac2bdd2dc9",
+   "volume_mm3": 23518.14120077699,
+   "bbox": {
+    "max": [
+     40.0,
+     25.0,
+     70.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "plane": 10
+   }
+  },
+  {
+   "number": 46,
+   "name": "grooved-standoff",
+   "folder": "parts/46-grooved-standoff",
+   "what": "turned standoff with a relief groove, chamfered ends and a tapping hole each end",
+   "original_sha256": "788146e34ce110ae3b7574fbbb58713c13a51ba8997d4161811012850fd22ed2",
+   "volume_mm3": 3023.661454164237,
+   "bbox": {
+    "max": [
+     6.0,
+     30.00000000000001,
+     6.000000000000001
+    ],
+    "min": [
+     -6.000000000000002,
+     -9.492406860545122e-15,
+     -6.000000000000001
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 5,
+    "plane": 6
+   }
+  },
+  {
+   "number": 47,
+   "name": "u-handle",
+   "folder": "parts/47-u-handle",
+   "what": "U-shaped handle with rounded inside corners and a screw hole in each foot",
+   "original_sha256": "b0b2b644d9927be1cd26410c092117d371a8a4b4915021806de2b1b05ed2ba4b",
+   "volume_mm3": 9107.555351549801,
+   "bbox": {
+    "max": [
+     80.0,
+     12.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 14
+   }
+  },
+  {
+   "number": 48,
+   "name": "snap-hook",
+   "folder": "parts/48-snap-hook",
+   "what": "snap-fit hook: a thin cantilever on a base with a sloped catch at its tip",
+   "original_sha256": "d64059af119b9be15d386546778fb5f20c41289226e04c7189a82d32f32c4f11",
+   "volume_mm3": 1536.0000000000002,
+   "bbox": {
+    "max": [
+     20.0,
+     8.0,
+     40.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 12
+   }
+  },
+  {
+   "number": 49,
+   "name": "heat-sink",
+   "folder": "parts/49-heat-sink",
+   "what": "heat sink: a base plate with eight thin fins",
+   "original_sha256": "bc12e59294a984b1aefadf382660a625a402c0b17548c8c124fbe04043b919da",
+   "volume_mm3": 20800.0,
+   "bbox": {
+    "max": [
+     50.0,
+     40.0,
+     24.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 38
+   }
+  },
+  {
+   "number": 50,
+   "name": "sloped-block",
+   "folder": "parts/50-sloped-block",
+   "what": "block with a large 45 degree chamfer along one top edge and a pocket in one side",
+   "original_sha256": "0bb49c401de651d10e6fefd9233744e4df41f42d10eb07552f524e73445f6090",
+   "volume_mm3": 66480.0,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 12
+   }
+  },
+  {
+   "number": 51,
+   "name": "round-top-plate",
+   "folder": "parts/51-round-top-plate",
+   "what": "plate with rounded corners and its whole top edge rounded",
+   "original_sha256": "afcc38631f9835a5258f74476713fc10d9c4365174fd91d1718fbe06995d4a90",
+   "volume_mm3": 31351.508823772758,
+   "bbox": {
+    "max": [
+     80.0,
+     50.00000000000001,
+     8.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "other": 4,
+    "plane": 6
+   }
+  },
+  {
+   "number": 52,
+   "name": "chamfer-top-block",
+   "folder": "parts/52-chamfer-top-block",
+   "what": "block with all four top edges chamfered, the vertical edges left sharp",
+   "original_sha256": "2cc113738c5a37652d9c47c47c67a471635de9201dacdd79d2ea91939da3cdea",
+   "volume_mm3": 47610.66666666667,
+   "bbox": {
+    "max": [
+     60.0,
+     40.00000000000001,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 10
+   }
+  },
+  {
+   "number": 53,
+   "name": "filleted-boss",
+   "folder": "parts/53-filleted-boss",
+   "what": "plate with a round boss, a concave fillet round its foot and its top edge rounded",
+   "original_sha256": "7a266dc4acde46707d971925748ef5ad073a5e582f6a6b1a6333e145201bf31f",
+   "volume_mm3": 26412.55335132898,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     21.0
+    ],
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "other": 2,
+    "plane": 7
+   }
+  },
+  {
+   "number": 54,
+   "name": "chamfered-holes",
+   "folder": "parts/54-chamfered-holes",
+   "what": "plate with four holes, each with its top edge chamfered",
+   "original_sha256": "71af58f014377b3b955b681dd2e32b39c9c9c28f9d6bd7a9f75f11c3481f565b",
+   "volume_mm3": 20737.0502886998,
+   "bbox": {
+    "max": [
+     70.0,
+     40.0,
+     8.000000000000043
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 4,
+    "cylinder": 4,
+    "plane": 6
+   }
+  },
+  {
+   "number": 55,
+   "name": "two-distance-chamfer",
+   "folder": "parts/55-two-distance-chamfer",
+   "what": "block with one edge chamfered unequally: 6 mm one way, 3 mm the other",
+   "original_sha256": "c89a25d805c23d120fe893fe3c2476cb07132bc348ff5cc17813b5190a9a4325",
+   "volume_mm3": 37050.0,
+   "bbox": {
+    "max": [
+     50.0,
+     30.0,
+     25.000000000000007
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 7
+   }
+  },
+  {
+   "number": 56,
+   "name": "filleted-pocket",
+   "folder": "parts/56-filleted-pocket",
+   "what": "block with a pocket whose vertical corners are rounded and whose floor edges are filleted",
+   "original_sha256": "9447799db061b4f76b720156ee978d88ba8bfd56b1f302f6433f3ea151993db6",
+   "volume_mm3": 55435.11997762135,
+   "bbox": {
+    "max": [
+     70.0,
+     50.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "other": 4,
+    "plane": 11
+   }
+  },
+  {
+   "number": 57,
+   "name": "round-and-chamfer",
+   "folder": "parts/57-round-and-chamfer",
+   "what": "block with one top edge rounded and the next one chamfered",
+   "original_sha256": "d60e0cbbb1d1aaa7661055f8d7daa30cd046db48a6a28e7710df5e681a4cda27",
+   "volume_mm3": 59331.74770424681,
+   "bbox": {
+    "max": [
+     50.0,
+     40.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 58,
+   "name": "bent-bracket",
+   "folder": "parts/58-bent-bracket",
+   "what": "L bracket bent like sheet: inside bend R4, outside bend R8",
+   "original_sha256": "740874190596d2d4d9fcb323a23d074607e8d84de50fb38f8452f823f4702810",
+   "volume_mm3": 8810.973355292324,
+   "bbox": {
+    "max": [
+     30.0,
+     40.0,
+     40.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 8
+   }
+  },
+  {
+   "number": 59,
+   "name": "rounded-slot",
+   "folder": "parts/59-rounded-slot",
+   "what": "plate with a through slot whose top edges are rounded",
+   "original_sha256": "2575cd71950ea80bf3e1b930f3ac1db589a3b5da5ed173b4add26606d93563eb",
+   "volume_mm3": 19326.524410141446,
+   "bbox": {
+    "max": [
+     70.0,
+     40.0,
+     8.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "other": 2,
+    "plane": 8
+   }
+  },
+  {
+   "number": 60,
+   "name": "round-puck",
+   "folder": "parts/60-round-puck",
+   "what": "round puck with its top edge rounded and its bottom edge chamfered",
+   "original_sha256": "f23fa638a9a93173fb7a696ef48695d22c201f1f7c250f5f195c9f7dbd111de8",
+   "volume_mm3": 18477.141594665052,
+   "bbox": {
+    "max": [
+     20.000000000000004,
+     20.000000000000007,
+     15.0
+    ],
+    "min": [
+     -20.0,
+     -19.999999999999996,
+     -6.669762083899407e-14
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 1,
+    "other": 1,
+    "plane": 2
+   }
+  }
+ ]
+}

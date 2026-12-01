@@ -1,0 +1,24 @@
+{
+ "name": "Corner bracket",
+ "volume_mm3": 17004.7079934123,
+ "area_mm2": 9656.548667764617,
+ "bbox": {
+  "max": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 3,
+  "plane": 9
+ },
+ "faces": 12,
+ "edges": 30,
+ "closed": true
+}

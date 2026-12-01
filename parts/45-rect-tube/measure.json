@@ -1,0 +1,24 @@
+{
+ "name": "Rect tube",
+ "volume_mm3": 23518.14120077699,
+ "area_mm2": 16350.707691968766,
+ "bbox": {
+  "max": [
+   40.0,
+   25.0,
+   70.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "plane": 10
+ },
+ "faces": 18,
+ "edges": 48,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Funnel",
+ "volume_mm3": 7665.486074759105,
+ "area_mm2": 9891.224952575576,
+ "bbox": {
+  "max": [
+   30.0,
+   50.0,
+   30.0
+  ],
+  "min": [
+   -30.0,
+   0.0,
+   -30.0
+  ]
+ },
+ "face_types": {
+  "cone": 2,
+  "cylinder": 2,
+  "plane": 2
+ },
+ "faces": 6,
+ "edges": 10,
+ "closed": true
+}

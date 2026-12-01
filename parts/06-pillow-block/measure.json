@@ -1,0 +1,24 @@
+{
+ "name": "Pillow block",
+ "volume_mm3": 51541.38205544469,
+ "area_mm2": 12423.267348653595,
+ "bbox": {
+  "max": [
+   40.0,
+   30.000000000000004,
+   46.0
+  ],
+  "min": [
+   -40.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 4,
+  "plane": 9
+ },
+ "faces": 13,
+ "edges": 33,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Flanged bushing",
+ "volume_mm3": 12460.865461076122,
+ "area_mm2": 6162.90378836337,
+ "bbox": {
+  "max": [
+   22.0,
+   25.000000000000032,
+   22.0
+  ],
+  "min": [
+   -22.0,
+   -8.201702666393175e-17,
+   -22.0
+  ]
+ },
+ "face_types": {
+  "cone": 1,
+  "cylinder": 7,
+  "plane": 3
+ },
+ "faces": 11,
+ "edges": 23,
+ "closed": true
+}

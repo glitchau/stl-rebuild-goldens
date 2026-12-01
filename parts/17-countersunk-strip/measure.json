@@ -1,0 +1,25 @@
+{
+ "name": "Countersunk strip",
+ "volume_mm3": 10370.583554162446,
+ "area_mm2": 5042.907289825849,
+ "bbox": {
+  "max": [
+   90.0,
+   20.0,
+   6.000000000000039
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 3,
+  "cylinder": 3,
+  "plane": 6
+ },
+ "faces": 12,
+ "edges": 30,
+ "closed": true
+}

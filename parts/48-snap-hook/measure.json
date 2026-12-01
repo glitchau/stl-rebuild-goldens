@@ -1,0 +1,23 @@
+{
+ "name": "Snap hook",
+ "volume_mm3": 1536.0000000000002,
+ "area_mm2": 1357.254833995939,
+ "bbox": {
+  "max": [
+   20.0,
+   8.0,
+   40.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 12
+ },
+ "faces": 12,
+ "edges": 30,
+ "closed": true
+}

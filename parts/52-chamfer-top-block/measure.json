@@ -1,0 +1,23 @@
+{
+ "name": "Chamfer top block",
+ "volume_mm3": 47610.66666666667,
+ "area_mm2": 8559.05800795127,
+ "bbox": {
+  "max": [
+   60.0,
+   40.00000000000001,
+   20.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 10
+ },
+ "faces": 10,
+ "edges": 20,
+ "closed": true
+}

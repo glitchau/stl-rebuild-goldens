@@ -1,0 +1,23 @@
+{
+ "name": "Chamfered cube",
+ "volume_mm3": 26328.0,
+ "area_mm2": 4972.410388417766,
+ "bbox": {
+  "max": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 18
+ },
+ "faces": 18,
+ "edges": 48,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Filleted boss",
+ "volume_mm3": 26412.55335132898,
+ "area_mm2": 9464.125894951956,
+ "bbox": {
+  "max": [
+   30.0,
+   30.0,
+   21.0
+  ],
+  "min": [
+   -30.0,
+   -30.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 1,
+  "other": 2,
+  "plane": 7
+ },
+ "faces": 10,
+ "edges": 19,
+ "closed": true
+}

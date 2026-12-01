@@ -1,0 +1,23 @@
+{
+ "name": "Ribbed tray",
+ "volume_mm3": 51960.0,
+ "area_mm2": 28086.337976665272,
+ "bbox": {
+  "max": [
+   100.0,
+   60.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 27
+ },
+ "faces": 27,
+ "edges": 75,
+ "closed": true
+}
