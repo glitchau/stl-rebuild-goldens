@@ -1,0 +1,14 @@
+{
+ "name": "block-all-round",
+ "what": "block with every edge rounded R3, rolling-ball spheres at the corners",
+ "dims": {
+  "block_length": 40,
+  "block_width": 30,
+  "block_height": 20,
+  "edge_radius": 3
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1
+ }
+}

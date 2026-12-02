@@ -1,0 +1,15 @@
+{
+ "name": "star-plate-blends",
+ "what": "five-point star plate, its vertical corners R2 (convex and concave) and its top edge R1 all round",
+ "dims": {
+  "outer_radius": 30,
+  "inner_radius": 15,
+  "plate_thickness": 8,
+  "corner_radius": 2,
+  "top_radius": 1
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 2
+ }
+}

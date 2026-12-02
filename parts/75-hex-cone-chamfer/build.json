@@ -1,0 +1,87 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "across_flats",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "prism_height",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "chamfer_angle",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Hexagon"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      11.547005,
+      0.0
+     ],
+     [
+      5.773503,
+      10.0
+     ],
+     [
+      -5.773503,
+      10.0
+     ],
+     [
+      -11.547005,
+      0.0
+     ],
+     [
+      -5.773503,
+      -10.0
+     ],
+     [
+      5.773503,
+      -10.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "prism_height",
+    "body_name": "Hex cone chamfer"
+   }
+  },
+  {
+   "command": "solid.cone",
+   "params": {
+    "radius": 35.980762,
+    "top_radius": 10,
+    "height": 15,
+    "operation": "intersect"
+   }
+  }
+ ]
+}

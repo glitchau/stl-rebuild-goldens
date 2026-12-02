@@ -1,0 +1,74 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_length",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "start_radius",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_radius",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "block_length",
+    "width": "block_width",
+    "height": "block_height",
+    "body_name": "Variable round"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      30,
+      0,
+      20
+     ]
+    ],
+    "type": "variable",
+    "radius": "start_radius",
+    "radius2": "end_radius",
+    "start": [
+     0,
+     0,
+     20
+    ],
+    "tangent_chain": false
+   }
+  }
+ ]
+}

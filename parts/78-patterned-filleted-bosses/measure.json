@@ -1,0 +1,25 @@
+{
+ "name": "Patterned filleted bosses",
+ "volume_mm3": 31341.446527226286,
+ "area_mm2": 12233.153630644614,
+ "bbox": {
+  "max": [
+   80.0,
+   60.0,
+   14.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 4,
+  "other": 4,
+  "plane": 10
+ },
+ "faces": 18,
+ "edges": 32,
+ "closed": true
+}

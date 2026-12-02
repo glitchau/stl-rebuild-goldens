@@ -1,0 +1,14 @@
+{
+ "name": "block-all-chamfer",
+ "what": "block with every edge chamfered 2, a small triangle at each corner",
+ "dims": {
+  "block_length": 40,
+  "block_width": 30,
+  "block_height": 20,
+  "edge_chamfer": 2
+ },
+ "features": {
+  "extrude": 1,
+  "chamfer": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "block-chamfer-then-round",
+ "what": "block with its top edges chamfered 2, then its vertical edges rounded R5 (B1 in the other order)",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 20,
+  "corner_radius": 5,
+  "top_chamfer": 2
+ },
+ "features": {
+  "extrude": 1,
+  "chamfer": 1,
+  "fillet": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "All round",
+ "volume_mm3": 23340.849375055433,
+ "area_mm2": 4726.26536188002,
+ "bbox": {
+  "max": [
+   40.0,
+   30.0,
+   20.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 12,
+  "plane": 6,
+  "sphere": 8
+ },
+ "faces": 26,
+ "edges": 48,
+ "closed": true
+}

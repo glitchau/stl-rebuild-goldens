@@ -1,0 +1,217 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_pitch_x",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_pitch_y",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_chamfer",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bottom_round",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_chamfer",
+    "expression": "0.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_height",
+    "body_name": "Cover",
+    "corner": [
+     -40,
+     -25,
+     0
+    ]
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "Cover",
+    "edges": [
+     [
+      -40,
+      -25,
+      10
+     ],
+     [
+      40,
+      -25,
+      10
+     ],
+     [
+      40,
+      25,
+      10
+     ],
+     [
+      -40,
+      25,
+      10
+     ]
+    ],
+    "radius": "corner_radius",
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -30,
+     -15,
+     20
+    ],
+    "clearance": "M6",
+    "fit": "normal",
+    "targets": [
+     "Cover"
+    ]
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Hole1"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "hole_pitch_x",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "hole_pitch_y"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "body": "Cover",
+    "edges": [
+     [
+      0,
+      -25,
+      20
+     ]
+    ],
+    "distance": "top_chamfer",
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "body": "Cover",
+    "edges": [
+     [
+      0,
+      -25,
+      0
+     ]
+    ],
+    "radius": "bottom_round",
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "body": "Cover",
+    "edges": [
+     [
+      -26.7,
+      -15,
+      20
+     ],
+     [
+      33.3,
+      -15,
+      20
+     ],
+     [
+      -26.7,
+      15,
+      20
+     ],
+     [
+      33.3,
+      15,
+      20
+     ]
+    ],
+    "distance": "hole_chamfer",
+    "tangent_chain": false
+   }
+  }
+ ]
+}

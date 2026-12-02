@@ -1,0 +1,16 @@
+{
+ "name": "alternating-top-edges",
+ "what": "block whose two long top edges are rounded R3 and two short top edges chamfered 3",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 20,
+  "edge_radius": 3,
+  "edge_chamfer": 3
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1,
+  "chamfer": 1
+ }
+}

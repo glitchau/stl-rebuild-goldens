@@ -1,0 +1,23 @@
+{
+ "name": "All chamfer",
+ "volume_mm3": 23327.999999999996,
+ "area_mm2": 4772.410388417765,
+ "bbox": {
+  "max": [
+   40.0,
+   30.0,
+   20.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 18
+ },
+ "faces": 18,
+ "edges": 48,
+ "closed": true
+}

@@ -1,0 +1,15 @@
+{
+ "name": "block-variable-round",
+ "what": "block with one top edge rounded with a radius running from 2 to 6",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 20,
+  "start_radius": 2,
+  "end_radius": 6
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "name": "cover-block",
+ "what": "Part F1's cover: block with vertical edges R6, top outline chamfered 1.5, bottom outline R1, four M6 clearance holes chamfered 0.5",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 50,
+  "plate_height": 20,
+  "corner_radius": 6,
+  "hole_pitch_x": 60,
+  "hole_pitch_y": 30,
+  "top_chamfer": 1.5,
+  "bottom_round": 1,
+  "hole_chamfer": 0.5
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 2,
+  "hole": 1,
+  "pattern": 1,
+  "chamfer": 2
+ }
+}

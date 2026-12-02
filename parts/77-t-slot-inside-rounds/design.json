@@ -1,0 +1,17 @@
+{
+ "name": "t-slot-inside-rounds",
+ "what": "block with a T-slot along it, the four inside corners of the slot's head filleted R1",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 30,
+  "neck_width": 12,
+  "head_width": 28,
+  "inside_radius": 1
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 2,
+  "fillet": 1
+ }
+}

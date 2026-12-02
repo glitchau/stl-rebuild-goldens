@@ -1,0 +1,96 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_length",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_chamfer",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "block_length",
+    "width": "block_width",
+    "height": "block_height",
+    "body_name": "Round then chamfer"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      0,
+      0,
+      10.0
+     ],
+     [
+      60,
+      0,
+      10.0
+     ],
+     [
+      60,
+      40,
+      10.0
+     ],
+     [
+      0,
+      40,
+      10.0
+     ]
+    ],
+    "radius": "corner_radius",
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      30,
+      0,
+      20
+     ]
+    ],
+    "distance": "top_chamfer",
+    "tangent_chain": true
+   }
+  }
+ ]
+}

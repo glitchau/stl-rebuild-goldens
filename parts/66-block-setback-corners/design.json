@@ -1,0 +1,15 @@
+{
+ "name": "block-setback-corners",
+ "what": "block with every edge rounded R3 and its corners set back 6 with curvature-continuous patches",
+ "dims": {
+  "block_length": 40,
+  "block_width": 30,
+  "block_height": 20,
+  "edge_radius": 3,
+  "setback": 6
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1
+ }
+}

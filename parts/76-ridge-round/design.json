@@ -1,0 +1,15 @@
+{
+ "name": "ridge-round",
+ "what": "prism with a roof-shaped section (slopes of 30 degrees), its 120 degree ridge rounded R2",
+ "dims": {
+  "prism_length": 50,
+  "prism_width": 40,
+  "wall_height": 10,
+  "roof_slope": 30,
+  "ridge_radius": 2
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1
+ }
+}

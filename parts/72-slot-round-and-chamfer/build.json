@@ -1,0 +1,137 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_length",
+    "expression": "28",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_round",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_chamfer",
+    "expression": "0.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "body_name": "Slot round and chamfer"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 20,
+    "width": "slot_width",
+    "height": "plate_thickness",
+    "corner": [
+     25,
+     16,
+     0
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "slot_width",
+    "height": "plate_thickness",
+    "base": [
+     25,
+     20,
+     0
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "slot_width",
+    "height": "plate_thickness",
+    "base": [
+     45,
+     20,
+     0
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      35,
+      16,
+      8
+     ]
+    ],
+    "radius": "slot_round",
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      35,
+      16,
+      0
+     ]
+    ],
+    "distance": "slot_chamfer",
+    "tangent_chain": true
+   }
+  }
+ ]
+}

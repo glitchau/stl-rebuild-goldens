@@ -1,0 +1,20 @@
+{
+ "name": "l-bracket-blends",
+ "what": "L bracket with its inside bend filleted R4 and outside rounded R8, two holes in the base chamfered 0.5",
+ "dims": {
+  "base_length": 60,
+  "bracket_width": 40,
+  "thickness": 6,
+  "upright_height": 50,
+  "inside_radius": 4,
+  "outside_radius": 8,
+  "hole_diameter": 6,
+  "hole_chamfer": 0.5
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 2,
+  "hole": 2,
+  "chamfer": 1
+ }
+}

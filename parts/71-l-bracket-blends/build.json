@@ -1,0 +1,155 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_length",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bracket_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "thickness",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "upright_height",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "inside_radius",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "outside_radius",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_chamfer",
+    "expression": "0.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "base_length",
+    "width": "bracket_width",
+    "height": "thickness",
+    "body_name": "L bracket blends"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "thickness",
+    "width": "bracket_width",
+    "height": "upright_height",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      6,
+      20,
+      6
+     ]
+    ],
+    "radius": "inside_radius"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      0,
+      20,
+      0
+     ]
+    ],
+    "radius": "outside_radius"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     40,
+     12,
+     6
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     40,
+     28,
+     6
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      43,
+      12,
+      6
+     ],
+     [
+      43,
+      28,
+      6
+     ]
+    ],
+    "distance": "hole_chamfer",
+    "tangent_chain": false
+   }
+  }
+ ]
+}

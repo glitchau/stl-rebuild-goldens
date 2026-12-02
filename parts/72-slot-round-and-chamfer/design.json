@@ -1,0 +1,19 @@
+{
+ "name": "slot-round-and-chamfer",
+ "what": "plate with a through slot, the slot's top edge rounded R1.5 and its bottom edge chamfered 0.5",
+ "dims": {
+  "plate_length": 70,
+  "plate_width": 40,
+  "plate_thickness": 8,
+  "slot_length": 28,
+  "slot_width": 8,
+  "slot_round": 1.5,
+  "slot_chamfer": 0.5
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 1,
+  "fillet": 1,
+  "chamfer": 1
+ }
+}

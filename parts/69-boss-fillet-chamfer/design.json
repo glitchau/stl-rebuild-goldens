@@ -1,0 +1,17 @@
+{
+ "name": "boss-fillet-chamfer",
+ "what": "plate with a round boss, a fillet R3 at its foot and its top edge chamfered 1",
+ "dims": {
+  "plate_size": 60,
+  "plate_thickness": 6,
+  "boss_diameter": 20,
+  "boss_height": 12,
+  "foot_radius": 3,
+  "top_chamfer": 1
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1,
+  "chamfer": 1
+ }
+}

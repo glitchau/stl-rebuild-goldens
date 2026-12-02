@@ -1,0 +1,21 @@
+{
+ "name": "pocket-floor-and-rim",
+ "what": "plate with a rounded-rectangle pocket, its floor edges filleted R2 and its rim chamfered 1",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 60,
+  "plate_thickness": 10,
+  "pocket_length": 40,
+  "pocket_width": 30,
+  "pocket_depth": 6,
+  "corner_radius": 5,
+  "floor_radius": 2,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "extrude": 1,
+  "pocket": 1,
+  "fillet": 2,
+  "chamfer": 1
+ }
+}

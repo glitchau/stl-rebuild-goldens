@@ -1,0 +1,19 @@
+{
+ "name": "patterned-filleted-bosses",
+ "what": "plate with four round bosses, each with a foot fillet R1, the boss and its fillet patterned 2 x 2",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 60,
+  "plate_thickness": 6,
+  "boss_diameter": 10,
+  "boss_height": 8,
+  "foot_radius": 1,
+  "pitch_x": 50,
+  "pitch_y": 30
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1,
+  "pattern": 1
+ }
+}

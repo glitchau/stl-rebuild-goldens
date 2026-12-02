@@ -1,0 +1,20 @@
+{
+ "name": "turned-pin-blends",
+ "what": "turned pin: a \u00d812 shank and \u00d818 head, both ends chamfered 1, the shoulder filleted R1, a groove with R0.5 corners",
+ "dims": {
+  "shank_diameter": 12,
+  "head_diameter": 18,
+  "shank_length": 40,
+  "head_length": 10,
+  "groove_depth": 1,
+  "groove_width": 3,
+  "end_chamfer": 1,
+  "shoulder_radius": 1,
+  "groove_radius": 0.5
+ },
+ "features": {
+  "revolve": 1,
+  "chamfer": 2,
+  "fillet": 2
+ }
+}

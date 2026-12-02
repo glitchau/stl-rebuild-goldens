@@ -1,0 +1,26 @@
+{
+ "name": "Boss fillet chamfer",
+ "volume_mm3": 25469.02894491703,
+ "area_mm2": 9278.975350761342,
+ "bbox": {
+  "max": [
+   30.0,
+   30.0,
+   18.000000000000004
+  ],
+  "min": [
+   -30.0,
+   -30.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 1,
+  "cylinder": 1,
+  "other": 1,
+  "plane": 7
+ },
+ "faces": 10,
+ "edges": 19,
+ "closed": true
+}

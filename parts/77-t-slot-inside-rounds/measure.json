@@ -1,0 +1,24 @@
+{
+ "name": "T slot inside rounds",
+ "volume_mm3": 56034.33629385641,
+ "area_mm2": 12813.04422698,
+ "bbox": {
+  "max": [
+   60.0,
+   40.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 4,
+  "plane": 14
+ },
+ "faces": 18,
+ "edges": 48,
+ "closed": true
+}

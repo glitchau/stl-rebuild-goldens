@@ -1,0 +1,26 @@
+{
+ "name": "Slot round and chamfer",
+ "volume_mm3": 20677.137533489466,
+ "area_mm2": 7400.84739107594,
+ "bbox": {
+  "max": [
+   70.0,
+   40.0,
+   8.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   -1.1102230246251565e-16
+  ]
+ },
+ "face_types": {
+  "cone": 2,
+  "cylinder": 4,
+  "other": 3,
+  "plane": 10
+ },
+ "faces": 19,
+ "edges": 43,
+ "closed": true
+}

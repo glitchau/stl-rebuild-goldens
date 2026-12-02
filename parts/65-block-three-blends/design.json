@@ -1,0 +1,17 @@
+{
+ "name": "block-three-blends",
+ "what": "block with vertical edges R6, its top outline rounded R3 and its bottom outline chamfered 1.5",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 20,
+  "corner_radius": 6,
+  "top_radius": 3,
+  "bottom_chamfer": 1.5
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 2,
+  "chamfer": 1
+ }
+}

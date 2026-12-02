@@ -1,0 +1,16 @@
+{
+ "name": "block-round-then-chamfer",
+ "what": "block with its vertical edges rounded R5, then its top outline chamfered 2 round the rounds",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 20,
+  "corner_radius": 5,
+  "top_chamfer": 2
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1,
+  "chamfer": 1
+ }
+}

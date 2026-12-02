@@ -1,0 +1,13 @@
+{
+ "name": "hex-cone-chamfer",
+ "what": "hex prism 20 across flats whose top corners are turned off by a 30 degree cone, as a nut's are",
+ "dims": {
+  "across_flats": 20,
+  "prism_height": 15,
+  "chamfer_angle": 30
+ },
+ "features": {
+  "extrude": 1,
+  "revolve": 1
+ }
+}

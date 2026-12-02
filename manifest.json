@@ -1453,6 +1453,502 @@
     "other": 1,
     "plane": 2
    }
+  },
+  {
+   "number": 61,
+   "name": "block-round-then-chamfer",
+   "folder": "parts/61-block-round-then-chamfer",
+   "what": "block with its vertical edges rounded R5, then its top outline chamfered 2 round the rounds",
+   "original_sha256": "c9eb598ee60342688382fc3923d20b8fb7f4fd0ff95c78783129879dbac618fd",
+   "volume_mm3": 47196.34205413268,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     20.000000000000007
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 4,
+    "cylinder": 4,
+    "plane": 10
+   }
+  },
+  {
+   "number": 62,
+   "name": "block-chamfer-then-round",
+   "folder": "parts/62-block-chamfer-then-round",
+   "what": "block with its top edges chamfered 2, then its vertical edges rounded R5 (B1 in the other order)",
+   "original_sha256": "a7c1dd38fe64e395f4d7a03bfe1bb0bbc5522585bb2daa12c4d870a8f2d61847",
+   "volume_mm3": 47214.71351541861,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 10
+   }
+  },
+  {
+   "number": 63,
+   "name": "block-all-round",
+   "folder": "parts/63-block-all-round",
+   "what": "block with every edge rounded R3, rolling-ball spheres at the corners",
+   "original_sha256": "c8cde014f8123e41964ee408efe127c9e3c0491d5e3e77e3917ef967a5bfc674",
+   "volume_mm3": 23340.849375055433,
+   "bbox": {
+    "max": [
+     40.0,
+     30.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 6,
+    "sphere": 8
+   }
+  },
+  {
+   "number": 64,
+   "name": "block-all-chamfer",
+   "folder": "parts/64-block-all-chamfer",
+   "what": "block with every edge chamfered 2, a small triangle at each corner",
+   "original_sha256": "790b461c3c1c216ae3033efcc60e3d7d3a9a948f79da7451db56f2ddb6f47f32",
+   "volume_mm3": 23327.999999999996,
+   "bbox": {
+    "max": [
+     40.0,
+     30.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 18
+   }
+  },
+  {
+   "number": 65,
+   "name": "block-three-blends",
+   "folder": "parts/65-block-three-blends",
+   "what": "block with vertical edges R6, its top outline rounded R3 and its bottom outline chamfered 1.5",
+   "original_sha256": "2652feaafeafe9aae69cc7fbf9cabe632ab5d8ce3ddb992148de7e1bff396558",
+   "volume_mm3": 46813.813511262735,
+   "bbox": {
+    "max": [
+     60.00000000000001,
+     40.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     -1.0658141036401503e-14,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 4,
+    "cylinder": 8,
+    "other": 4,
+    "plane": 10
+   }
+  },
+  {
+   "number": 66,
+   "name": "block-setback-corners",
+   "folder": "parts/66-block-setback-corners",
+   "what": "block with every edge rounded R3 and its corners set back 6 with curvature-continuous patches",
+   "original_sha256": "e899878302112e04342514157b4d0baaca4e199c8a2397780cfa9e8a8605e156",
+   "volume_mm3": 23320.351913056038,
+   "bbox": {
+    "max": [
+     40.00004551215953,
+     30.000045512159378,
+     20.00004551215936
+    ],
+    "min": [
+     -4.551215938075529e-05,
+     -4.551215936130034e-05,
+     -4.5512159559530526e-05
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "other": 8,
+    "plane": 6
+   }
+  },
+  {
+   "number": 67,
+   "name": "block-variable-round",
+   "folder": "parts/67-block-variable-round",
+   "what": "block with one top edge rounded with a radius running from 2 to 6",
+   "original_sha256": "b7ae6b31a53f7ae62568d60e410fb704f5a8a2648df03bd2c971b8a7a13f11cc",
+   "volume_mm3": 47777.14057841619,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "other": 1,
+    "plane": 6
+   }
+  },
+  {
+   "number": 68,
+   "name": "pocket-floor-and-rim",
+   "folder": "parts/68-pocket-floor-and-rim",
+   "what": "plate with a rounded-rectangle pocket, its floor edges filleted R2 and its rim chamfered 1",
+   "original_sha256": "11a44fdc5410d76bc0adaa473511696de0502035f221c800b7467191962f30c2",
+   "volume_mm3": 40972.4048534726,
+   "bbox": {
+    "max": [
+     80.0,
+     60.0,
+     10.000000000000009
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 4,
+    "cylinder": 8,
+    "other": 4,
+    "plane": 15
+   }
+  },
+  {
+   "number": 69,
+   "name": "boss-fillet-chamfer",
+   "folder": "parts/69-boss-fillet-chamfer",
+   "what": "plate with a round boss, a fillet R3 at its foot and its top edge chamfered 1",
+   "original_sha256": "b67f14ec7627a1533b97f0966279406f074ff24e0ee414ddeb86adfad6dc7b52",
+   "volume_mm3": 25469.02894491703,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     18.000000000000004
+    ],
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 1,
+    "other": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 70,
+   "name": "turned-pin-blends",
+   "folder": "parts/70-turned-pin-blends",
+   "what": "turned pin: a \u00d812 shank and \u00d818 head, both ends chamfered 1, the shoulder filleted R1, a groove with R0.5 corners",
+   "original_sha256": "1de81d795c6da2a62befee9273cc564c420d971093c2285f0d3333ac6afd6bd0",
+   "volume_mm3": 6931.719156657811,
+   "bbox": {
+    "max": [
+     9.000000000000002,
+     50.000000000000014,
+     9.000000000000005
+    ],
+    "min": [
+     -9.0,
+     -5.773159728050813e-15,
+     -9.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 4,
+    "other": 3,
+    "plane": 5
+   }
+  },
+  {
+   "number": 71,
+   "name": "l-bracket-blends",
+   "folder": "parts/71-l-bracket-blends",
+   "what": "L bracket with its inside bend filleted R4 and outside rounded R8, two holes in the base chamfered 0.5",
+   "original_sha256": "05eca13a14d07e0256cb5d1ef3861715e0ad6e07c89ee403ee3b265169effc2b",
+   "volume_mm3": 24203.698278767224,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     50.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 4,
+    "plane": 8
+   }
+  },
+  {
+   "number": 72,
+   "name": "slot-round-and-chamfer",
+   "folder": "parts/72-slot-round-and-chamfer",
+   "what": "plate with a through slot, the slot's top edge rounded R1.5 and its bottom edge chamfered 0.5",
+   "original_sha256": "7ef410e6cb6ae37feb447801e13a0c52c5a6d78acfdf46490f57a65a8786d9b9",
+   "volume_mm3": 20677.137533489466,
+   "bbox": {
+    "max": [
+     70.0,
+     40.0,
+     8.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -1.1102230246251565e-16
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 4,
+    "other": 3,
+    "plane": 10
+   }
+  },
+  {
+   "number": 73,
+   "name": "star-plate-blends",
+   "folder": "parts/73-star-plate-blends",
+   "what": "five-point star plate, its vertical corners R2 (convex and concave) and its top edge R1 all round",
+   "original_sha256": "8d79b2b3bb00ae4fc61b1e7c753be34602310ab9274352d9292bf02a77b656f0",
+   "volume_mm3": 10402.236933300128,
+   "bbox": {
+    "max": [
+     26.233772897521515,
+     27.4808971822202,
+     8.000000000000002
+    ],
+    "min": [
+     -26.23377289752151,
+     -22.614478929319553,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 20,
+    "other": 10,
+    "plane": 12
+   }
+  },
+  {
+   "number": 74,
+   "name": "angle-chamfer",
+   "folder": "parts/74-angle-chamfer",
+   "what": "block with one top edge chamfered 4 mm at 30 degrees",
+   "original_sha256": "3a9356178ab419e98ed45cbb34e8bf601573da4f90c5e768ca4201a94b008c95",
+   "volume_mm3": 37269.05989232415,
+   "bbox": {
+    "max": [
+     50.0,
+     30.0,
+     25.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 7
+   }
+  },
+  {
+   "number": 75,
+   "name": "hex-cone-chamfer",
+   "folder": "parts/75-hex-cone-chamfer",
+   "what": "hex prism 20 across flats whose top corners are turned off by a 30 degree cone, as a nut's are",
+   "original_sha256": "9be159bc2e9573aa9f4fa8a40afe9948a590afea0d7b93191cca58f55e782433",
+   "volume_mm3": 5187.468152830683,
+   "bbox": {
+    "max": [
+     11.547005,
+     10.0,
+     15.0
+    ],
+    "min": [
+     -11.547005,
+     -10.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 6,
+    "plane": 8
+   }
+  },
+  {
+   "number": 76,
+   "name": "ridge-round",
+   "folder": "parts/76-ridge-round",
+   "what": "prism with a roof-shaped section (slopes of 30 degrees), its 120 degree ridge rounded R2",
+   "original_sha256": "57945a8ea9cfe00a1c2c589147662a038773a02afe1447d75c520d6053c83d28",
+   "volume_mm3": 31536.254702241207,
+   "bbox": {
+    "max": [
+     40.0,
+     21.237603942431118,
+     50.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 7
+   }
+  },
+  {
+   "number": 77,
+   "name": "t-slot-inside-rounds",
+   "folder": "parts/77-t-slot-inside-rounds",
+   "what": "block with a T-slot along it, the four inside corners of the slot's head filleted R1",
+   "original_sha256": "1d432008549b1bd4ca53d2ccce1f0b07ba93d79ffaca8f73fd0ad4881e8cc819",
+   "volume_mm3": 56034.33629385641,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 14
+   }
+  },
+  {
+   "number": 78,
+   "name": "patterned-filleted-bosses",
+   "folder": "parts/78-patterned-filleted-bosses",
+   "what": "plate with four round bosses, each with a foot fillet R1, the boss and its fillet patterned 2 x 2",
+   "original_sha256": "4f9ea56148e75bc1ea6ea1ca87432c0e879c722ff727c2c9ca7dc8b98c84d0b9",
+   "volume_mm3": 31341.446527226286,
+   "bbox": {
+    "max": [
+     80.0,
+     60.0,
+     14.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "other": 4,
+    "plane": 10
+   }
+  },
+  {
+   "number": 79,
+   "name": "alternating-top-edges",
+   "folder": "parts/79-alternating-top-edges",
+   "what": "block whose two long top edges are rounded R3 and two short top edges chamfered 3",
+   "original_sha256": "6bbc5922da5c61a3040a44c85980750eb14b970d4784adafdcb632e425d0f5cc",
+   "volume_mm3": 47426.23001646924,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 8
+   }
+  },
+  {
+   "number": 80,
+   "name": "cover-block",
+   "folder": "parts/80-cover-block",
+   "what": "Part F1's cover: block with vertical edges R6, top outline chamfered 1.5, bottom outline R1, four M6 clearance holes chamfered 0.5",
+   "original_sha256": "2cd1026728a4e6922b3afe57c8171a4ce45d77075d81f174f4e193ecad633658",
+   "volume_mm3": 76303.43842471251,
+   "bbox": {
+    "max": [
+     40.0,
+     25.0,
+     20.000000000000114
+    ],
+    "min": [
+     -40.0,
+     -25.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 8,
+    "cylinder": 12,
+    "other": 4,
+    "plane": 10
+   }
   }
  ]
 }
