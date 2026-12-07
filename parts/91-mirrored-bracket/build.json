@@ -1,0 +1,97 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "half_length",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bracket_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_thickness",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "upright_half_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "upright_height",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "half_length",
+    "width": "bracket_width",
+    "height": "base_thickness",
+    "body_name": "Mirrored bracket"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "upright_half_thickness",
+    "width": "bracket_width",
+    "height": "upright_height",
+    "corner": [
+     0,
+     0,
+     6
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     35,
+     20,
+     6
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "bodies": [
+     "Mirrored bracket"
+    ],
+    "plane": "YZ",
+    "combine": true
+   }
+  }
+ ]
+}

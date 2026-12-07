@@ -1,0 +1,17 @@
+{
+ "name": "partial-bolt-circle",
+ "what": "disc 100 across and 10 thick with five 8 mm holes over 120 degrees of an 80 mm bolt circle",
+ "dims": {
+  "disc_diameter": 100,
+  "disc_thickness": 10,
+  "hole_diameter": 8,
+  "bolt_circle_diameter": 80,
+  "hole_count": 5,
+  "spread_angle": 120
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 1,
+  "pattern": 1
+ }
+}

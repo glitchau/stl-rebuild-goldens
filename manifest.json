@@ -1949,6 +1949,397 @@
     "other": 4,
     "plane": 10
    }
+  },
+  {
+   "number": 81,
+   "name": "drafted-block-foot-fillet",
+   "folder": "parts/81-drafted-block-foot-fillet",
+   "what": "plate with a block on it, the block's sides drafted 2 degrees and its foot filleted R2",
+   "original_sha256": "136a01195f0e4635982273ab0e7537b214d9603b61f2cfdc485cac28258ac9ed",
+   "volume_mm3": 53024.7203327575,
+   "bbox": {
+    "max": [
+     80.0,
+     60.0,
+     25.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 11
+   }
+  },
+  {
+   "number": 82,
+   "name": "drafted-pocket",
+   "folder": "parts/82-drafted-pocket",
+   "what": "plate with a rectangular pocket whose walls are drafted 3 degrees, narrowing to its floor",
+   "original_sha256": "5c5201863ca96c1d5c8333e751f785102b701fdf0170ca3b04fa030df429409f",
+   "volume_mm3": 82121.94230561417,
+   "bbox": {
+    "max": [
+     80.0,
+     60.0,
+     20.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 11
+   }
+  },
+  {
+   "number": 83,
+   "name": "shelled-box",
+   "folder": "parts/83-shelled-box",
+   "what": "box 80 x 50 x 30, vertical edges R6 and bottom edges R2, shelled 2 mm with its top open",
+   "original_sha256": "0256f603312ab34dd0dac062f95655f7e990e764908730990d4252fb379a1c5a",
+   "volume_mm3": 21357.552489514037,
+   "bbox": {
+    "max": [
+     80.0,
+     50.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "other": 4,
+    "plane": 11
+   }
+  },
+  {
+   "number": 84,
+   "name": "shelled-box-ribs",
+   "folder": "parts/84-shelled-box-ribs",
+   "what": "C3's shelled box with two 2 mm ribs across it, 20 mm tall",
+   "original_sha256": "f458fc0d654f9e185d96b4ccfe39369baff388759271dc18f1f0c8601eea9c8d",
+   "volume_mm3": 25037.552489514055,
+   "bbox": {
+    "max": [
+     80.0,
+     50.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "other": 4,
+    "plane": 19
+   }
+  },
+  {
+   "number": 85,
+   "name": "shelled-box-bosses",
+   "folder": "parts/85-shelled-box-bosses",
+   "what": "C3's shelled box with four 8 mm screw bosses inside, 20 mm tall, each with a 3 mm hole 15 deep",
+   "original_sha256": "b3e5197458eea6484433dae8f7239ff0ab98b2d8fc730106430284b3252f1301",
+   "volume_mm3": 24954.676077874366,
+   "bbox": {
+    "max": [
+     80.0,
+     50.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 20,
+    "other": 4,
+    "plane": 19
+   }
+  },
+  {
+   "number": 86,
+   "name": "hole-stacks",
+   "folder": "parts/86-hole-stacks",
+   "what": "plate with a row of hole stacks: M6 socket-head counterbore, M6 countersink, a drilled blind hole with a 118 degree tip, a spot face, an M6 clearance hole",
+   "original_sha256": "63b42a7c1030a10c1f9f319ec1055d9aab3cad268b0f5a4e978e40aa6a96ce62",
+   "volume_mm3": 56395.03423441679,
+   "bbox": {
+    "max": [
+     100.0,
+     40.0,
+     15.000000000000005
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 7,
+    "plane": 8
+   }
+  },
+  {
+   "number": 87,
+   "name": "tapped-hole-m6",
+   "folder": "parts/87-tapped-hole-m6",
+   "what": "plate 40 x 40 x 12 with a modelled M6 tapped hole through its middle",
+   "original_sha256": "0f469ba24eb51c3c9336f41a2f283870906543f98b594c6731a129f07eb2410b",
+   "volume_mm3": 18924.51355142305,
+   "bbox": {
+    "max": [
+     40.0,
+     40.0,
+     12.000000000000009
+    ],
+    "min": [
+     0.0,
+     0.0,
+     -1.7580446329885232e-07
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 50,
+    "plane": 6
+   }
+  },
+  {
+   "number": 88,
+   "name": "threaded-rod-m10",
+   "folder": "parts/88-threaded-rod-m10",
+   "what": "rod 10 mm across and 30 long with a modelled M10 thread along it",
+   "original_sha256": "599f29bf5a8308ab1384bc179ff8c0b6f7f85824313ba2e422a8baecf197c610",
+   "volume_mm3": 1954.2459172501706,
+   "bbox": {
+    "max": [
+     4.999999999999999,
+     4.999999999999999,
+     30.000000000000025
+    ],
+    "min": [
+     -4.999999999999999,
+     -5.0,
+     -9.43689570931383e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 2,
+    "plane": 2
+   }
+  },
+  {
+   "number": 89,
+   "name": "partial-bolt-circle",
+   "folder": "parts/89-partial-bolt-circle",
+   "what": "disc 100 across and 10 thick with five 8 mm holes over 120 degrees of an 80 mm bolt circle",
+   "original_sha256": "b18a694856b80064c5761d27a7069293b0d33112c4a080c60a8c9cefd5d4f3c3",
+   "volume_mm3": 76026.542216873,
+   "bbox": {
+    "max": [
+     50.0,
+     50.0,
+     10.000000000000002
+    ],
+    "min": [
+     -50.0,
+     -50.0,
+     -1.1937219654898435e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 2
+   }
+  },
+  {
+   "number": 90,
+   "name": "slot-row",
+   "folder": "parts/90-slot-row",
+   "what": "plate 120 x 40 x 8 with a row of six 6 x 16 slots at 15 mm pitch",
+   "original_sha256": "7f73cb48384619a5e414129b11e3a9d9900bf8cb895f4cf008b786d26dc5fa5d",
+   "volume_mm3": 34162.83197364923,
+   "bbox": {
+    "max": [
+     120.0,
+     40.0,
+     8.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 18
+   }
+  },
+  {
+   "number": 91,
+   "name": "mirrored-bracket",
+   "folder": "parts/91-mirrored-bracket",
+   "what": "bracket mirrored about its middle: a 100 x 40 x 6 base, a 6 mm upright 40 tall in the middle, a hole in each end",
+   "original_sha256": "2343b51df3cf935e166bbafde01362a3ab017ed45f4dea0c2abe51ed2faf2156",
+   "volume_mm3": 32996.81421051075,
+   "bbox": {
+    "max": [
+     50.0,
+     40.0,
+     46.0
+    ],
+    "min": [
+     -50.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 10
+   }
+  },
+  {
+   "number": 92,
+   "name": "flange-oring-groove",
+   "folder": "parts/92-flange-oring-groove",
+   "what": "flange 80 across and 12 thick, a 30 mm bore, an O-ring groove 44 to 52 across and 2.5 deep in its face, six 9 mm holes on a 66 mm circle",
+   "original_sha256": "2e63feddaf9054ff2af00b9df0488423828b7d7ab3595c61bdcd709fcb67702c",
+   "volume_mm3": 45747.87222157454,
+   "bbox": {
+    "max": [
+     39.99999999999999,
+     40.0,
+     12.000000000000002
+    ],
+    "min": [
+     -39.99999999999999,
+     -39.99999999999999,
+     -1.8915680680346738e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 10,
+    "plane": 4
+   }
+  },
+  {
+   "number": 93,
+   "name": "shaft-circlip-groove",
+   "folder": "parts/93-shaft-circlip-groove",
+   "what": "turned shaft 20 across and 60 long, a circlip groove 1.3 wide down to 19 across at 45 mm, both ends chamfered 1",
+   "original_sha256": "32bb125aa01abdc23c559d8ed1f25cbeb831dc4b9c6a8cc4a7fff07010afee6d",
+   "volume_mm3": 18748.998776685108,
+   "bbox": {
+    "max": [
+     10.0,
+     60.00000000000002,
+     10.000000000000002
+    ],
+    "min": [
+     -10.000000000000004,
+     -2.8199664825478973e-14,
+     -10.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 3,
+    "plane": 4
+   }
+  },
+  {
+   "number": 94,
+   "name": "bore-keyway-chamfered",
+   "folder": "parts/94-bore-keyway-chamfered",
+   "what": "hub 50 across and 30 long, a 20 mm bore with a 6 mm keyway 2.8 deep, the bore's ends chamfered 1",
+   "original_sha256": "09b414be440dccb873441ea11cb56e331f08b5914396bbb946bdebc9d272bc1d",
+   "volume_mm3": 48889.869091267516,
+   "bbox": {
+    "max": [
+     25.0,
+     25.0,
+     30.00000000000003
+    ],
+    "min": [
+     -25.0,
+     -25.0,
+     -1.9715382531134603e-14
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 2,
+    "plane": 5
+   }
+  },
+  {
+   "number": 95,
+   "name": "side-step",
+   "folder": "parts/95-side-step",
+   "what": "block 60 x 40 x 30 with a 10 x 12 step along its top back edge and an 8 mm hole in the step's floor",
+   "original_sha256": "69fc86984c434d314fee42ee84906dc29179217b089dd52f70ea9443fd4d801b",
+   "volume_mm3": 63895.22131576614,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     30.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 8
+   }
+  },
+  {
+   "number": 96,
+   "name": "boss-on-slope",
+   "folder": "parts/96-boss-on-slope",
+   "what": "wedge 60 long, 40 wide, 40 tall falling to 20, with a 12 mm boss 8 tall standing square to its slope",
+   "original_sha256": "8c1fd066f484c8b9b59d69e100d6b46cef8cc7e23ea7e76e6b133e360d9591a1",
+   "volume_mm3": 72904.77868423387,
+   "bbox": {
+    "max": [
+     60.0,
+     40.0,
+     40.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "plane": 7
+   }
   }
  ]
 }

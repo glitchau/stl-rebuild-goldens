@@ -1,0 +1,129 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "120",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_length",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_pitch",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "body_name": "Slot row"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "slot_width",
+    "width": "slot_length - slot_width",
+    "height": "plate_thickness",
+    "corner": [
+     17,
+     15,
+     0
+    ],
+    "operation": "cut",
+    "name": "Slot middle"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "slot_width",
+    "height": "plate_thickness",
+    "base": [
+     20,
+     15,
+     0
+    ],
+    "operation": "cut",
+    "name": "Slot end 1"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "slot_width",
+    "height": "plate_thickness",
+    "base": [
+     20,
+     25,
+     0
+    ],
+    "operation": "cut",
+    "name": "Slot end 2"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Slot middle",
+     "Slot end 1",
+     "Slot end 2"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": "slot_count / 1 mm",
+    "spacing1": "slot_pitch"
+   }
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_diameter",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_thickness",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_inner_diameter",
+    "expression": "44",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_outer_diameter",
+    "expression": "52",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_depth",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "9",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bolt_circle_diameter",
+    "expression": "66",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "flange_diameter",
+    "height": "flange_thickness",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "body_name": "O-ring flange"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "groove_outer_diameter",
+    "height": "groove_depth",
+    "base": [
+     0,
+     0,
+     9.5
+    ],
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "groove_inner_diameter",
+    "height": "groove_depth",
+    "base": [
+     0,
+     0,
+     9.5
+    ],
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     12
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     33,
+     0,
+     12
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Flange hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Flange hole"
+    ],
+    "axis": "Z",
+    "count": "hole_count / 1 mm"
+   }
+  }
+ ]
+}

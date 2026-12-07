@@ -1,0 +1,18 @@
+{
+ "name": "hole-stacks",
+ "what": "plate with a row of hole stacks: M6 socket-head counterbore, M6 countersink, a drilled blind hole with a 118 degree tip, a spot face, an M6 clearance hole",
+ "dims": {
+  "plate_length": 100,
+  "plate_width": 40,
+  "plate_thickness": 15,
+  "drill_diameter": 8,
+  "drill_depth": 10,
+  "spot_diameter": 16,
+  "spot_depth": 1,
+  "spot_hole_diameter": 8
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 5
+ }
+}

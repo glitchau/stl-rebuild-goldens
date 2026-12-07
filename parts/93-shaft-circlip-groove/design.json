@@ -1,0 +1,16 @@
+{
+ "name": "shaft-circlip-groove",
+ "what": "turned shaft 20 across and 60 long, a circlip groove 1.3 wide down to 19 across at 45 mm, both ends chamfered 1",
+ "dims": {
+  "shaft_diameter": 20,
+  "shaft_length": 60,
+  "groove_diameter": 19,
+  "groove_width": 1.3,
+  "groove_position": 45,
+  "end_chamfer": 1
+ },
+ "features": {
+  "revolve": 1,
+  "chamfer": 1
+ }
+}

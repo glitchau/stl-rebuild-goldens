@@ -1,0 +1,143 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "100",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "drill_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "drill_depth",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spot_diameter",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spot_depth",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spot_hole_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "body_name": "Hole stacks"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     12,
+     20,
+     15
+    ],
+    "clearance": "M6",
+    "fit": "normal",
+    "head": "ISO 4762"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     32,
+     20,
+     15
+    ],
+    "clearance": "M6",
+    "fit": "normal",
+    "head": "ISO 10642"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     52,
+     20,
+     15
+    ],
+    "diameter": "drill_diameter",
+    "depth": "drill_depth",
+    "type": "drilled",
+    "tip_angle": 118
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     72,
+     20,
+     15
+    ],
+    "diameter": "spot_hole_diameter",
+    "type": "counterbore",
+    "cb_diameter": "spot_diameter",
+    "cb_depth": "spot_depth"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     90,
+     20,
+     15
+    ],
+    "clearance": "M6",
+    "fit": "normal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "name": "tapped-hole-m6",
+ "what": "plate 40 x 40 x 12 with a modelled M6 tapped hole through its middle",
+ "dims": {
+  "plate_size": 40,
+  "plate_thickness": 12
+ },
+ "features": {
+  "extrude": 1,
+  "tapped hole": 1
+ }
+}

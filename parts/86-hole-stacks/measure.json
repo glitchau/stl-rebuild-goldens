@@ -1,0 +1,25 @@
+{
+ "name": "Hole stacks",
+ "volume_mm3": 56395.03423441679,
+ "area_mm2": 13551.310963297112,
+ "bbox": {
+  "max": [
+   100.0,
+   40.0,
+   15.000000000000005
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 2,
+  "cylinder": 7,
+  "plane": 8
+ },
+ "faces": 17,
+ "edges": 37,
+ "closed": true
+}

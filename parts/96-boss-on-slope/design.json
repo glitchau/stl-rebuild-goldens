@@ -1,0 +1,15 @@
+{
+ "name": "boss-on-slope",
+ "what": "wedge 60 long, 40 wide, 40 tall falling to 20, with a 12 mm boss 8 tall standing square to its slope",
+ "dims": {
+  "wedge_length": 60,
+  "wedge_width": 40,
+  "high_end": 40,
+  "low_end": 20,
+  "boss_diameter": 12,
+  "boss_height": 8
+ },
+ "features": {
+  "extrude": 2
+ }
+}

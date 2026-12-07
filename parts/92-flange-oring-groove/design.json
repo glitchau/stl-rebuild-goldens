@@ -1,0 +1,20 @@
+{
+ "name": "flange-oring-groove",
+ "what": "flange 80 across and 12 thick, a 30 mm bore, an O-ring groove 44 to 52 across and 2.5 deep in its face, six 9 mm holes on a 66 mm circle",
+ "dims": {
+  "flange_diameter": 80,
+  "flange_thickness": 12,
+  "bore_diameter": 30,
+  "groove_inner_diameter": 44,
+  "groove_outer_diameter": 52,
+  "groove_depth": 2.5,
+  "hole_diameter": 9,
+  "bolt_circle_diameter": 66,
+  "hole_count": 6
+ },
+ "features": {
+  "extrude": 3,
+  "hole": 2,
+  "pattern": 1
+ }
+}

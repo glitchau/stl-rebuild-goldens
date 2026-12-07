@@ -1,0 +1,23 @@
+{
+ "name": "Drafted pocket",
+ "volume_mm3": 82121.94230561417,
+ "area_mm2": 16765.61419175854,
+ "bbox": {
+  "max": [
+   80.0,
+   60.0,
+   20.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "plane": 11
+ },
+ "faces": 11,
+ "edges": 24,
+ "closed": true
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Shelled box",
+ "volume_mm3": 21357.552489514037,
+ "area_mm2": 21852.761922995425,
+ "bbox": {
+  "max": [
+   80.0,
+   50.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 12,
+  "other": 4,
+  "plane": 11
+ },
+ "faces": 27,
+ "edges": 64,
+ "closed": true
+}

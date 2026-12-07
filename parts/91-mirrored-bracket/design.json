@@ -1,0 +1,17 @@
+{
+ "name": "mirrored-bracket",
+ "what": "bracket mirrored about its middle: a 100 x 40 x 6 base, a 6 mm upright 40 tall in the middle, a hole in each end",
+ "dims": {
+  "half_length": 50,
+  "bracket_width": 40,
+  "base_thickness": 6,
+  "upright_half_thickness": 3,
+  "upright_height": 40,
+  "hole_diameter": 8
+ },
+ "features": {
+  "extrude": 2,
+  "hole": 1,
+  "mirror": 1
+ }
+}

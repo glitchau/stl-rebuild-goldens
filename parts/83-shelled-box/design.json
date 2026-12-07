@@ -1,0 +1,17 @@
+{
+ "name": "shelled-box",
+ "what": "box 80 x 50 x 30, vertical edges R6 and bottom edges R2, shelled 2 mm with its top open",
+ "dims": {
+  "box_length": 80,
+  "box_width": 50,
+  "box_height": 30,
+  "corner_radius": 6,
+  "bottom_radius": 2,
+  "wall_thickness": 2
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 2,
+  "shell": 1
+ }
+}

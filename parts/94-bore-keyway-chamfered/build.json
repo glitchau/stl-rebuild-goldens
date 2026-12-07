@@ -1,0 +1,110 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_length",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_width",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_depth",
+    "expression": "2.8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_chamfer",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hub_diameter",
+    "height": "hub_length",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "body_name": "Keyed hub"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     30
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      0,
+      -10,
+      0
+     ],
+     [
+      0,
+      -10,
+      30
+     ]
+    ],
+    "distance": "bore_chamfer",
+    "tangent_chain": false
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "key_width",
+    "width": "bore_diameter / 2 + key_depth",
+    "height": "hub_length",
+    "corner": [
+     -3,
+     0,
+     0
+    ],
+    "operation": "cut"
+   }
+  }
+ ]
+}

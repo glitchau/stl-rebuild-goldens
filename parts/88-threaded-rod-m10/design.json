@@ -1,0 +1,12 @@
+{
+ "name": "threaded-rod-m10",
+ "what": "rod 10 mm across and 30 long with a modelled M10 thread along it",
+ "dims": {
+  "rod_diameter": 10,
+  "rod_length": 30
+ },
+ "features": {
+  "extrude": 1,
+  "thread": 1
+ }
+}

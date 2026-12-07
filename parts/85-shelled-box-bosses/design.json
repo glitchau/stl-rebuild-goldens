@@ -1,0 +1,22 @@
+{
+ "name": "shelled-box-bosses",
+ "what": "C3's shelled box with four 8 mm screw bosses inside, 20 mm tall, each with a 3 mm hole 15 deep",
+ "dims": {
+  "box_length": 80,
+  "box_width": 50,
+  "box_height": 30,
+  "corner_radius": 6,
+  "bottom_radius": 2,
+  "wall_thickness": 2,
+  "boss_diameter": 8,
+  "boss_height": 20,
+  "hole_diameter": 3,
+  "hole_depth": 15
+ },
+ "features": {
+  "extrude": 5,
+  "fillet": 2,
+  "shell": 1,
+  "hole": 4
+ }
+}

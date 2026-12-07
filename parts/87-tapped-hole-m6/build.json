@@ -1,0 +1,41 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_size",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_size",
+    "width": "plate_size",
+    "height": "plate_thickness",
+    "body_name": "Tapped hole"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     20,
+     20,
+     12
+    ],
+    "thread": "M6",
+    "modeled": true
+   }
+  }
+ ]
+}

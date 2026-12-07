@@ -1,0 +1,19 @@
+{
+ "name": "drafted-block-foot-fillet",
+ "what": "plate with a block on it, the block's sides drafted 2 degrees and its foot filleted R2",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 60,
+  "plate_thickness": 5,
+  "block_length": 50,
+  "block_width": 30,
+  "block_height": 20,
+  "draft_angle": 2,
+  "foot_radius": 2
+ },
+ "features": {
+  "extrude": 2,
+  "draft": 1,
+  "fillet": 1
+ }
+}

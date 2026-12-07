@@ -1,0 +1,18 @@
+{
+ "name": "drafted-pocket",
+ "what": "plate with a rectangular pocket whose walls are drafted 3 degrees, narrowing to its floor",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 60,
+  "plate_thickness": 20,
+  "pocket_length": 40,
+  "pocket_width": 30,
+  "pocket_depth": 12,
+  "draft_angle": 3
+ },
+ "features": {
+  "extrude": 1,
+  "pocket": 1,
+  "draft": 1
+ }
+}

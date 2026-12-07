@@ -1,0 +1,19 @@
+{
+ "name": "shelled-box-ribs",
+ "what": "C3's shelled box with two 2 mm ribs across it, 20 mm tall",
+ "dims": {
+  "box_length": 80,
+  "box_width": 50,
+  "box_height": 30,
+  "corner_radius": 6,
+  "bottom_radius": 2,
+  "wall_thickness": 2,
+  "rib_thickness": 2,
+  "rib_height": 20
+ },
+ "features": {
+  "extrude": 3,
+  "fillet": 2,
+  "shell": 1
+ }
+}

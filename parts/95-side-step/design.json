@@ -1,0 +1,17 @@
+{
+ "name": "side-step",
+ "what": "block 60 x 40 x 30 with a 10 x 12 step along its top back edge and an 8 mm hole in the step's floor",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 30,
+  "step_width": 10,
+  "step_depth": 12,
+  "hole_diameter": 8
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 1,
+  "hole": 1
+ }
+}

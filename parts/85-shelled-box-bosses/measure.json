@@ -1,0 +1,25 @@
+{
+ "name": "Shelled box bosses",
+ "volume_mm3": 24954.676077874366,
+ "area_mm2": 24428.867898939036,
+ "bbox": {
+  "max": [
+   80.0,
+   50.0,
+   30.0
+  ],
+  "min": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 20,
+  "other": 4,
+  "plane": 19
+ },
+ "faces": 43,
+ "edges": 88,
+ "closed": true
+}
