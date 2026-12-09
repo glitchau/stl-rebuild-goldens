@@ -1,0 +1,31 @@
+{
+ "name": "tower-segment-ports",
+ "what": "TS-60 tower segment 150 long with four 40 mm planting ports at 45 degrees, shelled 2.5 mm, three bayonet lugs in its socket, three L-grooves on its spigot, rims chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "tube_length": 150,
+  "port_diameter": 40,
+  "port_angle": 45,
+  "port_count": 4,
+  "port_length": 85,
+  "port_height": 40,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 3,
+  "extrude": 1,
+  "pattern": 3,
+  "shell": 1,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

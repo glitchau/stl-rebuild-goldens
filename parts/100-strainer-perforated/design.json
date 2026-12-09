@@ -1,0 +1,39 @@
+{
+ "name": "strainer-perforated",
+ "what": "TS-60 strainer section 50 long: a 2 mm floor with a collar, 37 holes of 3.5 mm in a centre hole and rings of 6, 12 and 18, four 30-degree windows, three bayonet lugs, three L-grooves on the spigot",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "section_length": 50,
+  "floor_thickness": 2,
+  "floor_height": 20,
+  "collar_diameter": 36,
+  "collar_height": 8,
+  "hole_diameter": 3.5,
+  "ring_1_diameter": 11,
+  "ring_1_count": 6,
+  "ring_2_diameter": 22,
+  "ring_2_count": 12,
+  "ring_3_diameter": 43,
+  "ring_3_count": 18,
+  "window_angle": 30,
+  "window_count": 4,
+  "window_height": 10,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 4,
+  "hole": 4,
+  "pattern": 6,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

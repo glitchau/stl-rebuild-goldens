@@ -1,0 +1,38 @@
+{
+ "name": "end-cap-drain",
+ "what": "TS-60 end cap: spigot with three L-grooves, a 66 mm flange with twelve grip ribs, a closed top with a two-step hose barb drain on its axis and four 3 mm vent holes, the spigot end and barb tip chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "flange_diameter": 66,
+  "flange_height": 9,
+  "top_thickness": 3,
+  "barb_diameter": 15,
+  "barb_base_diameter": 12,
+  "barb_bore": 7,
+  "barb_length": 22,
+  "rib_count": 12,
+  "rib_width": 2,
+  "rib_height": 6,
+  "vent_diameter": 3,
+  "vent_count": 4,
+  "vent_circle": 30,
+  "edge_chamfer": 0.8
+ },
+ "features": {
+  "revolve": 2,
+  "chamfer": 1,
+  "extrude": 1,
+  "pattern": 3,
+  "hole": 1,
+  "cut": 1
+ }
+}

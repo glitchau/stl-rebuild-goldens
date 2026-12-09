@@ -1,0 +1,656 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tube_diameter",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_thickness",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spigot_diameter",
+    "expression": "54.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spigot_length",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_angle",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_count",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_depth",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_height",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_angle",
+    "expression": "45",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "section_length",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_diameter",
+    "expression": "36",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_height",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "3.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_1_diameter",
+    "expression": "11",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_1_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_2_diameter",
+    "expression": "22",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_2_count",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_3_diameter",
+    "expression": "43",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_3_count",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_angle",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_count",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_height",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rim_chamfer",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Strainer profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      24.8,
+      0.0
+     ],
+     [
+      27.3,
+      0.0
+     ],
+     [
+      27.3,
+      14.0
+     ],
+     [
+      30.0,
+      16.7
+     ],
+     [
+      30.0,
+      50.0
+     ],
+     [
+      27.5,
+      50.0
+     ],
+     [
+      27.5,
+      22.0
+     ],
+     [
+      18.0,
+      22.0
+     ],
+     [
+      18.0,
+      30.0
+     ],
+     [
+      16.0,
+      30.0
+     ],
+     [
+      16.0,
+      22.0
+     ],
+     [
+      0.0,
+      22.0
+     ],
+     [
+      0.0,
+      20.0
+     ],
+     [
+      27.5,
+      20.0
+     ],
+     [
+      27.5,
+      16.7
+     ],
+     [
+      24.8,
+      14.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Strainer",
+    "operation": "new",
+    "body_name": "Strainer"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0.0,
+     22.0,
+     0.0
+    ],
+    "diameter": "hole_diameter"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     5.5,
+     22.0,
+     0.0
+    ],
+    "diameter": "hole_diameter"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Hole2"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Ring 1"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     11.0,
+     22.0,
+     0.0
+    ],
+    "diameter": "hole_diameter"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Hole3"
+    ],
+    "axis": "Y",
+    "count": 12,
+    "name": "Ring 2"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     21.5,
+     22.0,
+     0.0
+    ],
+    "diameter": "hole_diameter"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Hole4"
+    ],
+    "axis": "Y",
+    "count": 18,
+    "name": "Ring 3"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      0.707107,
+      0.0,
+      -0.707107
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Window profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      27.0,
+      28.0
+     ],
+     [
+      31.0,
+      28.0
+     ],
+     [
+      31.0,
+      38.0
+     ],
+     [
+      27.0,
+      38.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Window",
+    "operation": "cut",
+    "angle": 30,
+    "direction": "symmetric"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Window"
+    ],
+    "axis": "Y",
+    "count": 4,
+    "name": "Windows"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Lug profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      26.0,
+      41.5
+     ],
+     [
+      28.5,
+      41.5
+     ],
+     [
+      28.5,
+      45.5
+     ],
+     [
+      26.0,
+      45.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Lug",
+    "operation": "join",
+    "angle": 30,
+    "direction": "symmetric"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Lug"
+    ],
+    "axis": "Y",
+    "count": 3,
+    "name": "Lugs"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "Entry slot sketch",
+    "offset": 25.8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.0,
+      -8.0
+     ],
+     [
+      9.7,
+      -8.0
+     ],
+     [
+      9.7,
+      8.0
+     ],
+     [
+      -1.0,
+      8.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 5,
+    "operation": "cut",
+    "name": "Entry slot"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      0.92388,
+      0.0,
+      -0.382683
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Groove profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.8,
+      5.3
+     ],
+     [
+      28.5,
+      5.3
+     ],
+     [
+      28.5,
+      9.7
+     ],
+     [
+      25.8,
+      9.7
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Groove",
+    "operation": "cut",
+    "angle": 45,
+    "direction": "symmetric"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Entry slot",
+     "Groove"
+    ],
+    "axis": "Y",
+    "count": 3,
+    "name": "Bayonet"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      27.5,
+      50.0,
+      0.0
+     ]
+    ],
+    "distance": "rim_chamfer",
+    "name": "Mouth chamfer"
+   }
+  }
+ ]
+}

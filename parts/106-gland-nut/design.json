@@ -1,0 +1,24 @@
+{
+ "name": "gland-nut",
+ "what": "gland nut for the bulkhead: 36 mm hex 12 thick, a 33 mm collar 3 high with six spanner notches, a modelled M24x1.5 tapped hole through, the hex's corners chamfered 30 degrees on both faces",
+ "dims": {
+  "hex_across_flats": 36,
+  "nut_thickness": 12,
+  "collar_diameter": 33,
+  "collar_height": 3,
+  "thread_pitch": 1.5,
+  "corner_chamfer_angle": 30,
+  "notch_count": 6,
+  "notch_width": 3,
+  "notch_depth": 2.5,
+  "collar_chamfer": 1
+ },
+ "features": {
+  "extrude": 1,
+  "revolve": 2,
+  "tapped hole": 1,
+  "cut": 1,
+  "pattern": 1,
+  "chamfer": 1
+ }
+}

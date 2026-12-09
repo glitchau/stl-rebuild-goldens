@@ -10,7 +10,10 @@ The originals here never change. A golden result only means something if the par
 manifest.json              every part: number, name, folder, description, the SHA-256 of
                            original.sc, and its volume, bounding box and face types
 parts/NN-<name>/
-  original.sc              the design (SolidCraft 0.52.0)
+  original.sc              the design, saved by the SolidCraft release it was frozen from: 0.52.0
+                           for 01-60, 0.54.0 for 61-80, 0.57.0 for 81-96; from 97 on, each
+                           part's `solidcraft` in manifest.json says (a newer release's design
+                           opens fully only in that release or later)
   build.json               the SolidCraft command script it was built from
   design.json              what it is, its design dimensions, and the features it was made from
   measure.json             the original as SolidCraft measured it: volume, area, box, faces
@@ -28,6 +31,9 @@ Units are millimetres, and Z is up.
 | 27–38 | A keyed pulley and shaft, a hex bolt blank, a flanged pipe, a funnel, a round-end pin, an open box, a drafted boss, a chamfered cube, a filleted cube, a hinge leaf, a bearing housing |
 | 39–50 | A lattice plate, a slotted disc, a cable clip, a corner bracket, a cross-drilled bar, a wedge, a rectangular tube, a grooved standoff, a U-handle, a snap hook, a heat sink, a sloped block |
 | 51–60 | Fillets and chamfers: a whole top edge rounded, top-edge chamfers, a filleted boss, chamfered holes, a two-distance chamfer, a filleted pocket, a round beside a chamfer, a bent bracket, a rounded slot, a puck |
+| 61–80 | Tier B, blends: rounds and chamfers in either order, all-round blocks, variable rounds, setback corners, pockets with rounded floors and rims, blended bosses, turned pins, an L bracket, slots, a star plate, angle chamfers, ridges, T-slots, patterned bosses, alternating edges, a cover block |
+| 81–96 | Tier C, feature types: drafted blocks and pockets, shelled boxes with ribs and bosses, hole stacks, a modelled tapped hole and threaded rod, a partial bolt circle, a slot row, a mirrored bracket, an O-ring flange, a circlip groove, a keyway, a side step, a boss on a slope |
+| 97–108 | Tier D, a hydroponic system: more complex parts (6–16 features each) on a 60 mm tube with bayonet couplings (three lugs in each socket, three L-grooves on each spigot) and 45-degree shoulders. A tower segment with four 45-degree planting ports and a three-way hub with 45-degree branches (both shelled), a funnel with a spoked drip hub and windows, a perforated strainer, an end cap with a hose barb and grip ribs, a 90-degree elbow, a reducer, a pump impeller with curved vanes, a threaded bulkhead fitting and its gland nut, a net cup, a sensor lid with a side port and a tapped boss |
 
 `manifest.json` has the full list.
 

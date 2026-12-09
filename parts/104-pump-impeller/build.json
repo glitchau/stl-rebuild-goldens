@@ -1,0 +1,342 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_diameter",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_height",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vane_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vane_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vane_height",
+    "expression": "9",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "balance_hole_diameter",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "balance_hole_circle",
+    "expression": "36",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_flat",
+    "expression": "2.2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_chamfer",
+    "expression": "0.8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Impeller profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      35.0,
+      0.0
+     ],
+     [
+      35.0,
+      3.0
+     ],
+     [
+      8.0,
+      3.0
+     ],
+     [
+      8.0,
+      15.0
+     ],
+     [
+      0.0,
+      15.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Impeller",
+    "operation": "new",
+    "body_name": "Impeller"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Vane sketch",
+    "offset": 3
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -1.944733,
+     -18.332896
+    ],
+    "start": [
+     8.995024,
+     0.86888
+    ],
+    "end": [
+     17.37418,
+     -29.06444
+    ],
+    "clockwise": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.37418,
+      -29.06444
+     ],
+     [
+      15.62582,
+      -28.093236
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -1.944733,
+     -18.332896
+    ],
+    "start": [
+     15.62582,
+     -28.093236
+    ],
+    "end": [
+     8.004976,
+     -0.86888
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      8.004976,
+      -0.86888
+     ],
+     [
+      8.995024,
+      0.86888
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "vane_height",
+    "operation": "join",
+    "name": "Vane"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Vane"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Vanes"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     10.226758,
+     3.0,
+     -14.81261
+    ],
+    "diameter": "balance_hole_diameter"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Hole1"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Balance holes"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Bore sketch",
+    "offset": 15
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     0.0,
+     0.0
+    ],
+    "start": [
+     2.2,
+     2.039608
+    ],
+    "end": [
+     2.2,
+     -2.039608
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      2.2,
+      -2.039608
+     ],
+     [
+      2.2,
+      2.039608
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 20,
+    "operation": "cut",
+    "name": "D bore",
+    "direction": "negative"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      8.0,
+      15.0,
+      0.0
+     ]
+    ],
+    "distance": "hub_chamfer",
+    "name": "Hub chamfer"
+   }
+  }
+ ]
+}

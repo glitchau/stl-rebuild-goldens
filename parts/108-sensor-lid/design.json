@@ -1,0 +1,42 @@
+{
+ "name": "sensor-lid",
+ "what": "TS-60 sensor lid: a 64 mm head 26 tall closed on top, two flats 58 apart, an 18 mm side port boss with an 8 mm hole counterbored 12, a 24 mm top boss with a modelled M16x1.5 tapped hole, a round-ended mounting ear with a 5 mm hole, three L-grooves on the spigot, the head's top edge chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "head_diameter": 64,
+  "head_height": 26,
+  "top_thickness": 3,
+  "flat_distance": 58,
+  "port_diameter": 18,
+  "port_length": 14,
+  "port_height": 27,
+  "port_hole_diameter": 8,
+  "port_counterbore_diameter": 12,
+  "port_counterbore_depth": 3,
+  "top_boss_diameter": 24,
+  "top_boss_height": 10,
+  "ear_width": 14,
+  "ear_thickness": 4,
+  "ear_hole_diameter": 5,
+  "top_chamfer": 1.5
+ },
+ "features": {
+  "revolve": 2,
+  "chamfer": 1,
+  "cut": 2,
+  "mirror": 1,
+  "extrude": 3,
+  "hole": 2,
+  "tapped hole": 1,
+  "pattern": 1
+ }
+}

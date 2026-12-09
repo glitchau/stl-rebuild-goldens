@@ -1,0 +1,33 @@
+{
+ "name": "three-way-hub",
+ "what": "TS-60 hub 110 long with three 50 mm branches at 45 degrees and 120 apart, shelled 2.5 mm, an O-ring groove near each branch end, three bayonet lugs in its socket and three L-grooves on its spigot",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "hub_length": 110,
+  "branch_diameter": 50,
+  "branch_angle": 45,
+  "branch_count": 3,
+  "branch_length": 90,
+  "branch_height": 25,
+  "groove_width": 3,
+  "groove_depth": 1.2,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 4,
+  "extrude": 1,
+  "pattern": 4,
+  "shell": 1,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

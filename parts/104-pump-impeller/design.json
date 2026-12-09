@@ -1,0 +1,26 @@
+{
+ "name": "pump-impeller",
+ "what": "open pump impeller: a 70 mm backplate with a 16 mm hub, six curved vanes 2 mm thick and 9 tall, six 4 mm balance holes, a 6 mm D bore through, the hub chamfered",
+ "dims": {
+  "plate_diameter": 70,
+  "plate_thickness": 3,
+  "hub_diameter": 16,
+  "hub_height": 15,
+  "vane_count": 6,
+  "vane_thickness": 2,
+  "vane_height": 9,
+  "balance_hole_diameter": 4,
+  "balance_hole_circle": 36,
+  "bore_diameter": 6,
+  "bore_flat": 2.2,
+  "hub_chamfer": 0.8
+ },
+ "features": {
+  "revolve": 1,
+  "extrude": 1,
+  "pattern": 2,
+  "hole": 1,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

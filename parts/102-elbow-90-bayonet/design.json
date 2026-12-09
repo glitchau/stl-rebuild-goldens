@@ -1,0 +1,27 @@
+{
+ "name": "elbow-90-bayonet",
+ "what": "TS-60 90-degree elbow, bend radius 60: the bend a partial revolve of the tube's ring, a 35 mm socket on the outlet with three bayonet lugs, a spigot with three L-grooves on the inlet, the socket mouth chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "bend_radius": 60,
+  "bend_angle": 90,
+  "socket_length": 35,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 4,
+  "extrude": 1,
+  "pattern": 2,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

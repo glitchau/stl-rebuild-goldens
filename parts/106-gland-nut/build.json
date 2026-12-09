@@ -1,0 +1,320 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hex_across_flats",
+    "expression": "36",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "nut_thickness",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_diameter",
+    "expression": "33",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_height",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "thread_pitch",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_chamfer_angle",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "notch_depth",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "collar_chamfer",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Hex sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.0,
+      10.392305
+     ],
+     [
+      0.0,
+      20.78461
+     ],
+     [
+      -18.0,
+      10.392305
+     ],
+     [
+      -18.0,
+      -10.392305
+     ],
+     [
+      0.0,
+      -20.78461
+     ],
+     [
+      18.0,
+      -10.392305
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "nut_thickness",
+    "operation": "new",
+    "name": "Hex",
+    "body_name": "Gland nut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Collar profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      11.0
+     ],
+     [
+      16.5,
+      11.0
+     ],
+     [
+      16.5,
+      15.0
+     ],
+     [
+      0.0,
+      15.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Collar",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Corner chamfer profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.134,
+      -0.5
+     ],
+     [
+      22.33,
+      -0.5
+     ],
+     [
+      22.33,
+      2.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.134,
+      12.5
+     ],
+     [
+      22.33,
+      12.5
+     ],
+     [
+      22.33,
+      9.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Corner chamfers",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      16.5,
+      15.0,
+      0.0
+     ]
+    ],
+    "distance": "collar_chamfer",
+    "name": "Collar chamfer"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Notch sketch",
+    "offset": 15
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      14.5,
+      -1.5
+     ],
+     [
+      17.5,
+      -1.5
+     ],
+     [
+      17.5,
+      1.5
+     ],
+     [
+      14.5,
+      1.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 2.5,
+    "operation": "cut",
+    "name": "Notch",
+    "direction": "negative"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Notch"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Notches"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     15,
+     0
+    ],
+    "thread": "M24x1.5",
+    "modeled": true
+   }
+  }
+ ]
+}

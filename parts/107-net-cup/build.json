@@ -1,0 +1,333 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cup_height",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bottom_diameter",
+    "expression": "44",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_diameter",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_thickness",
+    "expression": "1.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_diameter",
+    "expression": "66",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_slot_width",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_slot_count",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_slot_length",
+    "expression": "42",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_slot_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_slot_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_slot_length",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "centre_hole_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_fillet",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "edge_chamfer",
+    "expression": "0.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Cup profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      22.0,
+      0.0
+     ],
+     [
+      30.0,
+      58.0
+     ],
+     [
+      33.0,
+      58.0
+     ],
+     [
+      33.0,
+      60.0
+     ],
+     [
+      28.660714,
+      60.0
+     ],
+     [
+      20.605541,
+      1.6
+     ],
+     [
+      0.0,
+      1.6
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Cup",
+    "operation": "new",
+    "body_name": "Net cup"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      30.0,
+      58.0,
+      0.0
+     ]
+    ],
+    "radius": "foot_fillet",
+    "name": "Flange foot",
+    "tangent_chain": true
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      33.0,
+      60.0,
+      0.0
+     ]
+    ],
+    "distance": "edge_chamfer",
+    "name": "Flange edge"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Wall slot sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      15.0,
+      8.0
+     ],
+     [
+      36.0,
+      8.0
+     ],
+     [
+      36.0,
+      50.0
+     ],
+     [
+      15.0,
+      50.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "wall_slot_width",
+    "operation": "cut",
+    "name": "Wall slot",
+    "direction": "symmetric"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Wall slot"
+    ],
+    "axis": "Y",
+    "count": 12,
+    "name": "Wall slots"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Floor slot sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      6.0,
+      -1.5
+     ],
+     [
+      18.0,
+      -1.5
+     ],
+     [
+      18.0,
+      1.5
+     ],
+     [
+      6.0,
+      1.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 3,
+    "operation": "cut",
+    "name": "Floor slot"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Floor slot"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Floor slots"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0.0,
+     1.6,
+     0.0
+    ],
+    "diameter": "centre_hole_diameter"
+   }
+  }
+ ]
+}

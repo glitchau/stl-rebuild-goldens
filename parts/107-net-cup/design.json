@@ -1,0 +1,29 @@
+{
+ "name": "net-cup",
+ "what": "hydroponic net cup 60 tall: a tapered 1.6 mm wall from 44 to 60 mm across, a 66 mm rim flange, twelve 4 mm wall slots, six 3 mm radial floor slots, an 8 mm centre hole, the flange's foot filleted R1.5 and its edge chamfered",
+ "dims": {
+  "cup_height": 60,
+  "bottom_diameter": 44,
+  "top_diameter": 60,
+  "wall_thickness": 1.6,
+  "flange_diameter": 66,
+  "flange_thickness": 2,
+  "wall_slot_width": 4,
+  "wall_slot_count": 12,
+  "wall_slot_length": 42,
+  "floor_slot_width": 3,
+  "floor_slot_count": 6,
+  "floor_slot_length": 12,
+  "centre_hole_diameter": 8,
+  "foot_fillet": 1.5,
+  "edge_chamfer": 0.6
+ },
+ "features": {
+  "revolve": 1,
+  "fillet": 1,
+  "chamfer": 1,
+  "cut": 2,
+  "pattern": 2,
+  "hole": 1
+ }
+}

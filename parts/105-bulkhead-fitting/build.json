@@ -1,0 +1,300 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hex_across_flats",
+    "expression": "36",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_thickness",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_diameter",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_length",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "thread_pitch",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "barb_diameter",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "barb_length",
+    "expression": "25",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_inner_diameter",
+    "expression": "27",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_depth",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_chamfer",
+    "expression": "0.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Hex sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.0,
+      10.392305
+     ],
+     [
+      0.0,
+      20.78461
+     ],
+     [
+      -18.0,
+      10.392305
+     ],
+     [
+      -18.0,
+      -10.392305
+     ],
+     [
+      0.0,
+      -20.78461
+     ],
+     [
+      18.0,
+      -10.392305
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "flange_thickness",
+    "operation": "new",
+    "name": "Hex flange",
+    "body_name": "Bulkhead"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Shank and barb profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      -25.0
+     ],
+     [
+      6.5,
+      -25.0
+     ],
+     [
+      9.0,
+      -19.0
+     ],
+     [
+      7.5,
+      -19.0
+     ],
+     [
+      9.0,
+      -13.0
+     ],
+     [
+      7.5,
+      -13.0
+     ],
+     [
+      7.5,
+      3.0
+     ],
+     [
+      12.0,
+      3.0
+     ],
+     [
+      12.0,
+      30.0
+     ],
+     [
+      0.0,
+      30.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Shank and barb",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0.0,
+     30.0,
+     0.0
+    ],
+    "diameter": "bore_diameter"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Groove profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      13.5,
+      5.0
+     ],
+     [
+      16.5,
+      5.0
+     ],
+     [
+      16.5,
+      6.5
+     ],
+     [
+      13.5,
+      6.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "O-ring groove",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      5.0,
+      30.0,
+      0.0
+     ]
+    ],
+    "distance": "bore_chamfer",
+    "name": "Bore chamfer"
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "face": [
+     12,
+     18,
+     0
+    ],
+    "designation": "M24x1.5",
+    "modeled": true,
+    "name": "Shank thread"
+   }
+  }
+ ]
+}

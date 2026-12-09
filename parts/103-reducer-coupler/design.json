@@ -1,0 +1,35 @@
+{
+ "name": "reducer-coupler",
+ "what": "TS-60 socket to TS-40 spigot reducer: a 45-degree cone with filleted corners, eight grip ribs on the socket, three bayonet lugs, three L-grooves on the 34.6 mm spigot, the mouth chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "small_diameter": 40,
+  "small_spigot_diameter": 34.6,
+  "small_wall": 2.3,
+  "length": 70,
+  "cone_angle": 45,
+  "outer_fillet": 5,
+  "inner_fillet": 3,
+  "rib_count": 8,
+  "rib_width": 2,
+  "rib_length": 20,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 3,
+  "fillet": 2,
+  "pattern": 3,
+  "extrude": 1,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

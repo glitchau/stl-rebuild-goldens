@@ -1,0 +1,35 @@
+{
+ "name": "funnel-spoked",
+ "what": "TS-60 socket over a 40-degree funnel cone and a spout, a drip hub held in the spout by four spokes with 45-degree sides, three overflow windows in the socket, three bayonet lugs, the rims chamfered",
+ "dims": {
+  "tube_diameter": 60,
+  "wall_thickness": 2.5,
+  "spigot_diameter": 54.6,
+  "spigot_length": 14,
+  "lug_angle": 30,
+  "lug_count": 3,
+  "lug_depth": 1.5,
+  "lug_height": 4,
+  "groove_angle": 45,
+  "slot_width": 16,
+  "socket_length": 20,
+  "cone_angle": 40,
+  "spout_diameter": 29,
+  "spout_bore": 24,
+  "hub_diameter": 12,
+  "hub_bore": 6,
+  "spoke_count": 4,
+  "spoke_width": 6,
+  "spoke_height": 2,
+  "window_angle": 40,
+  "window_count": 3,
+  "window_height": 7,
+  "rim_chamfer": 1
+ },
+ "features": {
+  "revolve": 3,
+  "extrude": 1,
+  "pattern": 3,
+  "chamfer": 1
+ }
+}

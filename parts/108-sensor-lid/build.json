@@ -1,0 +1,608 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tube_diameter",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_thickness",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spigot_diameter",
+    "expression": "54.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "spigot_length",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_angle",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_count",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_depth",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lug_height",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "groove_angle",
+    "expression": "45",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_diameter",
+    "expression": "64",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_height",
+    "expression": "26",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flat_distance",
+    "expression": "58",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_diameter",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_length",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_height",
+    "expression": "27",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_hole_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_counterbore_diameter",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_counterbore_depth",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_boss_diameter",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_boss_height",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ear_width",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ear_thickness",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ear_hole_diameter",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "top_chamfer",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Head profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      24.8,
+      0.0
+     ],
+     [
+      27.3,
+      0.0
+     ],
+     [
+      27.3,
+      14.0
+     ],
+     [
+      32.0,
+      14.0
+     ],
+     [
+      32.0,
+      40.0
+     ],
+     [
+      0.0,
+      40.0
+     ],
+     [
+      0.0,
+      37.0
+     ],
+     [
+      29.0,
+      37.0
+     ],
+     [
+      29.0,
+      18.2
+     ],
+     [
+      24.8,
+      14.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Head",
+    "operation": "new",
+    "body_name": "Sensor lid"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      32.0,
+      40.0,
+      0.0
+     ]
+    ],
+    "distance": "top_chamfer",
+    "name": "Top chamfer"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Flat sketch",
+    "offset": 29
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -40.0,
+      13.0
+     ],
+     [
+      40.0,
+      13.0
+     ],
+     [
+      40.0,
+      41.0
+     ],
+     [
+      -40.0,
+      41.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 10,
+    "operation": "cut",
+    "name": "Flat"
+   }
+  },
+  {
+   "command": "solid.mirror",
+   "params": {
+    "features": [
+     "Flat"
+    ],
+    "plane": "XY",
+    "name": "Flat mirror",
+    "combine": true
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "port_diameter",
+    "height": "port_length",
+    "base": [
+     28,
+     27,
+     0
+    ],
+    "axis": "X",
+    "operation": "join",
+    "name": "Port boss"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     42.0,
+     27.0,
+     0.0
+    ],
+    "diameter": "port_hole_diameter",
+    "type": "counterbore",
+    "cb_diameter": "port_counterbore_diameter",
+    "cb_depth": "port_counterbore_depth",
+    "depth": 14
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "top_boss_diameter",
+    "height": "top_boss_height",
+    "base": [
+     0,
+     40,
+     0
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "name": "Top boss"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     50,
+     0
+    ],
+    "thread": "M16x1.5",
+    "modeled": true
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Ear sketch",
+    "offset": 14.0
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -31,
+      7
+     ],
+     [
+      -44,
+      7
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -44.0,
+     0.0
+    ],
+    "start": [
+     -44.0,
+     7.0
+    ],
+    "end": [
+     -44.0,
+     -7.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -44,
+      -7
+     ],
+     [
+      -31,
+      -7
+     ],
+     [
+      -31,
+      7
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "ear_thickness",
+    "operation": "join",
+    "name": "Ear"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -44.0,
+     18.0,
+     0.0
+    ],
+    "diameter": "ear_hole_diameter"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "Entry slot sketch",
+    "offset": 25.8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -1.0,
+      -8.0
+     ],
+     [
+      9.7,
+      -8.0
+     ],
+     [
+      9.7,
+      8.0
+     ],
+     [
+      -1.0,
+      8.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 5,
+    "operation": "cut",
+    "name": "Entry slot"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      0.92388,
+      0.0,
+      -0.382683
+     ],
+     "y_dir": [
+      0,
+      1,
+      0
+     ]
+    },
+    "name": "Groove profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.8,
+      5.3
+     ],
+     [
+      28.5,
+      5.3
+     ],
+     [
+      28.5,
+      9.7
+     ],
+     [
+      25.8,
+      9.7
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Groove",
+    "operation": "cut",
+    "angle": 45,
+    "direction": "symmetric"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Entry slot",
+     "Groove"
+    ],
+    "axis": "Y",
+    "count": 3,
+    "name": "Bayonet"
+   }
+  }
+ ]
+}

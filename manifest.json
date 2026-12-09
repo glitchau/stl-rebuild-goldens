@@ -2340,6 +2340,324 @@
     "cylinder": 1,
     "plane": 7
    }
+  },
+  {
+   "number": 97,
+   "name": "tower-segment-ports",
+   "folder": "parts/97-tower-segment-ports",
+   "what": "TS-60 tower segment 150 long with four 40 mm planting ports at 45 degrees, shelled 2.5 mm, three bayonet lugs in its socket, three L-grooves on its spigot, rims chamfered",
+   "original_sha256": "4d1ab7b75e98438da0db55f6f4485c60bef067322ef9bee93facb983cc8af3e2",
+   "volume_mm3": 107807.10563886927,
+   "bbox": {
+    "max": [
+     73.53910524340094,
+     150.00000000000045,
+     73.53910524340095
+    ],
+    "min": [
+     -73.53910524340108,
+     -3.0815916338209533e-14,
+     -73.5391052434009
+    ]
+   },
+   "faces": {
+    "cone": 7,
+    "cylinder": 18,
+    "plane": 36
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 98,
+   "name": "three-way-hub",
+   "folder": "parts/98-three-way-hub",
+   "what": "TS-60 hub 110 long with three 50 mm branches at 45 degrees and 120 apart, shelled 2.5 mm, an O-ring groove near each branch end, three bayonet lugs in its socket and three L-grooves on its spigot",
+   "original_sha256": "a8a1a4adeef476a9ab1a9e6ef5037cce80d73dc49d5dcfc6b8c9d5de722105f6",
+   "volume_mm3": 90289.58805196949,
+   "bbox": {
+    "max": [
+     54.85160298613477,
+     110.00000000000045,
+     74.26535409637545
+    ],
+    "min": [
+     -80.61014772936834,
+     -3.0815916338209533e-14,
+     -74.26536248154382
+    ]
+   },
+   "faces": {
+    "cone": 6,
+    "cylinder": 22,
+    "plane": 41
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 99,
+   "name": "funnel-spoked",
+   "folder": "parts/99-funnel-spoked",
+   "what": "TS-60 socket over a 40-degree funnel cone and a spout, a drip hub held in the spout by four spokes with 45-degree sides, three overflow windows in the socket, three bayonet lugs, the rims chamfered",
+   "original_sha256": "22e4c65bd77599e9d43c2090d25ec48bc04ce7e84f53d1dfd8a3d4867691b4aa",
+   "volume_mm3": 19599.552735907382,
+   "bbox": {
+    "max": [
+     30.0,
+     60.00000000000065,
+     30.0
+    ],
+    "min": [
+     -30.0,
+     9.999999999999961,
+     -30.0
+    ]
+   },
+   "faces": {
+    "cone": 4,
+    "cylinder": 9,
+    "plane": 47
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 100,
+   "name": "strainer-perforated",
+   "folder": "parts/100-strainer-perforated",
+   "what": "TS-60 strainer section 50 long: a 2 mm floor with a collar, 37 holes of 3.5 mm in a centre hole and rings of 6, 12 and 18, four 30-degree windows, three bayonet lugs, three L-grooves on the spigot",
+   "original_sha256": "79ef5c4e65ea315ea520003268a7ddb0c3a22321f49346235916ceb0504ea3a1",
+   "volume_mm3": 25526.881360538206,
+   "bbox": {
+    "max": [
+     30.0,
+     50.000000000000085,
+     30.0
+    ],
+    "min": [
+     -30.0,
+     -1.7763568394002505e-15,
+     -30.0
+    ]
+   },
+   "faces": {
+    "cone": 3,
+    "cylinder": 50,
+    "plane": 52
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 101,
+   "name": "end-cap-drain",
+   "folder": "parts/101-end-cap-drain",
+   "what": "TS-60 end cap: spigot with three L-grooves, a 66 mm flange with twelve grip ribs, a closed top with a two-step hose barb drain on its axis and four 3 mm vent holes, the spigot end and barb tip chamfered",
+   "original_sha256": "d1c9b7adc1f275b3d906681eab29496fa615cc1878bdf3be2bf1dea353eba293",
+   "volume_mm3": 25684.266522502767,
+   "bbox": {
+    "max": [
+     34.5,
+     45.000000000000014,
+     34.5
+    ],
+    "min": [
+     -34.5,
+     -1.472155730652956e-13,
+     -34.5
+    ]
+   },
+   "faces": {
+    "cone": 7,
+    "cylinder": 13,
+    "plane": 73
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 102,
+   "name": "elbow-90-bayonet",
+   "folder": "parts/102-elbow-90-bayonet",
+   "what": "TS-60 90-degree elbow, bend radius 60: the bend a partial revolve of the tube's ring, a 35 mm socket on the outlet with three bayonet lugs, a spigot with three L-grooves on the inlet, the socket mouth chamfered",
+   "original_sha256": "c89fd9bc9c0fb89c7fcd9c249abcb0153102c4eebf1e91279a1e64240fc35134",
+   "volume_mm3": 65202.48847624258,
+   "bbox": {
+    "max": [
+     95.00000000000053,
+     90.00000000000001,
+     30.0
+    ],
+    "min": [
+     -30.0,
+     -16.700000000000014,
+     -30.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 10,
+    "other": 2,
+    "plane": 33
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 103,
+   "name": "reducer-coupler",
+   "folder": "parts/103-reducer-coupler",
+   "what": "TS-60 socket to TS-40 spigot reducer: a 45-degree cone with filleted corners, eight grip ribs on the socket, three bayonet lugs, three L-grooves on the 34.6 mm spigot, the mouth chamfered",
+   "original_sha256": "559ae041ff34744c68e7e1017f9b473e6fae08a3385eeea0c8b60586c7f8a972",
+   "volume_mm3": 29817.26433940746,
+   "bbox": {
+    "max": [
+     31.5,
+     70.00000000000007,
+     31.5
+    ],
+    "min": [
+     -31.5,
+     0.0,
+     -31.5
+    ]
+   },
+   "faces": {
+    "cone": 5,
+    "cylinder": 12,
+    "other": 2,
+    "plane": 66
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 104,
+   "name": "pump-impeller",
+   "folder": "parts/104-pump-impeller",
+   "what": "open pump impeller: a 70 mm backplate with a 16 mm hub, six curved vanes 2 mm thick and 9 tall, six 4 mm balance holes, a 6 mm D bore through, the hub chamfered",
+   "original_sha256": "d1fe1f399cc5e3b03e73743b802e01093c3714da0642f957fb63cdc8e2cc3b61",
+   "volume_mm3": 16880.662808356403,
+   "bbox": {
+    "max": [
+     35.0,
+     15.000000000000028,
+     35.0
+    ],
+    "min": [
+     -35.0,
+     -3.819775617616864e-15,
+     -35.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 21,
+    "plane": 22
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 105,
+   "name": "bulkhead-fitting",
+   "folder": "parts/105-bulkhead-fitting",
+   "what": "bulkhead fitting: 36 mm hex flange 6 thick, a 24 mm shank 24 long with a modelled M24x1.5 thread, a two-step 18 mm hose barb below, a 10 mm bore through, an O-ring groove 3 wide and 1 deep in the flange's face",
+   "original_sha256": "3ab0cc535e66745af042b8751ef9b94ae7b963f3dc9224e76270b49665134ede",
+   "volume_mm3": 16907.174751319737,
+   "bbox": {
+    "max": [
+     18.0,
+     30.000000000000032,
+     20.78461
+    ],
+    "min": [
+     -18.0,
+     -25.0,
+     -20.78461
+    ]
+   },
+   "faces": {
+    "cone": 3,
+    "cylinder": 6,
+    "other": 2,
+    "plane": 14
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 106,
+   "name": "gland-nut",
+   "folder": "parts/106-gland-nut",
+   "what": "gland nut for the bulkhead: 36 mm hex 12 thick, a 33 mm collar 3 high with six spanner notches, a modelled M24x1.5 tapped hole through, the hex's corners chamfered 30 degrees on both faces",
+   "original_sha256": "37d9b1dfd270bf3a4effd3a6bd67be9b4d7e55bddf009585b861b68faea615af",
+   "volume_mm3": 9518.705234234818,
+   "bbox": {
+    "max": [
+     18.0,
+     15.00000004625531,
+     20.78461
+    ],
+    "min": [
+     -18.00000000000001,
+     -8.102699046219671e-09,
+     -20.78461
+    ]
+   },
+   "faces": {
+    "cone": 18,
+    "cylinder": 3,
+    "other": 42,
+    "plane": 33
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 107,
+   "name": "net-cup",
+   "folder": "parts/107-net-cup",
+   "what": "hydroponic net cup 60 tall: a tapered 1.6 mm wall from 44 to 60 mm across, a 66 mm rim flange, twelve 4 mm wall slots, six 3 mm radial floor slots, an 8 mm centre hole, the flange's foot filleted R1.5 and its edge chamfered",
+   "original_sha256": "c6956f391915a289d6a05e078c913401b4439430b96c4e67f36f41f47cc9b960",
+   "volume_mm3": 15013.768475240517,
+   "bbox": {
+    "max": [
+     33.0,
+     60.00000000000009,
+     33.00000000000001
+    ],
+    "min": [
+     -33.00000000000001,
+     0.0,
+     -33.0
+    ]
+   },
+   "faces": {
+    "cone": 3,
+    "cylinder": 2,
+    "other": 1,
+    "plane": 76
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 108,
+   "name": "sensor-lid",
+   "folder": "parts/108-sensor-lid",
+   "what": "TS-60 sensor lid: a 64 mm head 26 tall closed on top, two flats 58 apart, an 18 mm side port boss with an 8 mm hole counterbored 12, a 24 mm top boss with a modelled M16x1.5 tapped hole, a round-ended mounting ear with a 5 mm hole, three L-grooves on the spigot, the head's top edge chamfered",
+   "original_sha256": "7514789f1ce8054a7d9c44d9792fd8687982534763a463420e03cc8cc751b623",
+   "volume_mm3": 31328.0414459971,
+   "bbox": {
+    "max": [
+     42.0,
+     50.00000060686073,
+     29.0
+    ],
+    "min": [
+     -51.0,
+     -1.7763568394002505e-15,
+     -29.00000000000001
+    ]
+   },
+   "faces": {
+    "cone": 3,
+    "cylinder": 18,
+    "other": 38,
+    "plane": 31
+   },
+   "solidcraft": "0.59.0"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+ "name": "bulkhead-fitting",
+ "what": "bulkhead fitting: 36 mm hex flange 6 thick, a 24 mm shank 24 long with a modelled M24x1.5 thread, a two-step 18 mm hose barb below, a 10 mm bore through, an O-ring groove 3 wide and 1 deep in the flange's face",
+ "dims": {
+  "hex_across_flats": 36,
+  "flange_thickness": 6,
+  "shank_diameter": 24,
+  "shank_length": 24,
+  "thread_pitch": 1.5,
+  "barb_diameter": 18,
+  "barb_length": 25,
+  "bore_diameter": 10,
+  "groove_inner_diameter": 27,
+  "groove_width": 3,
+  "groove_depth": 1,
+  "bore_chamfer": 0.5
+ },
+ "features": {
+  "extrude": 1,
+  "revolve": 2,
+  "hole": 1,
+  "thread": 1,
+  "chamfer": 1
+ }
+}
