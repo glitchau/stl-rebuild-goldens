@@ -1,0 +1,17 @@
+{
+ "name": "disc-hole-rings",
+ "what": "disc 80 across and 5 thick, 4 mm holes in rings of 6, 10 and 16, and one more 4 mm hole between two rings",
+ "dims": {
+  "disc_diameter": 80,
+  "disc_thickness": 5,
+  "hole_diameter": 4,
+  "ring_1_diameter": 24,
+  "ring_2_diameter": 44,
+  "ring_3_diameter": 64
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 4,
+  "pattern": 3
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dish_diameter",
+    "expression": "64",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "dish_height",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "floor_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "centre_hole_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_1_diameter",
+    "expression": "26",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_2_diameter",
+    "expression": "37",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ring_3_diameter",
+    "expression": "48",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Dish profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      32.0,
+      0.0
+     ],
+     [
+      32.0,
+      16.0
+     ],
+     [
+      30.0,
+      16.0
+     ],
+     [
+      30.0,
+      3.0
+     ],
+     [
+      0.0,
+      3.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Dish",
+    "operation": "new",
+    "body_name": "Dish"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     13.0,
+     3.0,
+     0.0
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Ring 1 hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Ring 1 hole"
+    ],
+    "axis": "Y",
+    "count": 10,
+    "name": "Ring 1"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     18.5,
+     3.0,
+     0.0
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Ring 2 hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Ring 2 hole"
+    ],
+    "axis": "Y",
+    "count": 15,
+    "name": "Ring 2"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     24.0,
+     3.0,
+     0.0
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Ring 3 hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Ring 3 hole"
+    ],
+    "axis": "Y",
+    "count": 21,
+    "name": "Ring 3"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0.0,
+     3.0,
+     0.0
+    ],
+    "diameter": "centre_hole_diameter",
+    "extent": "through_all",
+    "name": "Centre hole"
+   }
+  }
+ ]
+}

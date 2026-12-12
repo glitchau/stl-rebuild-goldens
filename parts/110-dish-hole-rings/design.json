@@ -1,0 +1,20 @@
+{
+ "name": "dish-hole-rings",
+ "what": "turned dish 64 across and 16 high, 2 mm wall and 3 mm floor, 3 mm holes in rings of 10, 15 and 21 in its floor, a 6 mm hole in the middle",
+ "dims": {
+  "dish_diameter": 64,
+  "dish_height": 16,
+  "wall_thickness": 2,
+  "floor_thickness": 3,
+  "hole_diameter": 3,
+  "centre_hole_diameter": 6,
+  "ring_1_diameter": 26,
+  "ring_2_diameter": 37,
+  "ring_3_diameter": 48
+ },
+ "features": {
+  "revolve": 1,
+  "hole": 4,
+  "pattern": 3
+ }
+}
