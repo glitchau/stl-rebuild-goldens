@@ -2658,6 +2658,56 @@
     "plane": 31
    },
    "solidcraft": "0.59.0"
+  },
+  {
+   "number": 109,
+   "name": "disc-hole-rings",
+   "folder": "parts/109-disc-hole-rings",
+   "what": "disc 80 across and 5 thick, 4 mm holes in rings of 6, 10 and 16, and one more 4 mm hole between two rings",
+   "original_sha256": "63b1abee1b56d392c99f4e7a74e39ab9b635286dd4f4bccef18427cce6848350",
+   "volume_mm3": 23059.290077349087,
+   "bbox": {
+    "max": [
+     39.99999999999999,
+     40.0,
+     5.000000000000028
+    ],
+    "min": [
+     -39.99999999999999,
+     -39.99999999999999,
+     -8.88712981238048e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 34,
+    "plane": 2
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 110,
+   "name": "dish-hole-rings",
+   "folder": "parts/110-dish-hole-rings",
+   "what": "turned dish 64 across and 16 high, 2 mm wall and 3 mm floor, 3 mm holes in rings of 10, 15 and 21 in its floor, a 6 mm hole in the middle",
+   "original_sha256": "c6b1c3733abcf91853abcddf0414f1f724808fb1d4a4c7940d446c51e42ecb50",
+   "volume_mm3": 13654.932468828036,
+   "bbox": {
+    "max": [
+     32.0,
+     16.0,
+     32.0
+    ],
+    "min": [
+     -32.0,
+     -6.214634414397108e-17,
+     -32.0
+    ]
+   },
+   "faces": {
+    "cylinder": 49,
+    "plane": 3
+   },
+   "solidcraft": "0.59.0"
   }
  ]
 }
