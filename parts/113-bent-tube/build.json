@@ -1,0 +1,163 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tube_diameter",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "leg_1_length",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bend_radius",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "leg_2_length",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XZ",
+    "name": "Tube path"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      -40.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     30.0,
+     -40.0
+    ],
+    "start": [
+     0.0,
+     -40.0
+    ],
+    "end": [
+     30.0,
+     -70.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.0,
+      -70.0
+     ],
+     [
+      80.0,
+      -70.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Tube section"
+   }
+  },
+  {
+   "command": "sketch.draw.dimensioned",
+   "params": {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "radius": 8
+    },
+    "dimensions": {
+     "diameter": "tube_diameter"
+    }
+   }
+  },
+  {
+   "command": "sketch.draw.dimensioned",
+   "params": {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "radius": 6
+    },
+    "dimensions": {
+     "diameter": "bore_diameter"
+    }
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.sweep",
+   "params": {
+    "sketch": "Tube section",
+    "path_sketch": "Tube path",
+    "path": [
+     "l1",
+     "a1",
+     "l2"
+    ],
+    "operation": "new",
+    "name": "Tube",
+    "body_name": "Bent tube"
+   }
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "name": "bent-rod-handle",
+ "what": "rod 10 across bent into a U handle: 30 mm legs, two quarter bends on a 20 mm radius, 60 mm between them",
+ "dims": {
+  "rod_diameter": 10,
+  "leg_length": 30,
+  "bend_radius": 20,
+  "grip_length": 60
+ },
+ "features": {
+  "sweep": 1
+ }
+}

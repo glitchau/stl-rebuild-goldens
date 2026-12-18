@@ -1,0 +1,14 @@
+{
+ "name": "bent-tube",
+ "what": "tube 16 across with a 12 mm bore, 40 mm up, bent a quarter turn on a 30 mm radius, then 50 mm along",
+ "dims": {
+  "tube_diameter": 16,
+  "bore_diameter": 12,
+  "leg_1_length": 40,
+  "bend_radius": 30,
+  "leg_2_length": 50
+ },
+ "features": {
+  "sweep": 1
+ }
+}
