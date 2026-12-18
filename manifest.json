@@ -2758,6 +2758,58 @@
     "plane": 6
    },
    "solidcraft": "0.59.0"
+  },
+  {
+   "number": 113,
+   "name": "bent-tube",
+   "folder": "parts/113-bent-tube",
+   "what": "tube 16 across with a 12 mm bore, 40 mm up, bent a quarter turn on a 30 mm radius, then 50 mm along",
+   "original_sha256": "a4eda06c0253444d3228f1fb68d24c9e972171d7b9ad633273546fc7fe4087b9",
+   "volume_mm3": 12062.047335503816,
+   "bbox": {
+    "max": [
+     80.00000000000001,
+     8.0,
+     78.0
+    ],
+    "min": [
+     -8.0,
+     -8.0,
+     -7.34788079488412e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "other": 2,
+    "plane": 2
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 114,
+   "name": "bent-rod-handle",
+   "folder": "parts/114-bent-rod-handle",
+   "what": "rod 10 across bent into a U handle: 30 mm legs, two quarter bends on a 20 mm radius, 60 mm between them",
+   "original_sha256": "ecb655f3b41171654c05d72855248fdf52526c18387928d56c6b7e013d368d83",
+   "volume_mm3": 14359.580161314061,
+   "bbox": {
+    "max": [
+     105.0,
+     5.0,
+     55.00000000000001
+    ],
+    "min": [
+     -5.0,
+     -5.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 2,
+    "plane": 2
+   },
+   "solidcraft": "0.59.0"
   }
  ]
 }
