@@ -2708,6 +2708,56 @@
     "plane": 3
    },
    "solidcraft": "0.59.0"
+  },
+  {
+   "number": 111,
+   "name": "lofted-neck",
+   "folder": "parts/111-lofted-neck",
+   "what": "round flange 60 across and 5 thick, a neck lofted 30 high from a 20 mm square on it to a 12 mm circle, a 6 mm bore through both",
+   "original_sha256": "3e0d22a4245eb993c05bf434f9bce5a23187daf0f0ae62822019b3d423a80272",
+   "volume_mm3": 20429.223965614492,
+   "bbox": {
+    "max": [
+     30.0,
+     30.0,
+     35.0
+    ],
+    "min": [
+     -30.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 4,
+    "plane": 3
+   },
+   "solidcraft": "0.59.0"
+  },
+  {
+   "number": 112,
+   "name": "lofted-transition",
+   "folder": "parts/112-lofted-transition",
+   "what": "block lofted 25 high from a 40 x 20 rectangle to a 20 x 30 rectangle, centred on one axis",
+   "original_sha256": "16c1a574dbc031647256486d4b9b1c719fa86644a4c2d657454b3c42547cca48",
+   "volume_mm3": 18333.333333333332,
+   "bbox": {
+    "max": [
+     20.0,
+     15.0,
+     25.0
+    ],
+    "min": [
+     -20.0,
+     -15.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 6
+   },
+   "solidcraft": "0.59.0"
   }
  ]
 }

@@ -1,0 +1,14 @@
+{
+ "name": "lofted-transition",
+ "what": "block lofted 25 high from a 40 x 20 rectangle to a 20 x 30 rectangle, centred on one axis",
+ "dims": {
+  "inlet_width": 40,
+  "inlet_depth": 20,
+  "outlet_width": 20,
+  "outlet_depth": 30,
+  "transition_height": 25
+ },
+ "features": {
+  "loft": 1
+ }
+}
