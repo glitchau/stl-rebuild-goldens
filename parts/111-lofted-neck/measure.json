@@ -1,0 +1,25 @@
+{
+ "name": "Lofted neck",
+ "volume_mm3": 20429.223965614492,
+ "area_mm2": 8676.247679391969,
+ "bbox": {
+  "max": [
+   30.0,
+   30.0,
+   35.0
+  ],
+  "min": [
+   -30.0,
+   -30.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 2,
+  "other": 4,
+  "plane": 3
+ },
+ "faces": 9,
+ "edges": 18,
+ "closed": true
+}

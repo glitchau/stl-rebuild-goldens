@@ -1,0 +1,157 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_diameter",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_thickness",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "neck_width",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "neck_height",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "neck_top_diameter",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "flange_diameter",
+    "height": "flange_thickness",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "body_name": "Lofted neck",
+    "operation": "new"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Neck base",
+    "offset": "flange_thickness"
+   }
+  },
+  {
+   "command": "sketch.draw.dimensioned",
+   "params": {
+    "command": "sketch.rectangle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "corner": [
+      10,
+      10
+     ]
+    },
+    "dimensions": {
+     "width": "neck_width",
+     "height": "neck_width"
+    }
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Neck top",
+    "offset": "flange_thickness + neck_height"
+   }
+  },
+  {
+   "command": "sketch.draw.dimensioned",
+   "params": {
+    "command": "sketch.circle.center",
+    "params": {
+     "center": [
+      0,
+      0
+     ],
+     "radius": 6
+    },
+    "dimensions": {
+     "diameter": "neck_top_diameter"
+    }
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.loft",
+   "params": {
+    "sections": [
+     {
+      "sketch": "Neck base"
+     },
+     {
+      "sketch": "Neck top"
+     }
+    ],
+    "operation": "join",
+    "name": "Neck",
+    "targets": [
+     "Lofted neck"
+    ]
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0.0,
+     0.0,
+     35.0
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all",
+    "name": "Bore"
+   }
+  }
+ ]
+}

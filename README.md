@@ -35,6 +35,8 @@ Units are millimetres, and Z is up.
 | 81–96 | Tier C, feature types: drafted blocks and pockets, shelled boxes with ribs and bosses, hole stacks, a modelled tapped hole and threaded rod, a partial bolt circle, a slot row, a mirrored bracket, an O-ring flange, a circlip groove, a keyway, a side step, a boss on a slope |
 | 97–108 | Tier D, a hydroponic system: more complex parts (6–16 features each) on a 60 mm tube with bayonet couplings (three lugs in each socket, three L-grooves on each spigot) and 45-degree shoulders. A tower segment with four 45-degree planting ports and a three-way hub with 45-degree branches (both shelled), a funnel with a spoked drip hub and windows, a perforated strainer, an end cap with a hose barb and grip ribs, a 90-degree elbow, a reducer, a pump impeller with curved vanes, a threaded bulkhead fitting and its gland nut, a net cup, a sensor lid with a side port and a tapped boss |
 | 109–110 | Tier E, repeated features in several patterns: a disc with three rings of equal holes and one stray hole, a turned dish with three rings of holes in its floor |
+| 111–112 | Tier F, lofts: a round flange with a square-to-round neck lofted on it and a bore through both, a block lofted from a wide rectangle to a narrow, deep one |
+| 113–114 | Tier F, sweeps: a tube with a 12 mm bore, 40 mm up, bent a quarter turn on a 30 mm radius and 50 mm along; a 10 mm rod bent into a U handle with two quarter bends |
 
 `manifest.json` has the full list.
 

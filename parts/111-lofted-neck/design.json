@@ -1,0 +1,17 @@
+{
+ "name": "lofted-neck",
+ "what": "round flange 60 across and 5 thick, a neck lofted 30 high from a 20 mm square on it to a 12 mm circle, a 6 mm bore through both",
+ "dims": {
+  "flange_diameter": 60,
+  "flange_thickness": 5,
+  "neck_width": 20,
+  "neck_height": 30,
+  "neck_top_diameter": 12,
+  "bore_diameter": 6
+ },
+ "features": {
+  "extrude": 1,
+  "loft": 1,
+  "hole": 1
+ }
+}
