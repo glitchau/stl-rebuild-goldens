@@ -2810,6 +2810,31 @@
     "plane": 2
    },
    "solidcraft": "0.59.0"
+  },
+  {
+   "number": 115,
+   "name": "bracket-pair",
+   "folder": "parts/115-bracket-pair",
+   "what": "a left and a right angle bracket side by side: 40 x 30 x 32, 5 thick, two 5.5 screw holes and an 8 cable hole off centre",
+   "original_sha256": "08bdb686466b83b9afa24a60ecf7c95e7674e24b85a5d72d23f62c41b8e82c4d",
+   "volume_mm3": 21822.17928657018,
+   "bbox": {
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "max": [
+     100.0,
+     30.0,
+     32.0
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 16
+   },
+   "solidcraft": "0.69.1"
   }
  ]
 }
