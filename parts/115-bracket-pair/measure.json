@@ -1,0 +1,50 @@
+[
+ {
+  "name": "Left bracket",
+  "volume_mm3": 10911.08964328509,
+  "area_mm2": 5632.887159405065,
+  "bbox": {
+   "max": [
+    40.0,
+    30.0,
+    32.0
+   ],
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "face_types": {
+   "cylinder": 3,
+   "plane": 8
+  },
+  "faces": 11,
+  "edges": 27,
+  "closed": true
+ },
+ {
+  "name": "Right bracket",
+  "volume_mm3": 10911.089643285088,
+  "area_mm2": 5632.887159405064,
+  "bbox": {
+   "max": [
+    100.0,
+    30.0,
+    32.0
+   ],
+   "min": [
+    60.0,
+    0.0,
+    0.0
+   ]
+  },
+  "face_types": {
+   "cylinder": 3,
+   "plane": 8
+  },
+  "faces": 11,
+  "edges": 27,
+  "closed": true
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "name": "bracket-pair",
+ "what": "a left and a right angle bracket side by side: 40 x 30 x 32, 5 thick, two 5.5 screw holes and an 8 cable hole off centre",
+ "dims": {
+  "bracket_width": 40,
+  "base_length": 30,
+  "bracket_height": 32,
+  "bracket_thickness": 5,
+  "screw_hole_diameter": 5.5,
+  "cable_hole_diameter": 8
+ },
+ "features": {
+  "extrude": 2,
+  "hole": 6
+ },
+ "bodies": 2
+}
