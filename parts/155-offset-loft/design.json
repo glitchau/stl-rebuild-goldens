@@ -1,0 +1,8 @@
+{
+ "name": "offset-loft",
+ "what": "loft from a 40 round to a 20 round 40 higher and 10 to the side",
+ "dims": {},
+ "features": {
+  "loft": 1
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "name": "closed-float",
+ "what": "float 40 across and 50 long with ends rounded by 10, hollow with a 2 mm wall and closed all round",
+ "dims": {
+  "float_diameter": 40,
+  "float_length": 50,
+  "end_radius": 10,
+  "wall_thickness": 2
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1,
+  "shell": 1
+ }
+}

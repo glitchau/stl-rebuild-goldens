@@ -1,0 +1,25 @@
+{
+ "name": "Slope boss",
+ "volume_mm3": 45632.786511347455,
+ "area_mm2": 9181.481155510732,
+ "bbox": {
+  "max": [
+   30.0,
+   20.0,
+   35.0
+  ],
+  "min": [
+   -30.0,
+   -20.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 1,
+  "other": 2,
+  "plane": 7
+ },
+ "faces": 10,
+ "edges": 20,
+ "closed": true
+}

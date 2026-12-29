@@ -1,0 +1,18 @@
+{
+ "name": "boss-track",
+ "what": "block 60 x 40 x 10 with a boss 20 across and 30 high, a track 3 wide and 2 deep once round the boss at 14 pitch, and two 5 mm holes",
+ "dims": {
+  "block_length": 60,
+  "block_width": 40,
+  "block_height": 10,
+  "boss_diameter": 20,
+  "boss_height": 30,
+  "hole_diameter": 5,
+  "track_pitch": 14
+ },
+ "features": {
+  "extrude": 2,
+  "hole": 2,
+  "coil": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Spline plate",
+ "volume_mm3": 14164.380550980764,
+ "area_mm2": 6124.876545323352,
+ "bbox": {
+  "max": [
+   30.0,
+   24.0,
+   6.0
+  ],
+  "min": [
+   -30.0,
+   -20.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 2,
+  "other": 1,
+  "plane": 5
+ },
+ "faces": 8,
+ "edges": 18,
+ "closed": true
+}

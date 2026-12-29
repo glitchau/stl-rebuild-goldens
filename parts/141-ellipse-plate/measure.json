@@ -1,0 +1,25 @@
+{
+ "name": "Ellipse plate",
+ "volume_mm3": 10838.494654884787,
+ "area_mm2": 4753.253486201084,
+ "bbox": {
+  "max": [
+   30.0,
+   20.0,
+   6.000000000000001
+  ],
+  "min": [
+   -30.0,
+   -20.0,
+   -8.962233859041549e-16
+  ]
+ },
+ "face_types": {
+  "cylinder": 1,
+  "other": 1,
+  "plane": 2
+ },
+ "faces": 4,
+ "edges": 6,
+ "closed": true
+}

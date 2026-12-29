@@ -1,0 +1,14 @@
+{
+ "name": "plug-g14",
+ "what": "screw with a 20 round head 5 high and a 25 shank with a modelled G1/4 pipe thread",
+ "dims": {
+  "head_diameter": 20,
+  "head_height": 5,
+  "shank_diameter": 13.157,
+  "shank_length": 25
+ },
+ "features": {
+  "extrude": 2,
+  "thread": 1
+ }
+}

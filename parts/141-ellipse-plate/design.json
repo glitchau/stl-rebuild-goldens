@@ -1,0 +1,12 @@
+{
+ "name": "ellipse-plate",
+ "what": "elliptical plate 60 x 40 and 6 thick with a 10 hole in its middle",
+ "dims": {
+  "plate_thickness": 6,
+  "hole_diameter": 10
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 1
+ }
+}

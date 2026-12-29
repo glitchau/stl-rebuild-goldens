@@ -1,0 +1,16 @@
+{
+ "name": "windows-gap",
+ "what": "plate 90 x 60 x 4 with 6 mm square windows in 8 columns and 5 rows, 10 apart, without the 6 at one corner",
+ "dims": {
+  "plate_length": 90,
+  "plate_width": 60,
+  "plate_thickness": 4,
+  "window_size": 6,
+  "window_spacing": 10
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 1,
+  "pattern": 1
+ }
+}

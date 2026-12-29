@@ -1,0 +1,238 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "panel_length",
+    "expression": "90",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "panel_width",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "panel_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cell_spacing",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "panel_length",
+    "width": "panel_width",
+    "height": "panel_thickness",
+    "corner": [
+     -45,
+     -30,
+     0
+    ],
+    "body_name": "Honeycomb panel"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      -45,
+      -30,
+      1.5
+     ],
+     [
+      45,
+      -30,
+      1.5
+     ],
+     [
+      45,
+      30,
+      1.5
+     ],
+     [
+      -45,
+      30,
+      1.5
+     ]
+    ],
+    "radius": "corner_radius",
+    "tangent_chain": true,
+    "name": "Corners"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Cell 1 sketch",
+    "offset": 3
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -26.0,
+      -15.011107
+     ],
+     [
+      -30.0,
+      -12.701706
+     ],
+     [
+      -34.0,
+      -15.011107
+     ],
+     [
+      -34.0,
+      -19.629909
+     ],
+     [
+      -30.0,
+      -21.93931
+     ],
+     [
+      -26.0,
+      -19.629909
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": -3,
+    "name": "Cell 1",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Cell 1"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 7,
+    "spacing1": "cell_spacing",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 3,
+    "spacing2": "cell_spacing * sqrt(3)",
+    "name": "Cell 1 copies"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Cell 2 sketch",
+    "offset": 3
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -21.0,
+      -6.350853
+     ],
+     [
+      -25.0,
+      -4.041452
+     ],
+     [
+      -29.0,
+      -6.350853
+     ],
+     [
+      -29.0,
+      -10.969655
+     ],
+     [
+      -25.0,
+      -13.279056
+     ],
+     [
+      -21.0,
+      -10.969655
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": -3,
+    "name": "Cell 2",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Cell 2"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 6,
+    "spacing1": "cell_spacing",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "cell_spacing * sqrt(3)",
+    "name": "Cell 2 copies"
+   }
+  }
+ ]
+}

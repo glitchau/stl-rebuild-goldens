@@ -1,0 +1,8 @@
+{
+ "name": "rod-two-planes",
+ "what": "rod 8 across that goes up 42, along X 57 and along Y 35, with both bends 12 in radius",
+ "dims": {},
+ "features": {
+  "sweep": 2
+ }
+}

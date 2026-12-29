@@ -1,0 +1,22 @@
+{
+ "name": "moulded-case",
+ "what": "case 80 x 50 at its floor and 25 high, with walls drafted 2 degrees, corners rounded by 6, a 2 mm wall and four drafted screw posts with 2.5 pilot holes",
+ "dims": {
+  "case_height": 25,
+  "wall_thickness": 2,
+  "floor_radius": 1.5,
+  "post_diameter": 7.6,
+  "post_height": 18,
+  "pilot_diameter": 2.5,
+  "pilot_depth": 15,
+  "post_spacing_x": 62,
+  "post_spacing_y": 32
+ },
+ "features": {
+  "extrude": 2,
+  "shell": 1,
+  "fillet": 1,
+  "hole": 1,
+  "pattern": 1
+ }
+}

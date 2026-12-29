@@ -1,0 +1,12 @@
+{
+ "name": "spring",
+ "what": "spring of 2 wire, 20 across the wire's middle, six turns 6 apart",
+ "dims": {
+  "coil_diameter": 20,
+  "coil_pitch": 6,
+  "wire_diameter": 2
+ },
+ "features": {
+  "coil": 1
+ }
+}

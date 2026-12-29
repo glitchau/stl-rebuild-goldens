@@ -1,0 +1,188 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_diameter",
+    "expression": "13",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_height",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_length",
+    "expression": "25",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_depth",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "thread_length",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rim_chamfer",
+    "expression": "0.8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "head_diameter",
+    "height": "head_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Socket screw"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "shank_diameter",
+    "height": "shank_length",
+    "base": [
+     0,
+     0,
+     -25
+    ],
+    "axis": "Z",
+    "name": "Shank",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     8
+    ],
+    "diameter": 6,
+    "depth": "socket_depth",
+    "tip_angle": 120,
+    "name": "Socket drill"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Socket sketch",
+    "offset": 8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      3.0,
+      1.732051
+     ],
+     [
+      0.0,
+      3.464102
+     ],
+     [
+      -3.0,
+      1.732051
+     ],
+     [
+      -3.0,
+      -1.732051
+     ],
+     [
+      0.0,
+      -3.464102
+     ],
+     [
+      3.0,
+      -1.732051
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "-socket_depth",
+    "name": "Socket",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      6.5,
+      0,
+      8
+     ]
+    ],
+    "distance": "rim_chamfer",
+    "name": "Head rim"
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "face": [
+     4,
+     0,
+     -20
+    ],
+    "designation": "M8",
+    "modeled": true,
+    "length": "thread_length",
+    "from": [
+     0,
+     0,
+     -25
+    ],
+    "name": "Thread"
+   }
+  }
+ ]
+}

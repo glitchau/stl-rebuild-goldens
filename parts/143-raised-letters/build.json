@@ -1,0 +1,83 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "letter_height",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "corner": [
+     -25,
+     -10,
+     0
+    ],
+    "body_name": "Name plate"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Text",
+    "offset": 3
+   }
+  },
+  {
+   "command": "sketch.text",
+   "params": {
+    "text": "COS",
+    "at": [
+     -12,
+     -5
+    ],
+    "height": 10,
+    "font": "Arial",
+    "bold": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "letter_height",
+    "name": "Letters",
+    "operation": "join"
+   }
+  }
+ ]
+}

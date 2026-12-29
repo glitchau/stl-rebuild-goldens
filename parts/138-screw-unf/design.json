@@ -1,0 +1,14 @@
+{
+ "name": "screw-unf",
+ "what": "screw with a 16 round head 5 high and a 25 shank with a modelled 3/8-24 UNF thread",
+ "dims": {
+  "head_diameter": 16,
+  "head_height": 5,
+  "shank_diameter": 9.525,
+  "shank_length": 25
+ },
+ "features": {
+  "extrude": 2,
+  "thread": 1
+ }
+}

@@ -3320,6 +3320,571 @@
     "plane": 14
    },
    "solidcraft": "0.76.0"
+  },
+  {
+   "number": 135,
+   "name": "closed-float",
+   "folder": "parts/135-closed-float",
+   "what": "float 40 across and 50 long with ends rounded by 10, hollow with a 2 mm wall and closed all round",
+   "original_sha256": "74472df84628483481c1331a4ab2d4067df989169cf571fdc56a24738827bbfa",
+   "volume_mm3": 14016.655515948609,
+   "bbox": {
+    "max": [
+     20.000000000000007,
+     20.000000000000007,
+     50.0
+    ],
+    "min": [
+     -20.000000000000004,
+     -20.000000000000007,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 4,
+    "plane": 4
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 136,
+   "name": "pipe-stub",
+   "folder": "parts/136-pipe-stub",
+   "what": "bar 40 across and 80 long with a stub 24 across standing 40 above its axis, its foot rounded by 4",
+   "original_sha256": "e579ef1816587ae37044763a7451414aa0ec1b05cff0861a5d76fe138a28e522",
+   "volume_mm3": 110143.95841232777,
+   "bbox": {
+    "max": [
+     40.00000000000001,
+     20.000000000000007,
+     40.0
+    ],
+    "min": [
+     -40.00000000000001,
+     -20.0,
+     -20.000000000000004
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 1,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 137,
+   "name": "slope-boss",
+   "folder": "parts/137-slope-boss",
+   "what": "wedge 60 x 40 that rises from 10 to 25, with an upright boss 16 across and 35 high, its foot rounded by 3",
+   "original_sha256": "d1b4bf8636852cfd4dde8772350f2eae736409243ec5bf6da76bcd68d31c0ef4",
+   "volume_mm3": 45632.786511347455,
+   "bbox": {
+    "max": [
+     30.0,
+     20.0,
+     35.0
+    ],
+    "min": [
+     -30.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "other": 2,
+    "plane": 7
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 138,
+   "name": "screw-unf",
+   "folder": "parts/138-screw-unf",
+   "what": "screw with a 16 round head 5 high and a 25 shank with a modelled 3/8-24 UNF thread",
+   "original_sha256": "0506d9a57f2be2c327920b6f72cae0cc369fd9682d97feff0b76ceaaf098e1b4",
+   "volume_mm3": 2557.463638369864,
+   "bbox": {
+    "max": [
+     8.0,
+     8.0,
+     30.000000000000007
+    ],
+    "min": [
+     -8.0,
+     -8.000000000000002,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 2,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 139,
+   "name": "plug-g14",
+   "folder": "parts/139-plug-g14",
+   "what": "screw with a 20 round head 5 high and a 25 shank with a modelled G1/4 pipe thread",
+   "original_sha256": "a024e07fa141ccfb4053b25ee133714d31756a7b7d62890473d1ec345e63a357",
+   "volume_mm3": 4549.844603597492,
+   "bbox": {
+    "max": [
+     10.000000000000004,
+     10.000000000000002,
+     30.000000000000014
+    ],
+    "min": [
+     -10.0,
+     -10.000000000000002,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 2,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 140,
+   "name": "screw-two-start",
+   "folder": "parts/140-screw-two-start",
+   "what": "screw with a 16 round head 5 high and a 25 shank with a modelled M10 thread of 1.5 pitch with two starts",
+   "original_sha256": "b45f948882fc9188d7771e241539c82e3b3160bca7f9d8bd7bb1ea251ede9a20",
+   "volume_mm3": 2633.847928948152,
+   "bbox": {
+    "max": [
+     8.0,
+     8.0,
+     30.00000000000001
+    ],
+    "min": [
+     -8.0,
+     -8.000000000000002,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 5,
+    "other": 4,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 141,
+   "name": "ellipse-plate",
+   "folder": "parts/141-ellipse-plate",
+   "what": "elliptical plate 60 x 40 and 6 thick with a 10 hole in its middle",
+   "original_sha256": "f375f4f8234ddeb164b3d24549464fb43157c66f7f53a3db334a8ced5d791da1",
+   "volume_mm3": 10838.494654884787,
+   "bbox": {
+    "max": [
+     30.0,
+     20.0,
+     6.000000000000001
+    ],
+    "min": [
+     -30.0,
+     -20.0,
+     -8.962233859041549e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "other": 1,
+    "plane": 2
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 142,
+   "name": "spline-plate",
+   "folder": "parts/142-spline-plate",
+   "what": "plate 60 wide and 6 thick with three straight sides and one curved by a spline through five points, and two 5 mm holes 40 apart",
+   "original_sha256": "a0d104d4caecac70b46cffc5d860e277355db7848ade43515f23813ea87a856e",
+   "volume_mm3": 14164.380550980764,
+   "bbox": {
+    "max": [
+     30.0,
+     24.0,
+     6.0
+    ],
+    "min": [
+     -30.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "other": 1,
+    "plane": 5
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 143,
+   "name": "raised-letters",
+   "folder": "parts/143-raised-letters",
+   "what": "plate 50 x 20 x 3 with the letters COS raised 1 on it, 10 high in Arial bold",
+   "original_sha256": "1b3ec4ed0ba408f32f535b7ed4298ce23a769519ceb21b63ad40b2ada52e5cd3",
+   "volume_mm3": 3138.2217775256895,
+   "bbox": {
+    "max": [
+     25.0,
+     10.0,
+     4.0
+    ],
+    "min": [
+     -25.0,
+     -10.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "other": 62,
+    "plane": 14
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 144,
+   "name": "moulded-case",
+   "folder": "parts/144-moulded-case",
+   "what": "case 80 x 50 at its floor and 25 high, with walls drafted 2 degrees, corners rounded by 6, a 2 mm wall and four drafted screw posts with 2.5 pilot holes",
+   "original_sha256": "04335f536d815f1d7d256cc2b2cb7a7d9bd9d93a3ebe213f5d7117818357aeaa",
+   "volume_mm3": 21804.12512910968,
+   "bbox": {
+    "max": [
+     40.87301923729368,
+     25.87301923729386,
+     25.00000000000046
+    ],
+    "min": [
+     -40.87301923729388,
+     -25.87301923729386,
+     -8.881784197001252e-16
+    ]
+   },
+   "faces": {
+    "cone": 12,
+    "cylinder": 8,
+    "other": 4,
+    "plane": 19
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 145,
+   "name": "stepped-bin",
+   "folder": "parts/145-stepped-bin",
+   "what": "bin 41.5 square and 30 high with 1.2 walls, on a foot that widens at 45 degrees, goes straight and widens at 45 degrees again",
+   "original_sha256": "b4d7a4154c4ae821cfda8604a2a1647d0287876244df10fdb0b1eba862d164b7",
+   "volume_mm3": 13489.107481596593,
+   "bbox": {
+    "max": [
+     20.75,
+     20.75,
+     30.0
+    ],
+    "min": [
+     -20.75,
+     -20.75,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 8,
+    "cylinder": 12,
+    "plane": 23
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 146,
+   "name": "honeycomb-panel",
+   "folder": "parts/146-honeycomb-panel",
+   "what": "panel 90 x 60 x 3 with corners rounded by 5 and 33 hexagons 8 across the flats, 10 apart in staggered rows",
+   "original_sha256": "1e1afcf0fd04a61b58b22cd825cb213469634132818af58beaa2b136c961ed60",
+   "volume_mm3": 10648.482673019242,
+   "bbox": {
+    "max": [
+     45.0,
+     30.0,
+     3.0
+    ],
+    "min": [
+     -45.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 204
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 147,
+   "name": "windows-gap",
+   "folder": "parts/147-windows-gap",
+   "what": "plate 90 x 60 x 4 with 6 mm square windows in 8 columns and 5 rows, 10 apart, without the 6 at one corner",
+   "original_sha256": "f093eceff3a409bd2cf1b8d6db7b0f1078b5ed363570b4e019cde4949c68fde2",
+   "volume_mm3": 16703.999999999993,
+   "bbox": {
+    "max": [
+     45.0,
+     30.0,
+     4.0
+    ],
+    "min": [
+     -45.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 142
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 148,
+   "name": "slots-brick",
+   "folder": "parts/148-slots-brick",
+   "what": "plate 100 x 50 x 3 with slots 10 x 3 in five staggered rows of 6 and 5, 15 apart, the rows 8 apart",
+   "original_sha256": "e81e7e5dc7fd94539ad7b27a51eda12174f186957a98b6060f173db5c7fec242",
+   "volume_mm3": 12479.999999999998,
+   "bbox": {
+    "max": [
+     50.0,
+     25.0,
+     3.0
+    ],
+    "min": [
+     -50.0,
+     -25.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "plane": 118
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 149,
+   "name": "socket-screw",
+   "folder": "parts/149-socket-screw",
+   "what": "M8 socket head cap screw 25 long: a 13 head 8 high, a hexagon socket 6 across the flats and 4 deep with a drill's point, a 20 thread",
+   "original_sha256": "96fdac98a142b31216277c6e3c141ec7e24bab9d15d6c58e1ec5fb2c6b271728",
+   "volume_mm3": 1986.8141474777526,
+   "bbox": {
+    "max": [
+     6.500000000000001,
+     6.500000000000002,
+     8.000000000000007
+    ],
+    "min": [
+     -6.500000000000003,
+     -6.500000000000003,
+     -25.000000000000007
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 3,
+    "other": 2,
+    "plane": 16
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 150,
+   "name": "rod-two-planes",
+   "folder": "parts/150-rod-two-planes",
+   "what": "rod 8 across that goes up 42, along X 57 and along Y 35, with both bends 12 in radius",
+   "original_sha256": "ac894948653bd674e13ad0e26feed719b91f2cf404be86b5c543cf18b969f7c7",
+   "volume_mm3": 6217.795536348707,
+   "bbox": {
+    "max": [
+     61.0,
+     35.0,
+     46.00000000000001
+    ],
+    "min": [
+     -4.0,
+     -4.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 2,
+    "plane": 2
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 151,
+   "name": "closed-groove",
+   "folder": "parts/151-closed-groove",
+   "what": "plate 80 x 60 x 6 with a half-round groove 4 wide round it, 10 inside its edges, its corners 6 in radius",
+   "original_sha256": "18c1138ae6fd7cdbf2d7e55cb3fbf499e92f5309a10f60efd6e689ae114fbe4e",
+   "volume_mm3": 27608.08532768256,
+   "bbox": {
+    "max": [
+     40.0,
+     30.0,
+     6.0
+    ],
+    "min": [
+     -40.0,
+     -30.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "other": 4,
+    "plane": 7
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 152,
+   "name": "spring",
+   "folder": "parts/152-spring",
+   "what": "spring of 2 wire, 20 across the wire's middle, six turns 6 apart",
+   "original_sha256": "9879dcee820b7afdc35abcd4ffdc3bf3dd7489c4af95cd237a1cb90893d8a905",
+   "volume_mm3": 1184.3525281307232,
+   "bbox": {
+    "max": [
+     11.000000000000002,
+     11.000000000000002,
+     37.0
+    ],
+    "min": [
+     -11.000000000000002,
+     -11.000000000000004,
+     -1.0
+    ]
+   },
+   "faces": {
+    "other": 1,
+    "plane": 2
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 153,
+   "name": "boss-track",
+   "folder": "parts/153-boss-track",
+   "what": "block 60 x 40 x 10 with a boss 20 across and 30 high, a track 3 wide and 2 deep once round the boss at 14 pitch, and two 5 mm holes",
+   "original_sha256": "33a9291e4c2d36c2364e1dbf66c6feee3a49a14c37b86bd729d5fdbc98fc9f59",
+   "volume_mm3": 32692.78687248297,
+   "bbox": {
+    "max": [
+     30.0,
+     20.0,
+     40.0
+    ],
+    "min": [
+     -30.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "other": 4,
+    "plane": 9
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 154,
+   "name": "helical-gear",
+   "folder": "parts/154-helical-gear",
+   "what": "helical gear of 18 straight-sided teeth 3.5 deep, 36 across and 10 thick, turned 20 degrees over its thickness, with an 8 bore",
+   "original_sha256": "67becdb63c0cf25b9c08f23477d38a4e9799b2d517923a50589560f52aa34fd4",
+   "volume_mm3": 7696.909641774754,
+   "bbox": {
+    "max": [
+     18.000000489232505,
+     18.000000345998405,
+     10.0
+    ],
+    "min": [
+     -18.000000489232505,
+     -18.000000345998405,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 1,
+    "other": 72,
+    "plane": 2
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 155,
+   "name": "offset-loft",
+   "folder": "parts/155-offset-loft",
+   "what": "loft from a 40 round to a 20 round 40 higher and 10 to the side",
+   "original_sha256": "1d6b76213ea565eb287453e472a1c1bc9dbd7f83deaac685e54d0f4a8b69ac8e",
+   "volume_mm3": 29321.531433504737,
+   "bbox": {
+    "max": [
+     20.0,
+     20.000000000000004,
+     40.00000000000001
+    ],
+    "min": [
+     -20.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "other": 1,
+    "plane": 2
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 156,
+   "name": "square-vase",
+   "folder": "parts/156-square-vase",
+   "what": "square vase: 40 at its foot, 60 at 40 high and 30 at its top at 80, with a 2 mm wall and open at the top",
+   "original_sha256": "2f6deb004b9048d6e082114901142ecdd8a320342d73f98e81c7559e8344814b",
+   "volume_mm3": 36136.59909982725,
+   "bbox": {
+    "max": [
+     30.05756302683006,
+     30.05756302683006,
+     80.00000000000001
+    ],
+    "min": [
+     -30.05756302683006,
+     -30.05756302683006,
+     0.0
+    ]
+   },
+   "faces": {
+    "other": 8,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
   }
  ]
 }

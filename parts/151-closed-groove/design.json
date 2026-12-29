@@ -1,0 +1,13 @@
+{
+ "name": "closed-groove",
+ "what": "plate 80 x 60 x 6 with a half-round groove 4 wide round it, 10 inside its edges, its corners 6 in radius",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 60,
+  "plate_thickness": 6
+ },
+ "features": {
+  "extrude": 1,
+  "sweep": 1
+ }
+}

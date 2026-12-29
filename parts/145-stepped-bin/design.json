@@ -1,0 +1,14 @@
+{
+ "name": "stepped-bin",
+ "what": "bin 41.5 square and 30 high with 1.2 walls, on a foot that widens at 45 degrees, goes straight and widens at 45 degrees again",
+ "dims": {
+  "foot_step_1": 0.8,
+  "foot_step_2": 1.8,
+  "foot_step_3": 2.15,
+  "bin_height": 25.25
+ },
+ "features": {
+  "extrude": 4,
+  "cut": 1
+ }
+}

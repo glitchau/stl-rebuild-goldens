@@ -1,0 +1,14 @@
+{
+ "name": "spline-plate",
+ "what": "plate 60 wide and 6 thick with three straight sides and one curved by a spline through five points, and two 5 mm holes 40 apart",
+ "dims": {
+  "plate_thickness": 6,
+  "hole_diameter": 5,
+  "hole_spacing": 40
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 1,
+  "pattern": 1
+ }
+}
