@@ -1,0 +1,154 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cap_diameter",
+    "expression": "34",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cap_height",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "27",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_depth",
+    "expression": "15.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "edge_radius",
+    "expression": "1.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rib_width",
+    "expression": "1.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rib_height",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rib_count",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "cap_diameter",
+    "height": "cap_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Bottle cap"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      17,
+      0,
+      18
+     ]
+    ],
+    "radius": "edge_radius",
+    "tangent_chain": true,
+    "name": "Top edge"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 2,
+    "width": "rib_width",
+    "height": "rib_height",
+    "corner": [
+     16.2,
+     -0.8,
+     0
+    ],
+    "name": "Grip rib",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Grip rib"
+    ],
+    "axis": "Z",
+    "count": 24,
+    "name": "Grip"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "diameter": "bore_diameter",
+    "depth": "bore_depth",
+    "direction": [
+     0,
+     0,
+     1
+    ],
+    "name": "Bore"
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "face": [
+     13.5,
+     0,
+     7
+    ],
+    "designation": "M30x3",
+    "modeled": true,
+    "name": "Thread"
+   }
+  }
+ ]
+}

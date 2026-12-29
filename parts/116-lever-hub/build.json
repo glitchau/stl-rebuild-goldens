@@ -1,0 +1,217 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "28",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "key_width",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_length",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_thickness",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_diameter",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_height",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "end_hole_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_chamfer",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hub_diameter",
+    "height": "hub_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Lever"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Arm",
+    "offset": 6
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      8.99367
+     ],
+     [
+      80.0,
+      7.0
+     ],
+     [
+      80.0,
+      -7.0
+     ],
+     [
+      0.0,
+      -8.99367
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "arm_thickness",
+    "name": "Arm",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "boss_diameter",
+    "height": "boss_height",
+    "base": [
+     80,
+     0,
+     3
+    ],
+    "axis": "Z",
+    "name": "End boss",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     20
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all",
+    "name": "Bore"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "key_width",
+    "width": 8,
+    "height": 30,
+    "corner": [
+     -2,
+     0,
+     -5
+    ],
+    "name": "Keyway",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     80,
+     0,
+     17
+    ],
+    "diameter": "end_hole_diameter",
+    "extent": "through_all",
+    "name": "End hole"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      0,
+      -14,
+      0
+     ],
+     [
+      0,
+      -14,
+      20
+     ]
+    ],
+    "distance": "hub_chamfer",
+    "name": "Hub edges"
+   }
+  }
+ ]
+}

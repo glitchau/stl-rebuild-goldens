@@ -1,0 +1,25 @@
+{
+ "name": "Manifold",
+ "volume_mm3": 86313.8712743372,
+ "area_mm2": 17989.12915093396,
+ "bbox": {
+  "max": [
+   40.0,
+   20.0,
+   30.0
+  ],
+  "min": [
+   -40.0,
+   -20.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 1,
+  "cylinder": 11,
+  "plane": 9
+ },
+ "faces": 21,
+ "edges": 47,
+ "closed": true
+}

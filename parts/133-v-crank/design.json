@@ -1,0 +1,17 @@
+{
+ "name": "v-crank",
+ "what": "crank 80 between centres: a 28 hub and a 16 pin boss 6 higher, joined by a tapered arm 8 thick",
+ "dims": {
+  "hub_diameter": 28,
+  "hub_height": 20,
+  "arm_thickness": 8,
+  "arm_length": 80,
+  "boss_diameter": 16,
+  "bore_diameter": 12,
+  "pin_hole_diameter": 6
+ },
+ "features": {
+  "extrude": 3,
+  "hole": 2
+ }
+}

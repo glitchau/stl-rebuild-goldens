@@ -1,0 +1,22 @@
+{
+ "name": "lever-hub",
+ "what": "lever 80 between centres: a 28 hub with a 12 bore and a keyway, a tapered arm 8 thick, and a 14 end boss",
+ "dims": {
+  "hub_diameter": 28,
+  "hub_height": 20,
+  "bore_diameter": 12,
+  "key_width": 4,
+  "arm_length": 80,
+  "arm_thickness": 8,
+  "boss_diameter": 14,
+  "boss_height": 14,
+  "end_hole_diameter": 6,
+  "hub_chamfer": 1
+ },
+ "features": {
+  "extrude": 3,
+  "cut": 1,
+  "hole": 2,
+  "chamfer": 1
+ }
+}

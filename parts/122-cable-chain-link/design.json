@@ -1,0 +1,19 @@
+{
+ "name": "cable-chain-link",
+ "what": "chain link 24 wide and 16 high between two round ends 24 apart, open through its length, with pins at one end and holes at the other",
+ "dims": {
+  "link_width": 24,
+  "link_height": 16,
+  "pitch": 24,
+  "channel_width": 18,
+  "channel_height": 11,
+  "pin_diameter": 6,
+  "pin_length": 2.5,
+  "pin_hole_diameter": 6.4
+ },
+ "features": {
+  "extrude": 5,
+  "cut": 3,
+  "hole": 1
+ }
+}

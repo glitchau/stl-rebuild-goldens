@@ -1,0 +1,313 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tip_diameter",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wheel_thickness",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tooth_count",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_height",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "square_size",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "recess_depth",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "weight_hole_diameter",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "weight_hole_count",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Teeth"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      25.0,
+      0.0
+     ],
+     [
+      20.97122,
+      1.099055
+     ],
+     [
+      21.650635,
+      12.5
+     ],
+     [
+      17.612082,
+      11.43742
+     ],
+     [
+      12.5,
+      21.650635
+     ],
+     [
+      9.5338,
+      18.711137
+     ],
+     [
+      0.0,
+      25.0
+     ],
+     [
+      -1.099055,
+      20.97122
+     ],
+     [
+      -12.5,
+      21.650635
+     ],
+     [
+      -11.43742,
+      17.612082
+     ],
+     [
+      -21.650635,
+      12.5
+     ],
+     [
+      -18.711137,
+      9.5338
+     ],
+     [
+      -25.0,
+      0.0
+     ],
+     [
+      -20.97122,
+      -1.099055
+     ],
+     [
+      -21.650635,
+      -12.5
+     ],
+     [
+      -17.612082,
+      -11.43742
+     ],
+     [
+      -12.5,
+      -21.650635
+     ],
+     [
+      -9.5338,
+      -18.711137
+     ],
+     [
+      0.0,
+      -25.0
+     ],
+     [
+      1.099055,
+      -20.97122
+     ],
+     [
+      12.5,
+      -21.650635
+     ],
+     [
+      11.43742,
+      -17.612082
+     ],
+     [
+      21.650635,
+      -12.5
+     ],
+     [
+      18.711137,
+      -9.5338
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "wheel_thickness",
+    "body_name": "Ratchet wheel"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hub_diameter",
+    "height": "hub_height",
+    "base": [
+     0,
+     0,
+     8
+    ],
+    "axis": "Z",
+    "name": "Hub",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "square_size",
+    "width": "square_size",
+    "height": 40,
+    "corner": [
+     -4,
+     -4,
+     -5
+    ],
+    "name": "Square hole",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Recess sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      8.0,
+      0.0
+     ],
+     [
+      17.5,
+      0.0
+     ],
+     [
+      17.5,
+      2.0
+     ],
+     [
+      8.0,
+      2.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Z",
+    "name": "Recess",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "weight_hole_diameter",
+    "height": 30,
+    "base": [
+     13.2,
+     0,
+     -5
+    ],
+    "axis": "Z",
+    "name": "Weight hole",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Weight hole"
+    ],
+    "axis": "Z",
+    "count": 3,
+    "name": "Weight holes"
+   }
+  }
+ ]
+}

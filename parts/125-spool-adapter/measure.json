@@ -1,0 +1,25 @@
+{
+ "name": "Spool adapter",
+ "volume_mm3": 27417.579081065203,
+ "area_mm2": 17092.953821877036,
+ "bbox": {
+  "max": [
+   35.0,
+   29.000000000000185,
+   35.0
+  ],
+  "min": [
+   -35.0,
+   0.0,
+   -35.0
+  ]
+ },
+ "face_types": {
+  "cone": 2,
+  "cylinder": 12,
+  "plane": 13
+ },
+ "faces": 27,
+ "edges": 66,
+ "closed": true
+}

@@ -1,0 +1,21 @@
+{
+ "name": "ball-socket",
+ "what": "socket 28 across and 24 high with room for a 20 ball, four 2 mm slits, a screw hole and a chamfered foot",
+ "dims": {
+  "socket_diameter": 28,
+  "socket_height": 24,
+  "ball_diameter": 20,
+  "slit_width": 2,
+  "slit_depth": 12,
+  "screw_hole_diameter": 6.6,
+  "foot_chamfer": 2
+ },
+ "features": {
+  "extrude": 1,
+  "revolve": 1,
+  "cut": 1,
+  "pattern": 1,
+  "hole": 1,
+  "chamfer": 1
+ }
+}

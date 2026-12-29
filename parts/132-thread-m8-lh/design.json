@@ -1,0 +1,14 @@
+{
+ "name": "thread-m8-lh",
+ "what": "screw with a 14 round head 5 high and a 25 shank with a modelled left-hand M8 thread",
+ "dims": {
+  "head_diameter": 14,
+  "head_height": 5,
+  "shank_diameter": 8,
+  "shank_length": 25
+ },
+ "features": {
+  "extrude": 2,
+  "thread": 1
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "bottle-cap",
+ "what": "cap 34 across and 18 high with 24 grip ribs, a rounded top edge and a modelled M30x3 inside thread",
+ "dims": {
+  "cap_diameter": 34,
+  "cap_height": 18,
+  "bore_diameter": 27,
+  "bore_depth": 15.5,
+  "edge_radius": 1.5,
+  "rib_width": 1.6,
+  "rib_height": 14,
+  "rib_count": 24
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1,
+  "pattern": 1,
+  "hole": 1,
+  "thread": 1
+ }
+}

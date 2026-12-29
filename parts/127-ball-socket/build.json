@@ -1,0 +1,145 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_diameter",
+    "expression": "28",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "socket_height",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ball_diameter",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slit_width",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slit_depth",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "screw_hole_diameter",
+    "expression": "6.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_chamfer",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "socket_diameter",
+    "height": "socket_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Ball socket"
+   }
+  },
+  {
+   "command": "solid.sphere",
+   "params": {
+    "center": [
+     0,
+     0,
+     17
+    ],
+    "diameter": "ball_diameter",
+    "name": "Ball room",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 40,
+    "width": "slit_width",
+    "height": "slit_depth",
+    "corner": [
+     0,
+     -1,
+     12
+    ],
+    "name": "Slit",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Slit"
+    ],
+    "axis": "Z",
+    "count": 4,
+    "name": "Slits"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     0
+    ],
+    "diameter": "screw_hole_diameter",
+    "depth": 10,
+    "direction": [
+     0,
+     0,
+     1
+    ],
+    "name": "Hole"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      14,
+      0,
+      0
+     ]
+    ],
+    "distance": "foot_chamfer",
+    "name": "Foot"
+   }
+  }
+ ]
+}

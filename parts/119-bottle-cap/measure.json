@@ -1,0 +1,25 @@
+{
+ "name": "Bottle cap",
+ "volume_mm3": 7340.756022371206,
+ "area_mm2": 6677.929515411058,
+ "bbox": {
+  "max": [
+   18.2,
+   18.2,
+   18.0
+  ],
+  "min": [
+   -18.2,
+   -18.2,
+   -2.220446049250313e-15
+  ]
+ },
+ "face_types": {
+  "cylinder": 3,
+  "other": 3,
+  "plane": 100
+ },
+ "faces": 106,
+ "edges": 308,
+ "closed": true
+}

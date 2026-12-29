@@ -1,0 +1,21 @@
+{
+ "name": "fan-duct",
+ "what": "52 square flange 3 thick with a 2 mm walled duct that goes from 36 x 36 to 40 x 10 in 30 mm, 8 off the middle",
+ "dims": {
+  "flange_size": 52,
+  "flange_thickness": 3,
+  "corner_radius": 4,
+  "duct_height": 30,
+  "inlet_size": 32,
+  "screw_hole_diameter": 3.4,
+  "screw_spacing": 42
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1,
+  "loft": 2,
+  "cut": 1,
+  "hole": 1,
+  "pattern": 1
+ }
+}

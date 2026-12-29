@@ -1,0 +1,23 @@
+{
+ "name": "spool-adapter",
+ "what": "turned adapter: a 70 flange 4 thick, a slit barrel 50 across and 25 high, a 10 bore in a 30 boss, and six 6 mm holes",
+ "dims": {
+  "flange_diameter": 70,
+  "flange_thickness": 4,
+  "barrel_diameter": 50,
+  "barrel_height": 25,
+  "boss_diameter": 30,
+  "bore_diameter": 10,
+  "flange_hole_diameter": 6,
+  "flange_hole_count": 6,
+  "slit_width": 3,
+  "tip_chamfer": 1
+ },
+ "features": {
+  "revolve": 1,
+  "hole": 1,
+  "pattern": 2,
+  "cut": 1,
+  "chamfer": 1
+ }
+}

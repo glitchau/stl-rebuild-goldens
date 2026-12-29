@@ -1,0 +1,17 @@
+{
+ "name": "slots-row",
+ "what": "plate 80 x 40 x 3 with eight round-ended slots 3 wide, 8 apart",
+ "dims": {
+  "plate_length": 80,
+  "plate_width": 40,
+  "plate_thickness": 3,
+  "slot_width": 3,
+  "slot_count": 8,
+  "slot_spacing": 8
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 1,
+  "pattern": 1
+ }
+}

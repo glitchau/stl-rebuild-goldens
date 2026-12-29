@@ -1,0 +1,241 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_length",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_height",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gallery_diameter",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gallery_depth",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "counterbore_diameter",
+    "expression": "11",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "counterbore_depth",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_count",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "port_spacing",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cross_diameter",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bolt_hole_diameter",
+    "expression": "6.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bolt_spacing",
+    "expression": "66",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "block_length",
+    "width": "block_width",
+    "height": "block_height",
+    "corner": [
+     -40,
+     -20,
+     0
+    ],
+    "body_name": "Manifold"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -40,
+     0,
+     12
+    ],
+    "diameter": "gallery_diameter",
+    "depth": "gallery_depth",
+    "direction": [
+     1,
+     0,
+     0
+    ],
+    "tip_angle": 118,
+    "name": "Gallery"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -25,
+     0,
+     30
+    ],
+    "diameter": "port_diameter",
+    "depth": 18,
+    "direction": [
+     0,
+     0,
+     -1
+    ],
+    "type": "counterbore",
+    "cb_diameter": "counterbore_diameter",
+    "cb_depth": "counterbore_depth",
+    "name": "Port"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Port"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 3,
+    "spacing1": "port_spacing",
+    "name": "Ports"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -15,
+     -20,
+     12
+    ],
+    "diameter": "cross_diameter",
+    "depth": 20,
+    "direction": [
+     0,
+     1,
+     0
+    ],
+    "name": "Cross"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Cross"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": 20,
+    "name": "Crosses"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -33,
+     14,
+     30
+    ],
+    "diameter": "bolt_hole_diameter",
+    "extent": "through_all",
+    "name": "Bolt"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Bolt"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "bolt_spacing",
+    "name": "Bolts"
+   }
+  }
+ ]
+}

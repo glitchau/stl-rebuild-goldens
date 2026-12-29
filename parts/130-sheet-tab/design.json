@@ -1,0 +1,15 @@
+{
+ "name": "sheet-tab",
+ "what": "plate 37 x 40 x 1.5 with a tab 12 wide bent up at its edge, 25 high, 3 outside radius",
+ "dims": {
+  "plate_length": 37,
+  "plate_width": 40,
+  "sheet_thickness": 1.5,
+  "tab_width": 12,
+  "tab_height": 25,
+  "bend_radius": 3
+ },
+ "features": {
+  "extrude": 2
+ }
+}

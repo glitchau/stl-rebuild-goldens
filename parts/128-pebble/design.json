@@ -1,0 +1,15 @@
+{
+ "name": "pebble",
+ "what": "block 70 x 40 x 20 with its corners rounded by 15 and both rims by 8",
+ "dims": {
+  "pebble_length": 70,
+  "pebble_width": 40,
+  "pebble_height": 20,
+  "corner_radius": 15,
+  "rim_radius": 8
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 2
+ }
+}

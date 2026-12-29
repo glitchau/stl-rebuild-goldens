@@ -1,0 +1,24 @@
+{
+ "name": "manifold",
+ "what": "block 80 x 40 x 30 with a 10 gallery 70 deep, three counterbored ports into it, two cross holes and two bolt holes",
+ "dims": {
+  "block_length": 80,
+  "block_width": 40,
+  "block_height": 30,
+  "gallery_diameter": 10,
+  "gallery_depth": 70,
+  "port_diameter": 6,
+  "counterbore_diameter": 11,
+  "counterbore_depth": 2,
+  "port_count": 3,
+  "port_spacing": 20,
+  "cross_diameter": 5,
+  "bolt_hole_diameter": 6.5,
+  "bolt_spacing": 66
+ },
+ "features": {
+  "extrude": 1,
+  "hole": 4,
+  "pattern": 3
+ }
+}

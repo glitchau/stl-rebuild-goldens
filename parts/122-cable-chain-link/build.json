@@ -1,0 +1,222 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "link_width",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "link_height",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pitch",
+    "expression": "24",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "channel_width",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "channel_height",
+    "expression": "11",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pin_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pin_length",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pin_hole_diameter",
+    "expression": "6.4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "pitch",
+    "width": "link_width",
+    "height": "link_height",
+    "corner": [
+     0,
+     0,
+     0
+    ],
+    "body_name": "Chain link"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "link_height",
+    "height": "link_width",
+    "base": [
+     0,
+     0,
+     8
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Round end 1",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "link_height",
+    "height": "link_width",
+    "base": [
+     24,
+     0,
+     8
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Round end 2",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 60,
+    "width": "channel_width",
+    "height": "channel_height",
+    "corner": [
+     -20,
+     3,
+     2.5
+    ],
+    "name": "Channel",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 18,
+    "width": "channel_width",
+    "height": 30,
+    "corner": [
+     -14,
+     3,
+     -5
+    ],
+    "name": "Hinge room 1",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 14,
+    "width": "channel_width",
+    "height": 30,
+    "corner": [
+     20,
+     3,
+     -5
+    ],
+    "name": "Hinge room 2",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "pin_diameter",
+    "height": "pin_length",
+    "base": [
+     0,
+     -2.5,
+     8
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Pin 1",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "pin_diameter",
+    "height": "pin_length",
+    "base": [
+     0,
+     24,
+     8
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Pin 2",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "pin_hole_diameter",
+    "height": 40,
+    "base": [
+     24,
+     -5,
+     8
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Pin hole",
+    "operation": "cut"
+   }
+  }
+ ]
+}

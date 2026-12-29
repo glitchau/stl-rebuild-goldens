@@ -1,0 +1,21 @@
+{
+ "name": "caster-fork",
+ "what": "fork: a 44 square plate 4 thick with rounded corners and four bolt holes, and two legs 4 thick, 20 apart, with an 8 axle hole",
+ "dims": {
+  "plate_size": 44,
+  "plate_thickness": 4,
+  "corner_radius": 5,
+  "leg_thickness": 4,
+  "leg_radius": 9,
+  "axle_hole_diameter": 8,
+  "axle_height": 38,
+  "bolt_hole_diameter": 4.5,
+  "bolt_spacing": 33
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1,
+  "pattern": 2,
+  "hole": 2
+ }
+}
