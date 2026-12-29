@@ -1,0 +1,150 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "100",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_length",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_spacing",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "row_spacing",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "corner": [
+     -50,
+     -25,
+     0
+    ],
+    "body_name": "Slotted plate"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "slot_length",
+    "width": "slot_width",
+    "height": 10,
+    "corner": [
+     -42.5,
+     -17.5,
+     -3
+    ],
+    "name": "Slot 1",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Slot 1"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 6,
+    "spacing1": "slot_spacing",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 3,
+    "spacing2": "2 * row_spacing",
+    "name": "Slot 1 copies"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "slot_length",
+    "width": "slot_width",
+    "height": 10,
+    "corner": [
+     -35,
+     -9.5,
+     -3
+    ],
+    "name": "Slot 2",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Slot 2"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 5,
+    "spacing1": "slot_spacing",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 2,
+    "spacing2": "2 * row_spacing",
+    "name": "Slot 2 copies"
+   }
+  }
+ ]
+}

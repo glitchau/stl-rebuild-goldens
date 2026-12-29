@@ -1,0 +1,17 @@
+{
+ "name": "honeycomb-panel",
+ "what": "panel 90 x 60 x 3 with corners rounded by 5 and 33 hexagons 8 across the flats, 10 apart in staggered rows",
+ "dims": {
+  "panel_length": 90,
+  "panel_width": 60,
+  "panel_thickness": 3,
+  "corner_radius": 5,
+  "cell_spacing": 10
+ },
+ "features": {
+  "extrude": 1,
+  "fillet": 1,
+  "cut": 2,
+  "pattern": 2
+ }
+}

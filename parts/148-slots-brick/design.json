@@ -1,0 +1,18 @@
+{
+ "name": "slots-brick",
+ "what": "plate 100 x 50 x 3 with slots 10 x 3 in five staggered rows of 6 and 5, 15 apart, the rows 8 apart",
+ "dims": {
+  "plate_length": 100,
+  "plate_width": 50,
+  "plate_thickness": 3,
+  "slot_length": 10,
+  "slot_width": 3,
+  "slot_spacing": 15,
+  "row_spacing": 8
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 2,
+  "pattern": 2
+ }
+}

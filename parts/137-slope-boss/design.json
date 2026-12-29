@@ -1,0 +1,14 @@
+{
+ "name": "slope-boss",
+ "what": "wedge 60 x 40 that rises from 10 to 25, with an upright boss 16 across and 35 high, its foot rounded by 3",
+ "dims": {
+  "wedge_width": 40,
+  "boss_diameter": 16,
+  "boss_height": 35,
+  "foot_radius": 3
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1
+ }
+}

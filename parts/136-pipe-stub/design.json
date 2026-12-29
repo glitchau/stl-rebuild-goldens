@@ -1,0 +1,15 @@
+{
+ "name": "pipe-stub",
+ "what": "bar 40 across and 80 long with a stub 24 across standing 40 above its axis, its foot rounded by 4",
+ "dims": {
+  "bar_diameter": 40,
+  "bar_length": 80,
+  "stub_diameter": 24,
+  "stub_height": 40,
+  "foot_radius": 4
+ },
+ "features": {
+  "extrude": 2,
+  "fillet": 1
+ }
+}

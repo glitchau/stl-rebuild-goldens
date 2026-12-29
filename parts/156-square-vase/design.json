@@ -1,0 +1,11 @@
+{
+ "name": "square-vase",
+ "what": "square vase: 40 at its foot, 60 at 40 high and 30 at its top at 80, with a 2 mm wall and open at the top",
+ "dims": {
+  "wall_thickness": 2
+ },
+ "features": {
+  "loft": 1,
+  "shell": 1
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "name": "helical-gear",
+ "what": "helical gear of 18 straight-sided teeth 3.5 deep, 36 across and 10 thick, turned 20 degrees over its thickness, with an 8 bore",
+ "dims": {
+  "bore_diameter": 8
+ },
+ "features": {
+  "sweep": 1,
+  "hole": 1
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_length",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "block_height",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_diameter",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_height",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_diameter",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "track_pitch",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "block_length",
+    "width": "block_width",
+    "height": "block_height",
+    "corner": [
+     -30,
+     -20,
+     0
+    ],
+    "body_name": "Track boss"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "boss_diameter",
+    "height": "boss_height",
+    "base": [
+     0,
+     0,
+     10
+    ],
+    "axis": "Z",
+    "name": "Boss",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     22,
+     12,
+     10
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Hole 1"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -22,
+     -12,
+     10
+    ],
+    "diameter": "hole_diameter",
+    "extent": "through_all",
+    "name": "Hole 2"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Track section"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      8.0,
+      16.5
+     ],
+     [
+      11.0,
+      16.5
+     ],
+     [
+      11.0,
+      19.5
+     ],
+     [
+      8.0,
+      19.5
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.coil",
+   "params": {
+    "axis": "Z",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "sketch": "Track section",
+    "pitch": "track_pitch",
+    "revolutions": 1,
+    "name": "Track",
+    "operation": "cut"
+   }
+  }
+ ]
+}

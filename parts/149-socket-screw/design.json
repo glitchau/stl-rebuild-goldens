@@ -1,0 +1,20 @@
+{
+ "name": "socket-screw",
+ "what": "M8 socket head cap screw 25 long: a 13 head 8 high, a hexagon socket 6 across the flats and 4 deep with a drill's point, a 20 thread",
+ "dims": {
+  "head_diameter": 13,
+  "head_height": 8,
+  "shank_diameter": 8,
+  "shank_length": 25,
+  "socket_depth": 4,
+  "thread_length": 20,
+  "rim_chamfer": 0.8
+ },
+ "features": {
+  "extrude": 2,
+  "hole": 1,
+  "cut": 1,
+  "chamfer": 1,
+  "thread": 1
+ }
+}

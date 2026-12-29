@@ -1,0 +1,104 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_length",
+    "expression": "90",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_width",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_thickness",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_size",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_spacing",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "plate_length",
+    "width": "plate_width",
+    "height": "plate_thickness",
+    "corner": [
+     -45,
+     -30,
+     0
+    ],
+    "body_name": "Window plate"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "window_size",
+    "width": "window_size",
+    "height": 10,
+    "corner": [
+     -38,
+     -23,
+     -3
+    ],
+    "name": "Window",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Window"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 8,
+    "spacing1": "window_spacing",
+    "dir2": [
+     0,
+     1,
+     0
+    ],
+    "count2": 5,
+    "spacing2": "window_spacing",
+    "skip": [
+     29,
+     30,
+     34,
+     35,
+     39,
+     40
+    ],
+    "name": "Windows"
+   }
+  }
+ ]
+}

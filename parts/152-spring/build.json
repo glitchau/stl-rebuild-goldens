@@ -1,0 +1,46 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "coil_diameter",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "coil_pitch",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wire_diameter",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.coil",
+   "params": {
+    "axis": "Z",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "diameter": "coil_diameter",
+    "pitch": "coil_pitch",
+    "revolutions": 6,
+    "section_size": "wire_diameter",
+    "operation": "new",
+    "name": "Spring",
+    "body_name": "Spring"
+   }
+  }
+ ]
+}

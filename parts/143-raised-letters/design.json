@@ -1,0 +1,13 @@
+{
+ "name": "raised-letters",
+ "what": "plate 50 x 20 x 3 with the letters COS raised 1 on it, 10 high in Arial bold",
+ "dims": {
+  "plate_length": 50,
+  "plate_width": 20,
+  "plate_thickness": 3,
+  "letter_height": 1
+ },
+ "features": {
+  "extrude": 2
+ }
+}

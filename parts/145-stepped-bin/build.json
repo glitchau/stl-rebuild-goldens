@@ -1,0 +1,817 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_step_1",
+    "expression": "0.8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_step_2",
+    "expression": "1.8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_step_3",
+    "expression": "2.15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bin_height",
+    "expression": "25.25",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Foot 1 sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.8,
+      -17.0
+     ],
+     [
+      17.8,
+      17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     17.0
+    ],
+    "start": [
+     17.8,
+     17.0
+    ],
+    "end": [
+     17.0,
+     17.8
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.0,
+      17.8
+     ],
+     [
+      -17.0,
+      17.8
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     17.0
+    ],
+    "start": [
+     -17.0,
+     17.8
+    ],
+    "end": [
+     -17.8,
+     17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.8,
+      17.0
+     ],
+     [
+      -17.8,
+      -17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     -17.0
+    ],
+    "start": [
+     -17.8,
+     -17.0
+    ],
+    "end": [
+     -17.0,
+     -17.8
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.0,
+      -17.8
+     ],
+     [
+      17.0,
+      -17.8
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     -17.0
+    ],
+    "start": [
+     17.0,
+     -17.8
+    ],
+    "end": [
+     17.8,
+     -17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "foot_step_1",
+    "taper": 45,
+    "name": "Foot 1",
+    "body_name": "Bin"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Foot 2 sketch",
+    "offset": 0.8
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.6,
+      -17.0
+     ],
+     [
+      18.6,
+      17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     17.0
+    ],
+    "start": [
+     18.6,
+     17.0
+    ],
+    "end": [
+     17.0,
+     18.6
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.0,
+      18.6
+     ],
+     [
+      -17.0,
+      18.6
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     17.0
+    ],
+    "start": [
+     -17.0,
+     18.6
+    ],
+    "end": [
+     -18.6,
+     17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -18.6,
+      17.0
+     ],
+     [
+      -18.6,
+      -17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     -17.0
+    ],
+    "start": [
+     -18.6,
+     -17.0
+    ],
+    "end": [
+     -17.0,
+     -18.6
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.0,
+      -18.6
+     ],
+     [
+      17.0,
+      -18.6
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     -17.0
+    ],
+    "start": [
+     17.0,
+     -18.6
+    ],
+    "end": [
+     18.6,
+     -17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "foot_step_2",
+    "name": "Foot 2",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Foot 3 sketch",
+    "offset": 2.6
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      18.6,
+      -17.0
+     ],
+     [
+      18.6,
+      17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     17.0
+    ],
+    "start": [
+     18.6,
+     17.0
+    ],
+    "end": [
+     17.0,
+     18.6
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.0,
+      18.6
+     ],
+     [
+      -17.0,
+      18.6
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     17.0
+    ],
+    "start": [
+     -17.0,
+     18.6
+    ],
+    "end": [
+     -18.6,
+     17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -18.6,
+      17.0
+     ],
+     [
+      -18.6,
+      -17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     -17.0
+    ],
+    "start": [
+     -18.6,
+     -17.0
+    ],
+    "end": [
+     -17.0,
+     -18.6
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.0,
+      -18.6
+     ],
+     [
+      17.0,
+      -18.6
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     -17.0
+    ],
+    "start": [
+     17.0,
+     -18.6
+    ],
+    "end": [
+     18.6,
+     -17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "foot_step_3",
+    "taper": 45,
+    "name": "Foot 3",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Bin sketch",
+    "offset": 4.75
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      20.75,
+      -17.0
+     ],
+     [
+      20.75,
+      17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     17.0
+    ],
+    "start": [
+     20.75,
+     17.0
+    ],
+    "end": [
+     17.0,
+     20.75
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.0,
+      20.75
+     ],
+     [
+      -17.0,
+      20.75
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     17.0
+    ],
+    "start": [
+     -17.0,
+     20.75
+    ],
+    "end": [
+     -20.75,
+     17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -20.75,
+      17.0
+     ],
+     [
+      -20.75,
+      -17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     -17.0
+    ],
+    "start": [
+     -20.75,
+     -17.0
+    ],
+    "end": [
+     -17.0,
+     -20.75
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.0,
+      -20.75
+     ],
+     [
+      17.0,
+      -20.75
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     -17.0
+    ],
+    "start": [
+     17.0,
+     -20.75
+    ],
+    "end": [
+     20.75,
+     -17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "bin_height",
+    "name": "Bin",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Room sketch",
+    "offset": 6
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      19.55,
+      -17.0
+     ],
+     [
+      19.55,
+      17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     17.0
+    ],
+    "start": [
+     19.55,
+     17.0
+    ],
+    "end": [
+     17.0,
+     19.55
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      17.0,
+      19.55
+     ],
+     [
+      -17.0,
+      19.55
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     17.0
+    ],
+    "start": [
+     -17.0,
+     19.55
+    ],
+    "end": [
+     -19.55,
+     17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -19.55,
+      17.0
+     ],
+     [
+      -19.55,
+      -17.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -17.0,
+     -17.0
+    ],
+    "start": [
+     -19.55,
+     -17.0
+    ],
+    "end": [
+     -17.0,
+     -19.55
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -17.0,
+      -19.55
+     ],
+     [
+      17.0,
+      -19.55
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     17.0,
+     -17.0
+    ],
+    "start": [
+     17.0,
+     -19.55
+    ],
+    "end": [
+     19.55,
+     -17.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 30,
+    "name": "Room",
+    "operation": "cut"
+   }
+  }
+ ]
+}
