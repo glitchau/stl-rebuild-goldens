@@ -1,0 +1,159 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "28",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_thickness",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "arm_length",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_diameter",
+    "expression": "16",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pin_hole_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hub_diameter",
+    "height": "hub_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Crank"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Arm",
+    "offset": 6
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      9.0
+     ],
+     [
+      80.0,
+      7.0
+     ],
+     [
+      80.0,
+      -7.0
+     ],
+     [
+      0.0,
+      -9.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "arm_thickness",
+    "name": "Arm",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "boss_diameter",
+    "height": "hub_height",
+    "base": [
+     80,
+     0,
+     6
+    ],
+    "axis": "Z",
+    "name": "Pin boss",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     20
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all",
+    "name": "Bore"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     80,
+     0,
+     26
+    ],
+    "diameter": "pin_hole_diameter",
+    "extent": "through_all",
+    "name": "Pin hole"
+   }
+  }
+ ]
+}

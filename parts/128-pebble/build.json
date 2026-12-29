@@ -1,0 +1,108 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pebble_length",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pebble_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pebble_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "rim_radius",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "pebble_length",
+    "width": "pebble_width",
+    "height": "pebble_height",
+    "corner": [
+     -35,
+     -20,
+     0
+    ],
+    "body_name": "Pebble"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      -35,
+      -20,
+      10
+     ],
+     [
+      35,
+      -20,
+      10
+     ],
+     [
+      35,
+      20,
+      10
+     ],
+     [
+      -35,
+      20,
+      10
+     ]
+    ],
+    "radius": "corner_radius",
+    "tangent_chain": true,
+    "name": "Corners"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      0,
+      -20,
+      0
+     ],
+     [
+      0,
+      -20,
+      20
+     ]
+    ],
+    "radius": "rim_radius",
+    "tangent_chain": true,
+    "name": "Rims"
+   }
+  }
+ ]
+}

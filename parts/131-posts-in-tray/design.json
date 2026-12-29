@@ -1,0 +1,21 @@
+{
+ "name": "posts-in-tray",
+ "what": "tray 60 x 40 x 20 with 2 mm walls and two drafted posts 14 high, each with a 2.5 pilot hole",
+ "dims": {
+  "tray_length": 60,
+  "tray_width": 40,
+  "tray_height": 20,
+  "corner_radius": 6,
+  "wall_thickness": 2,
+  "post_diameter": 7.6,
+  "pilot_diameter": 2.5,
+  "pilot_depth": 12,
+  "post_spacing": 42
+ },
+ "features": {
+  "extrude": 2,
+  "shell": 1,
+  "hole": 1,
+  "pattern": 1
+ }
+}

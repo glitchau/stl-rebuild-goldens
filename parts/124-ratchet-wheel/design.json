@@ -1,0 +1,22 @@
+{
+ "name": "ratchet-wheel",
+ "what": "ratchet wheel 50 across with 12 teeth 4 deep, 8 thick, an 18 hub, an 8 mm square hole, a turned recess and three 5 mm holes",
+ "dims": {
+  "tip_diameter": 50,
+  "wheel_thickness": 8,
+  "tooth_count": 12,
+  "hub_diameter": 18,
+  "hub_height": 6,
+  "square_size": 8,
+  "recess_depth": 2,
+  "weight_hole_diameter": 5,
+  "weight_hole_count": 3
+ },
+ "features": {
+  "extrude": 2,
+  "cut": 2,
+  "revolve": 1,
+  "hole": 1,
+  "pattern": 2
+ }
+}

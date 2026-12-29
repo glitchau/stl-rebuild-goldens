@@ -1,0 +1,78 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_diameter",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "head_height",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "shank_length",
+    "expression": "25",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "head_diameter",
+    "height": "head_height",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Screw"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "shank_diameter",
+    "height": "shank_length",
+    "base": [
+     0,
+     0,
+     5
+    ],
+    "axis": "Z",
+    "name": "Shank",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.thread",
+   "params": {
+    "face": [
+     4,
+     0,
+     20
+    ],
+    "designation": "M8x1.25-LH",
+    "modeled": true,
+    "name": "Thread"
+   }
+  }
+ ]
+}

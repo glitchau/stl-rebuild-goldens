@@ -1,0 +1,20 @@
+{
+ "name": "timing-gear",
+ "what": "gear of 20 straight-sided teeth, 44 across the tips and 35 at the disc, 10 thick, with an 18 hub, an 8 bore and six 5 mm holes",
+ "dims": {
+  "root_diameter": 35,
+  "gear_thickness": 10,
+  "tooth_count": 20,
+  "hub_diameter": 18,
+  "hub_height": 10,
+  "bore_diameter": 8,
+  "lightening_hole_diameter": 5,
+  "lightening_hole_count": 6,
+  "grub_hole_diameter": 3
+ },
+ "features": {
+  "extrude": 3,
+  "pattern": 2,
+  "hole": 3
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_length",
+    "expression": "90",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_width",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_height",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hook_width",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hook_spacing",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_length",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "vent_spacing",
+    "expression": "7",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "lid_length",
+    "width": "lid_width",
+    "height": "lid_thickness",
+    "corner": [
+     0,
+     0,
+     0
+    ],
+    "body_name": "Snap lid"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      90,
+      0,
+      1
+     ],
+     [
+      90,
+      60,
+      1
+     ],
+     [
+      0,
+      60,
+      1
+     ]
+    ],
+    "radius": "corner_radius",
+    "tangent_chain": true,
+    "name": "Corners"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 82,
+    "width": 52,
+    "height": "lip_height",
+    "corner": [
+     4,
+     4,
+     2
+    ],
+    "name": "Lip",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": 78,
+    "width": 48,
+    "height": "lip_height",
+    "corner": [
+     6,
+     6,
+     2
+    ],
+    "name": "Lip inside",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      30,
+      6,
+      0
+     ],
+     "x_dir": [
+      0,
+      -1,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Hook 1 sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      2.0,
+      2.0
+     ],
+     [
+      2.0,
+      9.0
+     ],
+     [
+      3.2,
+      10.0
+     ],
+     [
+      2.0,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "hook_width",
+    "direction": "symmetric",
+    "name": "Hook 1",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": {
+     "origin": [
+      30,
+      54,
+      0
+     ],
+     "x_dir": [
+      0,
+      1,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    },
+    "name": "Hook 2 sketch"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      2.0,
+      2.0
+     ],
+     [
+      2.0,
+      9.0
+     ],
+     [
+      3.2,
+      10.0
+     ],
+     [
+      2.0,
+      12.0
+     ],
+     [
+      0.0,
+      12.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "hook_width",
+    "direction": "symmetric",
+    "name": "Hook 2",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Hook 1",
+     "Hook 2"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "hook_spacing",
+    "name": "Hooks"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "vent_width",
+    "width": "vent_length",
+    "height": 10,
+    "corner": [
+     26,
+     20,
+     -2
+    ],
+    "name": "Vent",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Vent"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 6,
+    "spacing1": "vent_spacing",
+    "name": "Vents"
+   }
+  }
+ ]
+}

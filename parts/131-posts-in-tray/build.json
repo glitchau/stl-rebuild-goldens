@@ -1,0 +1,306 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tray_length",
+    "expression": "60",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tray_width",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tray_height",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "corner_radius",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall_thickness",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "post_diameter",
+    "expression": "7.6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pilot_diameter",
+    "expression": "2.5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pilot_depth",
+    "expression": "12",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "post_spacing",
+    "expression": "42",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Case"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      30.0,
+      -14.0
+     ],
+     [
+      30.0,
+      14.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     24.0,
+     14.0
+    ],
+    "start": [
+     30.0,
+     14.0
+    ],
+    "end": [
+     24.0,
+     20.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      24.0,
+      20.0
+     ],
+     [
+      -24.0,
+      20.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -24.0,
+     14.0
+    ],
+    "start": [
+     -24.0,
+     20.0
+    ],
+    "end": [
+     -30.0,
+     14.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -30.0,
+      14.0
+     ],
+     [
+      -30.0,
+      -14.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     -24.0,
+     -14.0
+    ],
+    "start": [
+     -30.0,
+     -14.0
+    ],
+    "end": [
+     -24.0,
+     -20.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      -24.0,
+      -20.0
+     ],
+     [
+      24.0,
+      -20.0
+     ]
+    ],
+    "closed": false
+   }
+  },
+  {
+   "command": "sketch.arc.center_point",
+   "params": {
+    "center": [
+     24.0,
+     -14.0
+    ],
+    "start": [
+     24.0,
+     -20.0
+    ],
+    "end": [
+     30.0,
+     -14.0
+    ],
+    "clockwise": false
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "tray_height",
+    "body_name": "Tray",
+    "name": "Case"
+   }
+  },
+  {
+   "command": "solid.shell",
+   "params": {
+    "faces": [
+     [
+      0,
+      0,
+      20
+     ]
+    ],
+    "thickness": "wall_thickness",
+    "name": "Shell"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Post",
+    "offset": 1.5
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     -21,
+     -11
+    ],
+    "radius": 3.8
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": 14,
+    "taper": -1,
+    "name": "Post",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     -21,
+     -11,
+     15.5
+    ],
+    "diameter": "pilot_diameter",
+    "depth": "pilot_depth",
+    "name": "Pilot"
+   }
+  },
+  {
+   "command": "solid.pattern.rectangular",
+   "params": {
+    "features": [
+     "Post",
+     "Pilot"
+    ],
+    "dir1": [
+     1,
+     0,
+     0
+    ],
+    "count1": 2,
+    "spacing1": "post_spacing",
+    "name": "Posts"
+   }
+  }
+ ]
+}

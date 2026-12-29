@@ -2835,6 +2835,491 @@
     "plane": 16
    },
    "solidcraft": "0.69.1"
+  },
+  {
+   "number": 116,
+   "name": "lever-hub",
+   "folder": "parts/116-lever-hub",
+   "what": "lever 80 between centres: a 28 hub with a 12 bore and a keyway, a tapered arm 8 thick, and a 14 end boss",
+   "original_sha256": "de010080e9e697941f65efaaaed304125ac77a013063213a2d34074834e2b206",
+   "volume_mm3": 19335.262205250423,
+   "bbox": {
+    "max": [
+     87.00000000000001,
+     14.000000000000009,
+     20.00000000000006
+    ],
+    "min": [
+     -13.999999999999998,
+     -13.999999999999988,
+     -6.312649209210822e-14
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 4,
+    "plane": 11
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 117,
+   "name": "fan-duct",
+   "folder": "parts/117-fan-duct",
+   "what": "52 square flange 3 thick with a 2 mm walled duct that goes from 36 x 36 to 40 x 10 in 30 mm, 8 off the middle",
+   "original_sha256": "3dda5d9af04e3819824f5b755ffb2f50007aeb5a2fc0860a1435877f659b5089",
+   "volume_mm3": 11729.846014145818,
+   "bbox": {
+    "max": [
+     26.0,
+     26.0,
+     33.0
+    ],
+    "min": [
+     -26.0,
+     -26.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "plane": 19
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 118,
+   "name": "phone-stand",
+   "folder": "parts/118-phone-stand",
+   "what": "stand 70 wide drawn from its side: a foot 80 deep and 5 thick, a leaning back and a lip, with a cable slot and a window",
+   "original_sha256": "db5ab3b060682541c16cd063bf48460d8bd785a42f7b790651df81604eb724da",
+   "volume_mm3": 55946.44251095486,
+   "bbox": {
+    "max": [
+     70.0,
+     100.0,
+     87.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 20
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 119,
+   "name": "bottle-cap",
+   "folder": "parts/119-bottle-cap",
+   "what": "cap 34 across and 18 high with 24 grip ribs, a rounded top edge and a modelled M30x3 inside thread",
+   "original_sha256": "c336c64e7b55e1c9fe78df4d4ddea8496da4e2b2af3a5876824e81c122cdec32",
+   "volume_mm3": 7340.756022371206,
+   "bbox": {
+    "max": [
+     18.2,
+     18.2,
+     18.0
+    ],
+    "min": [
+     -18.2,
+     -18.2,
+     -2.220446049250313e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 3,
+    "plane": 100
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 120,
+   "name": "hose-barb",
+   "folder": "parts/120-hose-barb",
+   "what": "fitting with a 22 hexagon, four barbs for a 12 hose, a 16 spigot with an O-ring groove, and a stepped bore",
+   "original_sha256": "50d21a64b85bac4194e883a9c721cf90feb9a5857c01823938e552a84da1d663",
+   "volume_mm3": 5999.65682595056,
+   "bbox": {
+    "max": [
+     12.701706,
+     11.000000000000002,
+     36.0
+    ],
+    "min": [
+     -12.701706000000001,
+     -11.000000000000002,
+     -6.000000000000042
+    ]
+   },
+   "faces": {
+    "cone": 5,
+    "cylinder": 6,
+    "plane": 17
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 121,
+   "name": "lid-snap-hooks",
+   "folder": "parts/121-lid-snap-hooks",
+   "what": "lid 90 x 60 x 2 with rounded corners, a 2 mm lip inside its edge, four snap hooks on the lip and six vents",
+   "original_sha256": "ea69afc41b9ef330a885f7a6106455a44aa2111fa19074693fbcf204db022767",
+   "volume_mm3": 12229.079632679492,
+   "bbox": {
+    "max": [
+     90.0,
+     60.0,
+     12.0
+    ],
+    "min": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 63
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 122,
+   "name": "cable-chain-link",
+   "folder": "parts/122-cable-chain-link",
+   "what": "chain link 24 wide and 16 high between two round ends 24 apart, open through its length, with pins at one end and holes at the other",
+   "original_sha256": "1281c1e2306c8b532404945261ef0a95ff50e37e071b829f8116069cad742d3e",
+   "volume_mm3": 4898.723795753465,
+   "bbox": {
+    "max": [
+     32.0,
+     26.5,
+     16.000000000000004
+    ],
+    "min": [
+     -8.0,
+     -2.5,
+     -1.7404674339224548e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 8,
+    "plane": 14
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 123,
+   "name": "timing-gear",
+   "folder": "parts/123-timing-gear",
+   "what": "gear of 20 straight-sided teeth, 44 across the tips and 35 at the disc, 10 thick, with an 18 hub, an 8 bore and six 5 mm holes",
+   "original_sha256": "ad26a8cc28f19e798f3f21bab1e923c643b617d425d0adadc37a0034151da098",
+   "volume_mm3": 12211.851327790439,
+   "bbox": {
+    "max": [
+     21.979061,
+     21.979061,
+     20.0
+    ],
+    "min": [
+     -21.979061,
+     -21.979061,
+     -5.712345324861675e-16
+    ]
+   },
+   "faces": {
+    "cylinder": 29,
+    "plane": 63
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 124,
+   "name": "ratchet-wheel",
+   "folder": "parts/124-ratchet-wheel",
+   "what": "ratchet wheel 50 across with 12 teeth 4 deep, 8 thick, an 18 hub, an 8 mm square hole, a turned recess and three 5 mm holes",
+   "original_sha256": "b5bc81b428d4e30f7469dffe35c651fec3493d25af63b9b4c649cb7aed7c3b70",
+   "volume_mm3": 11514.709849385052,
+   "bbox": {
+    "max": [
+     25.0,
+     25.0,
+     14.0
+    ],
+    "min": [
+     -25.0,
+     -25.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 6,
+    "plane": 33
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 125,
+   "name": "spool-adapter",
+   "folder": "parts/125-spool-adapter",
+   "what": "turned adapter: a 70 flange 4 thick, a slit barrel 50 across and 25 high, a 10 bore in a 30 boss, and six 6 mm holes",
+   "original_sha256": "5df6196ca4aa543bd46385945bf8e1b44720365bb3f5a220b59c5207475bd9a6",
+   "volume_mm3": 27417.579081065203,
+   "bbox": {
+    "max": [
+     35.0,
+     29.000000000000185,
+     35.0
+    ],
+    "min": [
+     -35.0,
+     0.0,
+     -35.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 12,
+    "plane": 13
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 126,
+   "name": "manifold",
+   "folder": "parts/126-manifold",
+   "what": "block 80 x 40 x 30 with a 10 gallery 70 deep, three counterbored ports into it, two cross holes and two bolt holes",
+   "original_sha256": "9b2fa4181aa89ca007f007c5bcb866d5e73d00bc885ba46f340fb046e32123c8",
+   "volume_mm3": 86313.8712743372,
+   "bbox": {
+    "max": [
+     40.0,
+     20.0,
+     30.0
+    ],
+    "min": [
+     -40.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 11,
+    "plane": 9
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 127,
+   "name": "ball-socket",
+   "folder": "parts/127-ball-socket",
+   "what": "socket 28 across and 24 high with room for a 20 ball, four 2 mm slits, a screw hole and a chamfered foot",
+   "original_sha256": "8ce6368dc42e152fa4eaa0c9acc042044bc9cb1209e6d62d81bb59a295388a21",
+   "volume_mm3": 9975.377061645731,
+   "bbox": {
+    "max": [
+     14.0,
+     14.000000000000009,
+     24.000000000000007
+    ],
+    "min": [
+     -14.000000000000005,
+     -13.999999999999998,
+     -9.36300464767927e-15
+    ]
+   },
+   "faces": {
+    "cone": 1,
+    "cylinder": 2,
+    "plane": 17,
+    "sphere": 1
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 128,
+   "name": "pebble",
+   "folder": "parts/128-pebble",
+   "what": "block 70 x 40 x 20 with its corners rounded by 15 and both rims by 8",
+   "original_sha256": "86afc047079fe584e98eb9793d1f0fbf58934072261db5683f996cd9442171c2",
+   "volume_mm3": 47109.781876671215,
+   "bbox": {
+    "max": [
+     35.0,
+     20.0,
+     20.0
+    ],
+    "min": [
+     -35.00000000000001,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "other": 8,
+    "plane": 6
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 129,
+   "name": "slots-row",
+   "folder": "parts/129-slots-row",
+   "what": "plate 80 x 40 x 3 with eight round-ended slots 3 wide, 8 apart",
+   "original_sha256": "d1382b002baaa34904b10b1fc95fa8168d4d5bbb3160e74f9bc2b071ea31d62e",
+   "volume_mm3": 8206.353996706159,
+   "bbox": {
+    "max": [
+     40.0,
+     20.0,
+     3.0
+    ],
+    "min": [
+     -40.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 16,
+    "plane": 22
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 130,
+   "name": "sheet-tab",
+   "folder": "parts/130-sheet-tab",
+   "what": "plate 37 x 40 x 1.5 with a tab 12 wide bent up at its edge, 25 high, 3 outside radius",
+   "original_sha256": "b3ee90e116c16b77ff8a677f0850918b88e5a0ece8570326509d873571a25518",
+   "volume_mm3": 2679.617251235193,
+   "bbox": {
+    "max": [
+     20.0,
+     20.0,
+     25.0
+    ],
+    "min": [
+     -20.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 2,
+    "plane": 12
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 131,
+   "name": "posts-in-tray",
+   "folder": "parts/131-posts-in-tray",
+   "what": "tray 60 x 40 x 20 with 2 mm walls and two drafted posts 14 high, each with a 2.5 pilot hole",
+   "original_sha256": "0950b269ba01af704a6f1550a6fb255e8a3aa393619a9f5a9942fd2a2400a0f0",
+   "volume_mm3": 12368.372799723282,
+   "bbox": {
+    "max": [
+     30.0,
+     20.0,
+     20.0
+    ],
+    "min": [
+     -30.0,
+     -20.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cone": 2,
+    "cylinder": 10,
+    "plane": 15
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 132,
+   "name": "thread-m8-lh",
+   "folder": "parts/132-thread-m8-lh",
+   "what": "screw with a 14 round head 5 high and a 25 shank with a modelled left-hand M8 thread",
+   "original_sha256": "499000a1e9223bbf06f5f669f84903019bce2454fbb17d9ba4e9810627b4535b",
+   "volume_mm3": 1803.6816311895607,
+   "bbox": {
+    "max": [
+     7.0,
+     7.000000000000001,
+     30.000000000000007
+    ],
+    "min": [
+     -7.000000000000001,
+     -7.0,
+     0.0
+    ]
+   },
+   "faces": {
+    "cylinder": 3,
+    "other": 2,
+    "plane": 3
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 133,
+   "name": "v-crank",
+   "folder": "parts/133-v-crank",
+   "what": "crank 80 between centres: a 28 hub and a 16 pin boss 6 higher, joined by a tapered arm 8 thick",
+   "original_sha256": "6c10359174a06abcac8a2987f9e88810600efe0c53603c49c85f362c50718234",
+   "volume_mm3": 21140.14784330609,
+   "bbox": {
+    "max": [
+     88.0,
+     14.000000000000002,
+     26.000000000000007
+    ],
+    "min": [
+     -14.000000000000002,
+     -14.0,
+     -1.3812314702964453e-15
+    ]
+   },
+   "faces": {
+    "cylinder": 4,
+    "plane": 7
+   },
+   "solidcraft": "0.76.0"
+  },
+  {
+   "number": 134,
+   "name": "caster-fork",
+   "folder": "parts/134-caster-fork",
+   "what": "fork: a 44 square plate 4 thick with rounded corners and four bolt holes, and two legs 4 thick, 20 apart, with an 8 axle hole",
+   "original_sha256": "184c2a9dc1ec04ef4dd4ac0307f4c070964b60d7017ed0a43ee1bdb42625253d",
+   "volume_mm3": 15348.934442559112,
+   "bbox": {
+    "max": [
+     22.0,
+     22.0,
+     4.0
+    ],
+    "min": [
+     -22.0,
+     -22.0,
+     -47.000000062707606
+    ]
+   },
+   "faces": {
+    "cylinder": 12,
+    "plane": 14
+   },
+   "solidcraft": "0.76.0"
   }
  ]
 }

@@ -1,0 +1,215 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "root_diameter",
+    "expression": "35",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "gear_thickness",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tooth_count",
+    "expression": "20",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_diameter",
+    "expression": "18",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hub_height",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "8",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lightening_hole_diameter",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lightening_hole_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "grub_hole_diameter",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "root_diameter",
+    "height": "gear_thickness",
+    "base": [
+     0,
+     0,
+     0
+    ],
+    "axis": "Z",
+    "body_name": "Gear"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Tooth"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      16.921735,
+      -1.629378
+     ],
+     [
+      21.979061,
+      -0.959627
+     ],
+     [
+      21.979061,
+      0.959627
+     ],
+     [
+      16.921735,
+      1.629378
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "gear_thickness",
+    "name": "Tooth",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Tooth"
+    ],
+    "axis": "Z",
+    "count": 20,
+    "name": "Teeth"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "hub_diameter",
+    "height": "hub_height",
+    "base": [
+     0,
+     0,
+     10
+    ],
+    "axis": "Z",
+    "name": "Hub",
+    "operation": "join"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     0,
+     0,
+     20
+    ],
+    "diameter": "bore_diameter",
+    "extent": "through_all",
+    "name": "Bore"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     13,
+     0,
+     10
+    ],
+    "diameter": "lightening_hole_diameter",
+    "extent": "through_all",
+    "name": "Lightening hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Lightening hole"
+    ],
+    "axis": "Z",
+    "count": 6,
+    "name": "Lightening holes"
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "diameter": "grub_hole_diameter",
+    "height": 12,
+    "base": [
+     0,
+     0,
+     15
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ],
+    "name": "Grub hole",
+    "operation": "cut"
+   }
+  }
+ ]
+}

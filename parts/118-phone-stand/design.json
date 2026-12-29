@@ -1,0 +1,19 @@
+{
+ "name": "phone-stand",
+ "what": "stand 70 wide drawn from its side: a foot 80 deep and 5 thick, a leaning back and a lip, with a cable slot and a window",
+ "dims": {
+  "stand_width": 70,
+  "foot_depth": 80,
+  "foot_thickness": 5,
+  "lip_height": 15,
+  "window_size": 40,
+  "window_radius": 6,
+  "slot_width": 14,
+  "lip_radius": 2
+ },
+ "features": {
+  "extrude": 1,
+  "cut": 2,
+  "fillet": 2
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "name": "lid-snap-hooks",
+ "what": "lid 90 x 60 x 2 with rounded corners, a 2 mm lip inside its edge, four snap hooks on the lip and six vents",
+ "dims": {
+  "lid_length": 90,
+  "lid_width": 60,
+  "lid_thickness": 2,
+  "corner_radius": 5,
+  "lip_height": 3,
+  "hook_width": 10,
+  "hook_spacing": 30,
+  "vent_width": 3,
+  "vent_length": 20,
+  "vent_count": 6,
+  "vent_spacing": 7
+ },
+ "features": {
+  "extrude": 4,
+  "fillet": 1,
+  "cut": 2,
+  "pattern": 2
+ }
+}

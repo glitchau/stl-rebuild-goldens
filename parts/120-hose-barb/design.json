@@ -1,0 +1,21 @@
+{
+ "name": "hose-barb",
+ "what": "fitting with a 22 hexagon, four barbs for a 12 hose, a 16 spigot with an O-ring groove, and a stepped bore",
+ "dims": {
+  "across_flats": 22,
+  "hexagon_height": 8,
+  "spigot_diameter": 16,
+  "groove_width": 2.4,
+  "bore_diameter": 8,
+  "counterbore_diameter": 11,
+  "counterbore_depth": 10,
+  "tip_chamfer": 1,
+  "barb_diameter": 14.4
+ },
+ "features": {
+  "extrude": 2,
+  "revolve": 2,
+  "hole": 2,
+  "chamfer": 1
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "name": "Tray",
+ "volume_mm3": 12368.372799723282,
+ "area_mm2": 12521.465224658536,
+ "bbox": {
+  "max": [
+   30.0,
+   20.0,
+   20.0
+  ],
+  "min": [
+   -30.0,
+   -20.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cone": 2,
+  "cylinder": 10,
+  "plane": 15
+ },
+ "faces": 27,
+ "edges": 60,
+ "closed": true
+}

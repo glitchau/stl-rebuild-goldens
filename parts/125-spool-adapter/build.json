@@ -1,0 +1,239 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_diameter",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_thickness",
+    "expression": "4",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "barrel_diameter",
+    "expression": "50",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "barrel_height",
+    "expression": "25",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_diameter",
+    "expression": "30",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bore_diameter",
+    "expression": "10",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_hole_diameter",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "flange_hole_count",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slit_width",
+    "expression": "3",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tip_chamfer",
+    "expression": "1",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "XY",
+    "name": "Adapter profile"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      5.0,
+      0.0
+     ],
+     [
+      35.0,
+      0.0
+     ],
+     [
+      35.0,
+      4.0
+     ],
+     [
+      25.0,
+      4.0
+     ],
+     [
+      25.0,
+      29.0
+     ],
+     [
+      22.0,
+      29.0
+     ],
+     [
+      22.0,
+      4.0
+     ],
+     [
+      15.0,
+      4.0
+     ],
+     [
+      15.0,
+      11.0
+     ],
+     [
+      11.0,
+      11.0
+     ],
+     [
+      11.0,
+      4.0
+     ],
+     [
+      5.0,
+      4.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "axis": "Y",
+    "name": "Adapter",
+    "operation": "new",
+    "body_name": "Spool adapter"
+   }
+  },
+  {
+   "command": "solid.hole",
+   "params": {
+    "position": [
+     30,
+     4,
+     0
+    ],
+    "diameter": "flange_hole_diameter",
+    "extent": "through_all",
+    "name": "Flange hole"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Flange hole"
+    ],
+    "axis": "Y",
+    "count": 6,
+    "name": "Flange holes"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "slit_width",
+    "width": 18,
+    "height": 60,
+    "corner": [
+     -1.5,
+     14,
+     -30
+    ],
+    "name": "Slit",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.pattern.circular",
+   "params": {
+    "features": [
+     "Slit"
+    ],
+    "axis": "Y",
+    "count": 2,
+    "name": "Slits"
+   }
+  },
+  {
+   "command": "solid.chamfer",
+   "params": {
+    "edges": [
+     [
+      13.507558,
+      29,
+      21.036775
+     ],
+     [
+      -21.422219,
+      29,
+      12.887534
+     ],
+     [
+      13.507558,
+      29,
+      -21.036775
+     ],
+     [
+      -21.422219,
+      29,
+      -12.887534
+     ]
+    ],
+    "distance": "tip_chamfer",
+    "name": "Barrel tip"
+   }
+  }
+ ]
+}

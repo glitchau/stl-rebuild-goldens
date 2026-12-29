@@ -1,0 +1,24 @@
+{
+ "name": "Fan duct",
+ "volume_mm3": 11729.846014145818,
+ "area_mm2": 11639.476862188983,
+ "bbox": {
+  "max": [
+   26.0,
+   26.0,
+   33.0
+  ],
+  "min": [
+   -26.0,
+   -26.0,
+   0.0
+  ]
+ },
+ "face_types": {
+  "cylinder": 8,
+  "plane": 19
+ },
+ "faces": 27,
+ "edges": 68,
+ "closed": true
+}

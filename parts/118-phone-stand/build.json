@@ -1,0 +1,214 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "stand_width",
+    "expression": "70",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_depth",
+    "expression": "80",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "foot_thickness",
+    "expression": "5",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_height",
+    "expression": "15",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_size",
+    "expression": "40",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "window_radius",
+    "expression": "6",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "slot_width",
+    "expression": "14",
+    "comment": ""
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lip_radius",
+    "expression": "2",
+    "comment": ""
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "plane": "YZ",
+    "name": "Side"
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "points": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      80.0,
+      0.0
+     ],
+     [
+      80.0,
+      5.0
+     ],
+     [
+      74.0,
+      5.0
+     ],
+     [
+      100.0,
+      85.0
+     ],
+     [
+      95.0,
+      87.0
+     ],
+     [
+      68.0,
+      5.0
+     ],
+     [
+      5.0,
+      5.0
+     ],
+     [
+      5.0,
+      15.0
+     ],
+     [
+      0.0,
+      15.0
+     ]
+    ],
+    "closed": true
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "distance": "stand_width",
+    "body_name": "Phone stand"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "slot_width",
+    "width": 30,
+    "height": 30,
+    "corner": [
+     28,
+     -5,
+     5
+    ],
+    "name": "Cable slot",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "length": "window_size",
+    "width": "window_size",
+    "height": 20,
+    "corner": [
+     15,
+     15,
+     -5
+    ],
+    "name": "Window",
+    "operation": "cut"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      15,
+      15,
+      2.5
+     ],
+     [
+      55,
+      15,
+      2.5
+     ],
+     [
+      55,
+      55,
+      2.5
+     ],
+     [
+      15,
+      55,
+      2.5
+     ]
+    ],
+    "radius": "window_radius",
+    "tangent_chain": true,
+    "name": "Window corners"
+   }
+  },
+  {
+   "command": "solid.fillet",
+   "params": {
+    "edges": [
+     [
+      10,
+      0,
+      15
+     ],
+     [
+      60,
+      0,
+      15
+     ]
+    ],
+    "radius": "lip_radius",
+    "tangent_chain": true,
+    "name": "Lip top"
+   }
+  }
+ ]
+}
